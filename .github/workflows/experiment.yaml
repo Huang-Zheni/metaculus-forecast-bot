@@ -1,0 +1,41 @@
+name: Experiment (dry run, stronger forecaster)
+
+# Runs once when this experiment branch is pushed. Dry run only: submits nothing,
+# uses a throw-away state file, saves logs to the `experiment-logs` branch.
+on:
+  push:
+    branches: ["experiment/**"]
+
+concurrency:
+  group: experiment
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  experiment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+          enable-cache: true
+      - run: uv sync --locked
+      - name: Dry run on bot-testing-area
+        continue-on-error: true
+        run: uv run python run_bot.py --mode test --dry-run
+        env:
+          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          FORECASTER_MODEL: openrouter/openai/gpt-6.2-astra
+          BOT_STATE_PATH: /tmp/experiment_state.json
+          MAX_RUN_COST_USD: "8"
+      - name: Save logs to experiment-logs branch
+        if: always()
+        run: rm -rf state && LOG_BRANCH=experiment-logs .github/scripts/save_logs_branch.sh
