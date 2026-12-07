@@ -68,6 +68,11 @@ class Settings:
         default_factory=lambda: _env("RESEARCH_MODEL", "openrouter/perplexity/sonar-pro")
     )
     llm_timeout_s: int = field(default_factory=lambda: _env_int("LLM_TIMEOUT_S", 180))
+    # Cap on output tokens per call (incl. reasoning). Without a cap, OpenRouter
+    # reserves credit for the model's max (65k tokens) on every call.
+    max_output_tokens: int = field(
+        default_factory=lambda: _env_int("MAX_OUTPUT_TOKENS", 12000)
+    )
 
     # ---- Pipeline shape ----------------------------------------------------
     # Independent forecaster→critic→revise chains per question; final = median.

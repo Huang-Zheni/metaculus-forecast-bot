@@ -90,7 +90,10 @@ class DebateBot(FallTemplateBot2026):
         self.run_cost = 0.0
         self._traces: dict[str, dict] = {}
         self._question_semaphore = asyncio.Semaphore(settings.max_concurrent_questions)
-        mk = lambda m: GeneralLlm(model=m, temperature=0.3, timeout=settings.llm_timeout_s, allowed_tries=3)  # noqa: E731
+        mk = lambda m: GeneralLlm(  # noqa: E731
+            model=m, temperature=0.3, timeout=settings.llm_timeout_s, allowed_tries=3,
+            max_tokens=settings.max_output_tokens,
+        )
         super().__init__(
             research_reports_per_question=1,
             predictions_per_research_report=settings.n_chains,
@@ -105,8 +108,8 @@ class DebateBot(FallTemplateBot2026):
             llms={
                 "default": mk(settings.forecaster_model),
                 "critic": mk(settings.critic_model),
-                "parser": GeneralLlm(model=settings.parser_model, temperature=0.0, timeout=90, allowed_tries=3),
-                "summarizer": GeneralLlm(model=settings.parser_model, temperature=0.0),
+                "parser": GeneralLlm(model=settings.parser_model, temperature=0.0, timeout=90, allowed_tries=3, max_tokens=4000),
+                "summarizer": GeneralLlm(model=settings.parser_model, temperature=0.0, max_tokens=2000),
                 "researcher": (
                     mk(settings.research_model) if settings.research_model.lower() != "none" else "no_research"
                 ),
