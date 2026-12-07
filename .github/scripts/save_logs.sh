@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# Append logs/ and state/ to the `bot-logs` branch (kept separate from your code).
+# Uses a temporary git index, so the checked-out code is never touched.
+set -uo pipefail
+[ -d logs ] || [ -d state ] || { echo "nothing to save"; exit 0; }
+git config user.name "forecast-bot"
+git config user.email "forecast-bot@users.noreply.github.com"
+export GIT_INDEX_FILE="$(mktemp -u)"
+for attempt in 1 2 3; do
+  rm -f "$GIT_INDEX_FILE"
+  PARENT=()
+  if git fetch -q --depth 1 origin bot-logs 2>/dev/null; then
+    git read-tree FETCH_HEAD
+    PARENT=(-p FETCH_HEAD)
+  else
+    git read-tree --empty
+  fi
+  git add -f --ignore-removal -- logs state 2>/dev/null
+  TREE=$(git write-tree)
+  if [ ${#PARENT[@]} -gt 0 ] && [ "$TREE" = "$(git rev-parse FETCH_HEAD^{tree})" ]; then
+    echo "nothing new to save"; exit 0
+  fi
+  COMMIT=$(git commit-tree "$TREE" "${PARENT[@]}" -m "forecast logs: run ${GITHUB_RUN_ID:-local}")
+  if git push -q origin "$COMMIT:refs/heads/bot-logs"; then
+    echo "saved logs to bot-logs ($COMMIT)"; exit 0
+  fi
+  sleep $((attempt * 5))
+done
+echo "::warning::could not push logs to bot-logs branch (they are still in the run's artifact)"

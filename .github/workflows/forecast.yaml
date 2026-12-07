@@ -1,0 +1,89 @@
+name: Forecast (scheduled)
+
+on:
+  schedule:
+    # Every 20 min, off the hour. MiniBench questions are open only ~3 hours.
+    - cron: "7,27,47 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "tournament = seasonal + MiniBench; test = official bot-testing-area"
+        type: choice
+        options: [tournament, minibench, seasonal, test]
+        default: tournament
+      dry_run:
+        description: "Do everything except submitting"
+        type: boolean
+        default: false
+
+# One run at a time (shared with nothing else that writes the bot-logs branch).
+concurrency:
+  group: forecast-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # to save logs/state to the bot-logs branch
+
+jobs:
+  forecast:
+    # Kill switch: set repository variable BOT_PAUSED=true to stop everything.
+    if: vars.BOT_PAUSED != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+          enable-cache: true
+      - name: Install dependencies
+        run: uv sync --locked
+
+      - name: Restore state
+        run: .github/scripts/restore_state.sh
+
+      - name: Run bot
+        id: bot
+        continue-on-error: true
+        run: |
+          ARGS="--mode ${{ inputs.mode || 'tournament' }}"
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          uv run python run_bot.py $ARGS
+        env:
+          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          ASKNEWS_CLIENT_ID: ${{ secrets.ASKNEWS_CLIENT_ID }}
+          ASKNEWS_SECRET: ${{ secrets.ASKNEWS_SECRET }}
+          ASKNEWS_API_KEY: ${{ secrets.ASKNEWS_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Non-secret settings (Settings → Secrets and variables → Actions → Variables)
+          SEASONAL_TOURNAMENT: ${{ vars.SEASONAL_TOURNAMENT }}
+          FORECASTER_MODEL: ${{ vars.FORECASTER_MODEL }}
+          CRITIC_MODEL: ${{ vars.CRITIC_MODEL }}
+          PARSER_MODEL: ${{ vars.PARSER_MODEL }}
+          RESEARCH_MODEL: ${{ vars.RESEARCH_MODEL }}
+          N_CHAINS: ${{ vars.N_CHAINS }}
+          MAX_RUN_COST_USD: ${{ vars.MAX_RUN_COST_USD }}
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: forecast-logs-${{ github.run_id }}
+          path: logs/
+          if-no-files-found: ignore
+          retention-days: 90
+
+      - name: Save logs and state to bot-logs branch
+        if: always()
+        run: .github/scripts/save_logs.sh
+
+      - name: Fail the run if the bot reported a problem
+        if: steps.bot.outcome == 'failure'
+        run: |
+          echo "::error::The bot reported a problem that needs attention — see the run summary."
+          exit 1
