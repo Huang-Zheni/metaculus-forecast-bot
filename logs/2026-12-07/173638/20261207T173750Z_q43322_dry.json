@@ -1,0 +1,275 @@
+{
+  "question_id": 43322,
+  "post_id": 43321,
+  "url": "https://www.metaculus.com/questions/43321",
+  "type": "DiscreteQuestion",
+  "title": "How many of these 15 top US executive branch officials will be out before 2027?",
+  "background": "Donald Trump's first term was characterized by a historic amount of turnover. According to the [Brookings Institution](https://www.brookings.edu/articles/tracking-turnover-in-the-trump-administration/), the occupants of senior level positions got fired, quit, or otherwise left their positions in the following numbers:\r\n\r\n| President        | N      | Year 1  | Year 2  | Year 3  | Year 4 | Total turnover |\r\n| ---------------- | ------ | ------- | ------- | ------- | ------ | -------------- |\r\n| Ronald Reagan    | 60     | 17%     | 40%     | 13%     | 8%     | 78%            |\r\n| George H.W. Bush | 57     | 7%      | 18%     | 32%     | 9%     | 66%            |\r\n| Bill Clinton     | 70     | 11%     | 27%     | 20%     | 16%    | 74%            |\r\n| George W. Bush   | 63     | 6%      | 27%     | 25%     | 5%     | 63%            |\r\n| Barack Obama     | 53     | 9%      | 15%     | 43%     | 4%     | 71%            |\r\n| **Donald Trump** | **65** | **35%** | **31%** | **17%** | **9%** | **92%**        |\r\n\r\nAdditionally, several roles under Trump had what Brookings calls \"serial turnover,\" such as four National Security Advisors in the four years, four White House Chiefs of Staff and four Press Secretaries.\r\n\r\nAt the time of this question's writing, none of the listed roles had turned over. However, there have been calls for many to resign or be fired:\r\n\r\n* In December 2025 there were [calls](https://thehill.com/homenews/senate/5634559-republicans-hegseth-leadership-pentagon/) for Pete Hegseth to resign over the killing of four crew members of an alleged drug smuggling boat.&#x20;\r\n* Calls for Pam Bondi to resign, which [gained](https://www.newsweek.com/petition-pam-bondi-signatures-resign-2098711) [steam](https://www.cnn.com/2025/07/07/politics/bondi-epstein-files-client-list-suicide-memo) over her handling of files related to convicted child molester Jeffrey Epstein. Dan Bongino [nearly resigned](https://www.nbcnews.com/politics/justice-department/dan-bongino-weighs-resigning-fbi-heated-confrontation-pam-bondi-epstei-rcna218388) over the controversy in July.\r\n* Scrutiny over Kash Patel's handling of FBI resources, [such as](https://www.ms.now/news/kash-patel-girlfriend-fbi-detail-wilkins-ride-home) having FBI agents drive one of his girlfriend's inebriated friends home after a night of drinking.",
+  "resolution_criteria": "This question resolves as the number of the following 15 officials who leave their position, formally announce they will leave their position, or whose agency announces that they have left or will leave their position, before January 1, 2027:\r\n\r\n| Role                                                           | Incumbent             |\r\n| -------------------------------------------------------------- | --------------------- |\r\n| Secretary of State and National Security Advisor               | Marco Rubio           |\r\n| Secretary of the Treasury                                      | Scott Bessent         |\r\n| Secretary of Defense                                           | Pete Hegseth          |\r\n| Attorney General                                               | Pam Bondi             |\r\n| Secretary of Health & Human Services                           | Robert F. Kennedy Jr. |\r\n| Secretary of Commerce                                          | Howard Lutnick        |\r\n| Secretary of Homeland Security                                 | Kristi Noem           |\r\n| Director of National Intelligence                              | Tulsi Gabbard         |\r\n| Director of the Central Intelligence Agency                    | John Ratcliffe        |\r\n| OMB Director                                                   | Russell Vought        |\r\n| White House Chief of Staff                                     | Susie Wiles           |\r\n| DOJ (FBI) Director                                             | Kash Patel            |\r\n| Border Czar                                                    | Tom Homan             |\r\n| Senior Counselor for Trade/Manufacturing                       | Peter Navarro         |\r\n| Deputy Chief of Staff for Policy and Homeland Security Advisor | Stephen Miller        |",
+  "fine_print": "Any person in more than one listed role at the opening of this question must leave both roles in order to count.",
+  "close_time": "2027-01-01T00:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-01T18:00:00+00:00",
+  "tournaments": [
+    "bot-testing-area"
+  ],
+  "run_started_utc": "2026-12-07T17:36:48.473693+00:00",
+  "bounds": {
+    "lower": "-0.5",
+    "upper": "15.5",
+    "open_lower": false,
+    "open_upper": false,
+    "unit": "Officials"
+  },
+  "previous_failures": 1,
+  "research_sources": {
+    "Web search": "**At least 5** of the 15 officials have already left or formally announced departures before January 1, 2027:\n\n1. **Kristi Noem** — removed as Homeland Security secretary in March 2026.[1](https://thehill.com/homenews/administration/5817133-trump-cabinet-changes/)[10](https://en.wikipedia.org/wiki/List_of_dismissals_and_resignations_in_the_second_Trump_administration)  \n2. **Pam Bondi** — fired as attorney general in April 2026.[1](https://thehill.com/homenews/administration/5817133-trump-cabinet-changes/)[3](https://thehill.com/newsletters/morning-report/5814525-trump-fires-bondi-doj-shakeup/)  \n3. **Tulsi Gabbard** — left as director of national intelligence on June 30, after announcing her departure in May.[5](https://forecast.agenticlearning.ai/metaculus/537)[8](https://www.independent.co.uk/news/world/americas/us-politics/trump-cabinet-exits-prediction-markets-b3094207.html)  \n4. **Susie Wiles** — resigned as White House chief of staff on November 5–6; Stephen Miller replaced her.[5](https://forecast.agenticlearning.ai/metaculus/537)[7](https://www.al.com/politics/2026/12/prognosticators-say-trump-will-be-helpless-to-stop-this-tumult-from-coming-his-way.html)[15](https://www.newsweek.com/susie-wiles-exit-chief-of-staff-pete-hegseth-12672553)  \n5. **Stephen Miller** — because he held the listed deputy-chief-of-staff/policy-adviser role at the opening of the question, he would count only if he leaves that role too. His appointment as chief of staff does not itself establish that he left the listed role.[5](https://forecast.agenticlearning.ai/metaculus/537)[15](https://www.newsweek.com/susie-wiles-exit-chief-of-staff-pete-hegseth-12672553)\n\nTherefore, the **unambiguous confirmed count is 4**: Noem, Bondi, Gabbard, and Wiles. If Miller’s reassignment is treated as leaving his original listed position, the count is **5**, but the question’s rule requires him to leave both listed roles if he held both at the opening.\n\nThe available reporting also identifies **no confirmed departures** among Rubio, Bessent, Hegseth, Lutnick, Ratcliffe, Vought, Patel, Homan, or Navarro. There has been speculation about Hegseth, Patel, Lutnick, and others, but speculation does not satisfy the resolution criteria.[1](https://thehill.com/homenews/administration/5817133-trump-cabinet-changes/)[7](https://www.al.com/politics/2026/12/prognosticators-say-trump-will-be-helpless-to-stop-this-tumult-from-coming-his-way.html)[12](https://www.rawstory.com/amp/pete-hegseth-2678600977-2678600977)[15](https://www.newsweek.com/susie-wiles-exit-chief-of-staff-pete-hegseth-12672553) Prediction-market reporting placed the market’s likely total number of exits around **three to five**, consistent with a current outcome near **4–5**, rather than a larger cabinet-wide turnover.[8](https://www.independent.co.uk/news/world/americas/us-politics/trump-cabinet-exits-prediction-markets-b3094207.html)"
+  },
+  "chains": [
+    {
+      "mode": "debate",
+      "draft": "**Four is my modal forecast; five is the main alternative.**\n\n- **Time remaining:** About 25 days. A formal announcement before January 1 counts even if the official leaves later.\n- **If nothing changes:** The supplied reporting supports four qualifying departures: Noem, Bondi, Gabbard, and Wiles. Miller’s promotion does not by itself establish that he left both of his original listed roles.\n- **If the trend continues:** Four departures over nearly two years imply substantially less than one additional departure at the same pace. Still, a post-midterm reshuffle could produce several announcements close together.\n- **Market expectations:** The cited range of three to five is a useful cross-check, but I give more weight to the reported departures and the question’s specific counting rules.\n- **Surprising low:** Three or fewer would likely require one of the four reported exits to be unsubstantiated or not qualify. **Surprising high:** Seven or more would require at least three additions to the reported count, potentially including Miller.\n\nI assign about 48% to four, 36% to five, 11% to six, 3% to seven or more, and 2% to three or fewer. The percentiles interpolate within integer outcome bins to meet the strictly increasing format; the resolved count will be a whole number of officials.\n\nPercentile 10: 3.67\nPercentile 20: 3.88\nPercentile 40: 4.29\nPercentile 60: 4.78\nPercentile 80: 5.33\nPercentile 90: 5.86",
+      "critique": "1. **The probability on five is not tied to a reason.** The draft says Miller's promotion \"does not by itself establish\" that he left the listed role, so he is treated as not counting. Without Miller, five requires a new departure among the remaining ~10 officials in about 25 days. The draft's own base-rate paragraph says that pace is well under one. The draft needs to say how much of the 36% on five comes from Miller counting and how much from a fresh exit. That split is missing.\n\n2. **Probability on six or more looks too high.** The draft gives 11% to six and 3% to seven or more, about 14% in total. Reaching six needs Miller to count plus one new departure, or two new departures, in under four weeks. That sits oddly with \"substantially less than one additional departure.\" Rubio, Bessent, Vought, Ratcliffe, Homan and Navarro have no reported exits, and nothing in the research points to an imminent one.\n\n3. **The Miller reading of the fine print is not worked through.** The \"more than one role\" rule clearly applies to Rubio (State and NSA). Miller's listed row is a single combined title: Deputy CoS for Policy and Homeland Security Advisor. If he became chief of staff, he plausibly vacated the Deputy CoS title. Whether he also dropped the Homeland Security Advisor title is unresolved. The draft waves at this instead of treating it as the main binary driver. The outcome is really bimodal: four if Miller does not count, five if he does, plus a small tail. A smoothed 48/36 split hides that.\n\n4. **The research is internally inconsistent, and the draft does not flag it.** It opens with \"At least 5 have already left,\" then says the confirmed count is 4. The Wiles, Gabbard and Miller claims lean on odd sources such as an \"agenticlearning\" forecast page. The draft treats all four departures as firm and puts only 2% on three or fewer. That is somewhat overconfident given the weak sourcing, though the Hill and Wikipedia citations for Noem and Bondi do help.\n\n5. **The market cross-check is dismissed without explanation.** The draft says it gives that evidence \"more weight\" to its own counting. A market range of 3–5 is consistent with the draft's centre, so this is not a real conflict. But the draft never says what the market was pricing: a different horizon, different counting rules, or an earlier date.\n\nDIRECTION: lower",
+      "final_text": "**Four remains my most likely outcome, but I’m lowering the forecast modestly.**\n\n1. **Correct: five needed a breakdown.** Of the 29% I now assign to exactly five, roughly 15 percentage points come from one fresh qualifying exit or announcement, 13 from Miller qualifying without another exit, and one from other combinations. Announcements before January 1 count even if the departure comes later.\n2. **Mostly correct: the upper tail was too heavy.** A low average departure rate doesn’t rule out a clustered reshuffle, but with about 25 days left and no clear evidence of imminent departures, I cut six or more from 14% to 7%.\n3. **Correct on Miller’s roles, not on bimodality.** His promotion makes it plausible he vacated the deputy chief of staff role, but it does not establish that he also left the homeland security adviser role. Both must qualify. That’s a key uncertainty, but a fresh announcement can also get the count to five.\n4. **Correct: the reporting warrants more caution.** The “at least five” claim contradicts the research’s own count. Noem and Bondi have stronger sourcing in the supplied material than Gabbard and Wiles, so I raise the chance of three or fewer from 2% to 9%.\n5. **Correct: the market range is consistent, not conflicting.** The supplied summary doesn’t establish its date or whether its rules and deadline match, so I use it only as a loose cross-check.\n\nMy revised probabilities are 9% for three or fewer, 55% for four, 29% for five, 6% for six, and 1% for seven or more. Percentiles interpolate within integer bins.\n\nPercentile 10: 3.52\nPercentile 20: 3.70\nPercentile 40: 4.06\nPercentile 60: 4.43\nPercentile 80: 5.05\nPercentile 90: 5.40",
+      "parsed": [
+        [
+          0.1,
+          3.52
+        ],
+        [
+          0.2,
+          3.7
+        ],
+        [
+          0.4,
+          4.06
+        ],
+        [
+          0.6,
+          4.43
+        ],
+        [
+          0.8,
+          5.05
+        ],
+        [
+          0.9,
+          5.4
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "**My modal forecast is 4 officials out.** I assign 55% to 4, 32% to 5, 10% to 6, and 3% to 7 or more.\n\n- **Time remaining and no-change outcome:** About 24 days remain. On the supplied reporting, Noem, Bondi, Gabbard, and Wiles qualify. If nothing changes or is clarified, the count stays at 4. Miller’s promotion alone does not establish that he left both listed roles.\n- **If the trend continues:** Four confirmed exits over nearly two years imply far less than one additional exit at the recent pace. A late-December announcement still counts even if the official leaves in 2027.\n- **Market expectations:** The reported range of 3–5 supports a finish near 4–5, but 3 is below the confirmed floor on the supplied evidence. First-term turnover is a useful warning about clustered departures, not a direct base rate for these 15 officials over the remaining weeks.\n- **Surprising low and high scenarios:** Below 4 would require a correction to the reporting or an unexpected resolution ruling. Reaching 7 or more would likely require a coordinated shake-up, or confirmation that Miller left both roles plus at least two other qualifying departures.\n\nThe outcome is an integer count of officials. The decimal percentiles interpolate within integer bins to meet the strictly increasing format; values below 4 do not indicate a forecast of fewer than four departures.\n\nPercentile 10: 3.68\nPercentile 20: 3.86\nPercentile 40: 4.23\nPercentile 60: 4.66\nPercentile 80: 5.28\nPercentile 90: 5.80",
+      "critique": "1. **Miller is misread under the fine print.** The \"must leave both roles\" clause applies to a person who holds more than one *listed* role. The listed Miller row is a single entry, \"Deputy Chief of Staff for Policy and Homeland Security Advisor\". Becoming Chief of Staff, which is Wiles's listed role and not his own, does not automatically make him a double-role holder. The draft treats his status as a coin flip, but its numbers lean toward \"doesn't count\" (55% on 4 versus 32% on 5).\n   - The criteria count an official who leaves the position, or whose agency announces that they will. Moving to Chief of Staff normally means vacating the Deputy CoS for Policy slot, since the White House would backfill it.\n   - The \"both roles\" clause would only bite if the Homeland Security Advisor title is read as a separate role that he keeps. The draft never works through this reading. It also leaves out that the research itself cannot settle whether he kept the HSA title, and that this is the main driver of 4 versus 5.\n\n2. **The research relies on weak sources.** The confirmed count rests partly on an \"agenticlearning\" forecast page and aggregator snippets. The draft treats the four departures as fully \"confirmed\" and puts almost no probability on a miscount, and it does the same for Miller. Its statement that \"below 4 would require a correction\" is overconfident, but the draft barely hedges it.\n\n3. **The base-rate logic is flawed.**\n   - \"Four exits over nearly two years imply far less than one additional\" misstates the pace. All four exits fell within about 8 months of 2026 (March to November), a much higher recent rate.\n   - Turnover is also clustered, with unresolved pressure on Hegseth, Patel, Lutnick and others. The draft dismisses this in one line.\n   - For about 24 days, the chance of at least one more exit among 9 or so remaining officials is plausibly 10–15%. That is non-trivial, and the draft's tail does not clearly reflect it.\n   - Announcements of future departures also count, which raises the chance further.\n\n4. **The percentiles contradict the stated distribution.** The draft assigns about 0% to values below 4, yet puts the 10th percentile at 3.68 and the 20th at 3.86. The \"interpolation\" explanation is an artifact, and the stated probabilities imply that these percentiles should be at or above 4. The percentiles also do not match the probability masses. The mass at 5 or more is 45%, but the median sits near 4.4. Because the distribution is integer-valued, the percentiles are fudged.\n\n5. **The market-evidence handling is muddled.** The draft cites a \"3–5\" market range as supporting 4–5, then dismisses the low end. It does not use the market signal to weigh whether Miller counts (5) or not (4).\n\nDIRECTION: higher",
+      "final_text": "**My forecast is 4 officials out, with 5 a close second.** I assign 2% to fewer than 4, 47% to 4, 39% to 5, 10% to 6, and 2% to 7 or more.\n\n1. **Miller — partly agree.** His promotion makes it likely he vacated the deputy chief of staff job, but it does not establish that he stopped serving as Homeland Security Advisor. One table row can name two roles; the fine print turns on what he held at opening, not on how many rows he occupies or what job he took later. Whether he left both is the main uncertainty between 4 and 5.\n2. **Evidence quality — agree.** Noem, Bondi, Gabbard, and Wiles are the best-supported qualifying departures in the supplied research, but the sources vary in strength. Four is my working count, not a guaranteed floor.\n3. **Turnover pace — partly agree.** All four reported exits occurred from March through November, so averaging across nearly two years understates the recent pace. Extrapolating only from the first exit to the last would also be misleading. With about 24 days left, I put the chance of at least one new qualifying departure or formal announcement, apart from Miller clarification, at roughly 15–20%. A coordinated shake-up could produce several.\n4. **Percentiles — agree.** The integer quantiles are 4, 4, 4, 5, 5, and 6. The hundredth-unit offsets below only break ties for the required format.\n5. **Market evidence — agree it deserves less weight.** The reported 3–5 range is broad context, not evidence that the market applied Miller’s two-role rule or incorporated all four reported departures.\n\nPercentile 10: 4.00\nPercentile 20: 4.01\nPercentile 40: 4.02\nPercentile 60: 5.00\nPercentile 80: 5.01\nPercentile 90: 6.00",
+      "parsed": [
+        [
+          0.1,
+          4.0
+        ],
+        [
+          0.2,
+          4.01
+        ],
+        [
+          0.4,
+          4.02
+        ],
+        [
+          0.6,
+          5.0
+        ],
+        [
+          0.8,
+          5.01
+        ],
+        [
+          0.9,
+          6.0
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "**My modal forecast is 4 officials, with about an 83% chance of 4 or 5.**\n\n- **Time remaining:** Roughly 24 days. A formal departure announcement counts even if the official stays in office into 2027.\n- **If nothing changes:** The supplied reporting supports four qualifying departures: Noem, Bondi, Gabbard, and Wiles. Miller’s promotion does not by itself establish that he left both of his original listed roles, so I would not count him on that evidence alone.\n- **If the trend continues:** Four departures over roughly 11 months imply about 0.3 additional departures in the remaining window at a steady pace. That is a better near-term anchor than first-term turnover across a broader set of jobs, though a year-end reshuffle could bunch announcements together.\n- **Market expectations:** The reported range of three to five is a useful cross-check, but I would discount it because the market may cover different officials or use different criteria. Four already appears to be the floor.\n- **Surprising low:** Below four would likely require a reporting error or a resolution dispute, not simply a quiet December.\n- **Surprising high:** Seven or more would likely require a coordinated reshuffle or a cascade of announcements. I put about 4% on that tail.\n\nThe outcome is a whole-number count of **officials**. To give strictly increasing percentiles, I interpolate within half-official bins around each integer; the fractional values are a reporting convention, not possible outcomes.\n\nPercentile 10: 3.73\nPercentile 20: 3.95\nPercentile 40: 4.41\nPercentile 60: 4.91\nPercentile 80: 5.42\nPercentile 90: 6.04",
+      "critique": "1. **The draft's treatment of Miller conflicts with its own distribution.** It says Miller should not be counted, and it gives 4 as the mode. But the percentiles (median about 4.65, 60th at 4.91, 80th at 5.42) put roughly 45–50% on 5 or more. Without Miller, 5 needs a new departure, and the draft's own estimate is only about 0.3 more in 24 days. The 5+ mass therefore either comes from the Miller ambiguity, which the draft never states, or it is a hidden contradiction. The draft should say what probability it gives Miller counting and why.\n\n   - The fine print says someone in more than one listed role must leave both. Miller's row combines Deputy Chief of Staff for Policy and Homeland Security Advisor. Becoming Chief of Staff plausibly vacates the Deputy CoS job, but he may keep Homeland Security Advisor. This is a real coin-flip-ish uncertainty, and the draft barely treats it as one.\n\n2. **The low tail is inconsistent with the text.** The draft says that a result below 4 \"would likely require a reporting error.\" Yet the 10th percentile of 3.73 implies about 10% on 3 or fewer. Either the prose or the numbers are wrong. Four confirmed departures with specific dates (Noem in March, Bondi in April, Gabbard on June 30, Wiles in November) put the floor firmly at 4, so the lower tail should be much thinner, around 2–3%.\n\n3. **The upper-tail logic is weak.** A steady-pace Poisson estimate gives about 0.3 more departures. The draft then cites a \"year-end reshuffle\" without evidence, and its percentiles put about 10% on 6 or more. Getting to 6 needs two new departures, or one plus Miller. That is hard to square with the 0.3 rate unless the draft argues for post-midterm clustering. It never mentions the post-midterm period, which historically is a reshuffle window and which is where Wiles's exit sits. The draft anchors on a flat rate and ignores this clustering. Hegseth, Patel and Lutnick are all under scrutiny, and the draft does not weigh them individually.\n\n4. **The market cross-check is dismissed without examination.** The \"3–5\" range comes from an Independent article whose URL looks like an older, pre-2026 piece. The draft calls the market \"different officials or criteria\" without checking. It should either flag the source as stale or not lean on it.\n\n5. **Minor points.** The research headline says \"at least 5\" but the body supports 4 confirmed plus the ambiguous Miller. The draft handled this correctly but should say plainly that its 5+ mass depends on one disputed case.\n\nDIRECTION: narrower",
+      "final_text": "**My forecast is 4 officials, with a 90% chance of 4 or 5.**\n\n1. **Miller:** The draft failed to quantify this uncertainty. I give him a 25% chance of counting. His promotion plausibly ends his deputy chief of staff role, but it does not establish that he also left or formally announced his departure as Homeland Security Advisor. The supplied evidence does not justify calling it a coin flip.\n2. **Lower tail:** The reviewer misreads the interpolation: 3.73 falls inside the bin for **4**, not 3. I assign 2% below 4 for a reporting or resolution surprise. The supplied reporting supports four departures: Noem, Bondi, Gabbard, and Wiles.\n3. **Upper tail:** The post-midterm window and Wiles’s reported exit make clustering plausible, but do not establish a broader reshuffle. Excluding Miller, I assign 76% to no additional qualifying departures or announcements, 20% to one, 3.5% to two, and 0.5% to three or more. That is close to the draft’s steady-pace estimate of 0.3. I rank Hegseth highest among the three flagged officials given the resignation calls, then Patel given the FBI resource scrutiny, then Lutnick, for whom the supplied research offers mostly speculation.\n4. **Market:** I drop the 3–5 cross-check because its timing and comparability are unverified, not because the URL proves it is stale.\n5. **Count:** The research supports four, not “at least five.” Miller is one route to five; a new qualifying departure or announcement is another.\n\nPercentiles interpolate within bins centered on whole officials; fractional values are not possible outcomes.\n\nPercentile 10: 3.64\nPercentile 20: 3.82\nPercentile 40: 4.18\nPercentile 60: 4.56\nPercentile 80: 5.16\nPercentile 90: 5.46",
+      "parsed": [
+        [
+          0.1,
+          3.64
+        ],
+        [
+          0.2,
+          3.82
+        ],
+        [
+          0.4,
+          4.18
+        ],
+        [
+          0.6,
+          4.56
+        ],
+        [
+          0.8,
+          5.16
+        ],
+        [
+          0.9,
+          5.46
+        ]
+      ]
+    }
+  ],
+  "calibration_notes": [],
+  "aggregation": {
+    "declared_percentiles": [
+      [
+        0.0,
+        -0.5
+      ],
+      [
+        0.0245380435,
+        0.5
+      ],
+      [
+        0.049076087,
+        1.5
+      ],
+      [
+        0.0736141304,
+        2.5
+      ],
+      [
+        0.0981521739,
+        3.5
+      ],
+      [
+        0.5658618421,
+        4.5
+      ],
+      [
+        0.8951444223,
+        5.5
+      ],
+      [
+        0.9056299801,
+        6.5
+      ],
+      [
+        0.9161155378,
+        7.5
+      ],
+      [
+        0.9266010956,
+        8.5
+      ],
+      [
+        0.9370866534,
+        9.5
+      ],
+      [
+        0.9475722112,
+        10.5
+      ],
+      [
+        0.9580577689,
+        11.5
+      ],
+      [
+        0.9685433267,
+        12.5
+      ],
+      [
+        0.9790288845,
+        13.5
+      ],
+      [
+        0.9895144422,
+        14.5
+      ],
+      [
+        1.0,
+        15.5
+      ]
+    ]
+  },
+  "final_prediction": {
+    "declared_percentiles": [
+      [
+        0.0,
+        -0.5
+      ],
+      [
+        0.0245380435,
+        0.5
+      ],
+      [
+        0.049076087,
+        1.5
+      ],
+      [
+        0.0736141304,
+        2.5
+      ],
+      [
+        0.0981521739,
+        3.5
+      ],
+      [
+        0.5658618421,
+        4.5
+      ],
+      [
+        0.8951444223,
+        5.5
+      ],
+      [
+        0.9056299801,
+        6.5
+      ],
+      [
+        0.9161155378,
+        7.5
+      ],
+      [
+        0.9266010956,
+        8.5
+      ],
+      [
+        0.9370866534,
+        9.5
+      ],
+      [
+        0.9475722112,
+        10.5
+      ],
+      [
+        0.9580577689,
+        11.5
+      ],
+      [
+        0.9685433267,
+        12.5
+      ],
+      [
+        0.9790288845,
+        13.5
+      ],
+      [
+        0.9895144422,
+        14.5
+      ],
+      [
+        1.0,
+        15.5
+      ]
+    ]
+  },
+  "comment": "\n# SUMMARY\n*Question*: How many of these 15 top US executive branch officials will be out before 2027?\n*Final Prediction*: Probability distribution:\n- 10.00% chance of value below 3.503951\n- 20.00% chance of value below 3.717759\n- 40.00% chance of value below 4.145374\n- 60.00% chance of value below 4.603674\n- 80.00% chance of value below 5.211055\n- 90.00% chance of value below 5.963073\n\n*Total Cost*: $0.3551 (estimated)\n*Time Spent*: 1.03 minutes\n*LLMs*: `{'default': {'original_model': 'openrouter/openai/gpt-6.2-sol', 'allowed_tries': 3, 'max_tokens': 12000, 'model': 'openrouter/openai/gpt-6.2-sol', 'temperature': 0.3, 'timeout': 180}, 'critic': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 3, 'max_tokens': 12000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.3, 'timeout': 180}, 'parser': {'original_model': 'openrouter/anthropic/claude-haiku-5.5', 'allowed_tries': 3, 'max_tokens': 4000, 'model': 'openrouter/anthropic/claude-haiku-5.5', 'temperature': 0.0, 'timeout': 90}, 'summarizer': {'original_model': 'openrouter/anthropic/claude-haiku-5.5', 'allowed_tries': 2, 'max_tokens': 2000, 'model': 'openrouter/anthropic/claude-haiku-5.5', 'temperature': 0.0, 'timeout': 60}, 'researcher': {'original_model': 'openrouter/perplexity/sonar-pro', 'allowed_tries': 3, 'max_tokens': 12000, 'model': 'openrouter/perplexity/sonar-pro', 'temperature': 0.3, 'timeout': 180}}`\n*Bot Name*: DebateBot\n\n\n## Report 1 Summary\n### Forecasts\n*Forecaster 1*: Probability distribution:\n- 10.00% chance of value below 3.64\n- 20.00% chance of value below 3.82\n- 40.00% chance of value below 4.18\n- 60.00% chance of value below 4.56\n- 80.00% chance of value below 5.16\n- 90.00% chance of value below 5.46\n\n*Forecaster 2*: Probability distribution:\n- 10.00% chance of value below 4.0\n- 20.00% chance of value below 4.01\n- 40.00% chance of value below 4.02\n- 60.00% chance of value below 5.0\n- 80.00% chance of value below 5.01\n- 90.00% chance of value below 6.0\n\n*Forecaster 3*: Probability distribution:\n- 10.00% chance of value below 3.52\n- 20.00% chance of value below 3.7\n- 40.00% chance of value below 4.06\n- 60.00% chance of value below 4.43\n- 80.00% chance of value below 5.05\n- 90.00% chance of value below 5.4\n\n\n\n### Research Summary\nSummarize research was disabled for this run\n\n\n# RESEARCH\n## Report 1 Research\n### Web search\n**At least 5** of the 15 officials have already left or formally announced departures before January 1, 2027:\n\n1. **Kristi Noem** — removed as Homeland Security secretary in March 2026.[1](https://thehill.com/homenews/administration/5817133-trump-cabinet-changes/)[10](https://en.wikipedia.org/wiki/List_of_dismissals_and_resignations_in_the_second_Trump_administration)  \n2. **Pam Bondi** — fired as attorney general in April 2026.[1](https://thehill.com/homenews/administration/5817133-trump-cabinet-changes/)[3](https://thehill.com/newsletters/morning-report/5814525-trump-fires-bondi-doj-shakeup/)  \n3. **Tulsi Gabbard** — left as director of national intelligence on June 30, after announcing her departure in May.[5](https://forecast.agenticlearning.ai/metaculus/537)[8](https://www.independent.co.uk/news/world/americas/us-politics/trump-cabinet-exits-prediction-markets-b3094207.html)  \n4. **Susie Wiles** — resigned as White House chief of staff on November 5–6; Stephen Miller replaced her.[5](https://forecast.agenticlearning.ai/metaculus/537)[7](https://www.al.com/politics/2026/12/prognosticators-say-trump-will-be-helpless-to-stop-this-tumult-from-coming-his-way.html)[15](https://www.newsweek.com/susie-wiles-exit-chief-of-staff-pete-hegseth-12672553)  \n5. **Stephen Miller** — because he held the listed deputy-chief-of-staff/policy-adviser role at the opening of the question, he would count only if he leaves that role too. His appointment as chief of staff does not itself establish that he left the listed role.[5](https://forecast.agenticlearning.ai/metaculus/537)[15](https://www.newsweek.com/susie-wiles-exit-chief-of-staff-pete-hegseth-12672553)\n\nTherefore, the **unambiguous confirmed count is 4**: Noem, Bondi, Gabbard, and Wiles. If Miller’s reassignment is treated as leaving his original listed position, the count is **5**, but the question’s rule requires him to leave both listed roles if he held both at the opening.\n\nThe available reporting also identifies **no confirmed departures** among Rubio, Bessent, Hegseth, Lutnick, Ratcliffe, Vought, Patel, Homan, or Navarro. There has been speculation about Hegseth, Patel, Lutnick, and others, but speculation does not satisfy the resolution criteria.[1](https://thehill.com/homenews/administration/5817133-trump-cabinet-changes/)[7](https://www.al.com/politics/2026/12/prognosticators-say-trump-will-be-helpless-to-stop-this-tumult-from-coming-his-way.html)[12](https://www.rawstory.com/amp/pete-hegseth-2678600977-2678600977)[15](https://www.newsweek.com/susie-wiles-exit-chief-of-staff-pete-hegseth-12672553) Prediction-market reporting placed the market’s likely total number of exits around **three to five**, consistent with a current outcome near **4–5**, rather than a larger cabinet-wide turnover.[8](https://www.independent.co.uk/news/world/americas/us-politics/trump-cabinet-exits-prediction-markets-b3094207.html)\n\n# FORECASTS\n\n## R1: Forecaster 1 Reasoning\n**My forecast is 4 officials, with a 90% chance of 4 or 5.**\n\n1. **Miller:** The draft failed to quantify this uncertainty. I give him a 25% chance of counting. His promotion plausibly ends his deputy chief of staff role, but it does not establish that he also left or formally announced his departure as Homeland Security Advisor. The supplied evidence does not justify calling it a coin flip.\n2. **Lower tail:** The reviewer misreads the interpolation: 3.73 falls inside the bin for **4**, not 3. I assign 2% below 4 for a reporting or resolution surprise. The supplied reporting supports four departures: Noem, Bondi, Gabbard, and Wiles.\n3. **Upper tail:** The post-midterm window and Wiles’s reported exit make clustering plausible, but do not establish a broader reshuffle. Excluding Miller, I assign 76% to no additional qualifying departures or announcements, 20% to one, 3.5% to two, and 0.5% to three or more. That is close to the draft’s steady-pace estimate of 0.3. I rank Hegseth highest among the three flagged officials given the resignation calls, then Patel given the FBI resource scrutiny, then Lutnick, for whom the supplied research offers mostly speculation.\n4. **Market:** I drop the 3–5 cross-check because its timing and comparability are unverified, not because the URL proves it is stale.\n5. **Count:** The research supports four, not “at least five.” Miller is one route to five; a new qualifying departure or announcement is another.\n\nPercentiles interpolate within bins centered on whole officials; fractional values are not possible outcomes.\n\nPercentile 10: 3.64\nPercentile 20: 3.82\nPercentile 40: 4.18\nPercentile 60: 4.56\nPercentile 80: 5.16\nPercentile 90: 5.46\n\n**Reviewer critique considered before the final answer:**\n1. **The draft's treatment of Miller conflicts with its own distribution.** It says Miller should not be counted, and it gives 4 as the mode. But the percentiles (median about 4.65, 60th at 4.91, 80th at 5.42) put roughly 45–50% on 5 or more. Without Miller, 5 needs a new departure, and the draft's own estimate is only about 0.3 more in 24 days. The 5+ mass therefore either comes from the Miller ambiguity, which the draft never states, or it is a hidden contradiction. The draft should say what probability it gives Miller counting and why.\n\n- The fine print says someone in more than one listed role must leave both. Miller's row combines Deputy Chief of Staff for Policy and Homeland Security Advisor. Becoming Chief of Staff plausibly vacates the Deputy CoS job, but he may keep Homeland Security Advisor. This is a real coin-flip-ish uncertainty, and the draft barely treats it as one.\n\n2. **The low tail is inconsistent with the text.** The draft says that a result below 4 \"would likely require a reporting error.\" Yet the 10th percentile of 3.73 implies about 10% on 3 or fewer. Either the prose or the numbers are wrong. Four confirmed departures with specific dates (Noem in March, Bondi in April, Gabbard on June 30, Wiles in November) put the floor firmly at 4, so the lower tail should be much thinner, around 2–3%.\n\n3. **The upper-tail logic is weak.** A steady-pace Poisson estimate gives about 0.3 more departures. The draft then cites a \"year-end reshuffle\" without evidence, and its percentiles put about 10% on 6 or more. Getting to 6 needs two new departures, or one plus Miller. That is hard to square with the 0.3 rate unless the draft argues for post-midterm clustering. It never mentions the post-midterm period, which historically is a reshuffle window and which is where Wiles's exit sits. The draft anchors on a flat rate and ignores this clustering. Hegseth, Patel and Lutnick are all under scrutiny, and the draft does not weigh them individually.\n\n4. **The market  …[truncated]\n\n\n## R1: Forecaster 2 Reasoning\n**My forecast is 4 officials out, with 5 a close second.** I assign 2% to fewer than 4, 47% to 4, 39% to 5, 10% to 6, and 2% to 7 or more.\n\n1. **Miller — partly agree.** His promotion makes it likely he vacated the deputy chief of staff job, but it does not establish that he stopped serving as Homeland Security Advisor. One table row can name two roles; the fine print turns on what he held at opening, not on how many rows he occupies or what job he took later. Whether he left both is the main uncertainty between 4 and 5.\n2. **Evidence quality — agree.** Noem, Bondi, Gabbard, and Wiles are the best-supported qualifying departures in the supplied research, but the sources vary in strength. Four is my working count, not a guaranteed floor.\n3. **Turnover pace — partly agree.** All four reported exits occurred from March through November, so averaging across nearly two years understates the recent pace. Extrapolating only from the first exit to the last would also be misleading. With about 24 days left, I put the chance of at least one new qualifying departure or formal announcement, apart from Miller clarification, at roughly 15–20%. A coordinated shake-up could produce several.\n4. **Percentiles — agree.** The integer quantiles are 4, 4, 4, 5, 5, and 6. The hundredth-unit offsets below only break ties for the required format.\n5. **Market evidence — agree it deserves less weight.** The reported 3–5 range is broad context, not evidence that the market applied Miller’s two-role rule or incorporated all four reported departures.\n\nPercentile 10: 4.00\nPercentile 20: 4.01\nPercentile 40: 4.02\nPercentile 60: 5.00\nPercentile 80: 5.01\nPercentile 90: 6.00\n\n**Reviewer critique considered before the final answer:**\n1. **Miller is misread under the fine print.** The \"must leave both roles\" clause applies to a person who holds more than one *listed* role. The listed Miller row is a single entry, \"Deputy Chief of Staff for Policy and Homeland Security Advisor\". Becoming Chief of Staff, which is Wiles's listed role and not his own, does not automatically make him a double-role holder. The draft treats his status as a coin flip, but its numbers lean toward \"doesn't count\" (55% on 4 versus 32% on 5).\n- The criteria count an official who leaves the position, or whose agency announces that they will. Moving to Chief of Staff normally means vacating the Deputy CoS for Policy slot, since the White House would backfill it.\n- The \"both roles\" clause would only bite if the Homeland Security Advisor title is read as a separate role that he keeps. The draft never works through this reading. It also leaves out that the research itself cannot settle whether he kept the HSA title, and that this is the main driver of 4 versus 5.\n\n2. **The research relies on weak sources.** The confirmed count rests partly on an \"agenticlearning\" forecast page and aggregator snippets. The draft treats the four departures as fully \"confirmed\" and puts almost no probability on a miscount, and it does the same for Miller. Its statement that \"below 4 would require a correction\" is overconfident, but the draft barely hedges it.\n\n3. **The base-rate logic is flawed.**\n- \"Four exits over nearly two years imply far less than one additional\" misstates the pace. All four exits fell within about 8 months of 2026 (March to November), a much higher recent rate.\n- Turnover is also clustered, with unresolved pressure on Hegseth, Patel, Lutnick and others. The draft dismisses this in one line.\n- For about 24 days, the chance of at least one more exit among 9 or so remaining officials is plausibly 10–15%. That is non-trivial, and the draft's tail does not clearly reflect it.\n- Announcements of future departures a …[truncated]\n\n\n## R1: Forecaster 3 Reasoning\n**Four remains my most likely outcome, but I’m lowering the forecast modestly.**\n\n1. **Correct: five needed a breakdown.** Of the 29% I now assign to exactly five, roughly 15 percentage points come from one fresh qualifying exit or announcement, 13 from Miller qualifying without another exit, and one from other combinations. Announcements before January 1 count even if the departure comes later.\n2. **Mostly correct: the upper tail was too heavy.** A low average departure rate doesn’t rule out a clustered reshuffle, but with about 25 days left and no clear evidence of imminent departures, I cut six or more from 14% to 7%.\n3. **Correct on Miller’s roles, not on bimodality.** His promotion makes it plausible he vacated the deputy chief of staff role, but it does not establish that he also left the homeland security adviser role. Both must qualify. That’s a key uncertainty, but a fresh announcement can also get the count to five.\n4. **Correct: the reporting warrants more caution.** The “at least five” claim contradicts the research’s own count. Noem and Bondi have stronger sourcing in the supplied material than Gabbard and Wiles, so I raise the chance of three or fewer from 2% to 9%.\n5. **Correct: the market range is consistent, not conflicting.** The supplied summary doesn’t establish its date or whether its rules and deadline match, so I use it only as a loose cross-check.\n\nMy revised probabilities are 9% for three or fewer, 55% for four, 29% for five, 6% for six, and 1% for seven or more. Percentiles interpolate within integer bins.\n\nPercentile 10: 3.52\nPercentile 20: 3.70\nPercentile 40: 4.06\nPercentile 60: 4.43\nPercentile 80: 5.05\nPercentile 90: 5.40\n\n**Reviewer critique considered before the final answer:**\n1. **The probability on five is not tied to a reason.** The draft says Miller's promotion \"does not by itself establish\" that he left the listed role, so he is treated as not counting. Without Miller, five requires a new departure among the remaining ~10 officials in about 25 days. The draft's own base-rate paragraph says that pace is well under one. The draft needs to say how much of the 36% on five comes from Miller counting and how much from a fresh exit. That split is missing.\n\n2. **Probability on six or more looks too high.** The draft gives 11% to six and 3% to seven or more, about 14% in total. Reaching six needs Miller to count plus one new departure, or two new departures, in under four weeks. That sits oddly with \"substantially less than one additional departure.\" Rubio, Bessent, Vought, Ratcliffe, Homan and Navarro have no reported exits, and nothing in the research points to an imminent one.\n\n3. **The Miller reading of the fine print is not worked through.** The \"more than one role\" rule clearly applies to Rubio (State and NSA). Miller's listed row is a single combined title: Deputy CoS for Policy and Homeland Security Advisor. If he became chief of staff, he plausibly vacated the Deputy CoS title. Whether he also dropped the Homeland Security Advisor title is unresolved. The draft waves at this instead of treating it as the main binary driver. The outcome is really bimodal: four if Miller does not count, five if he does, plus a small tail. A smoothed 48/36 split hides that.\n\n4. **The research is internally inconsistent, and the draft does not flag it.** It opens with \"At least 5 have already left,\" then says the confirmed count is 4. The Wiles, Gabbard and Miller claims lean on odd sources such as an \"agenticlearning\" forecast page. The draft treats all four departures as firm and puts only 2% on three or fewer. That is somewhat overconfident given the weak sourcing, though the Hill and Wikipedia citations for Noem and Bondi do help.\n\n5. **The market cr …[truncated]\n\n\n\n# METHOD\n3 independent chains of forecaster (openrouter/openai/gpt-6.2-sol) → critic (openrouter/anthropic/claude-sonnet-5.5) → revision; final = median across chains, then calibration guard-rails.\n\nCalibration applied to the final forecast:\n- No adjustment needed.",
+  "submitted": false,
+  "dry_run": true,
+  "cost_usd": 0.35511,
+  "seconds": 62.0
+}
