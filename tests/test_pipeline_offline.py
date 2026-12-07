@@ -264,3 +264,16 @@ def test_paused_does_nothing(monkeypatch):
     monkeypatch.setenv("BOT_PAUSED", "true")
     monkeypatch.setattr("sys.argv", ["run_bot.py"])
     assert run_bot.main() == 0
+
+
+def test_low_credit_fails_run_so_github_alerts(tmp_path, monkeypatch):
+    import run_bot
+
+    fake = FakeClient()
+    fake.get_all_open_questions_from_tournament = lambda t: []
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(run_bot, "openrouter_usage", lambda: {"usage": 18.5, "limit_remaining": 1.5})
+    orig_init = debate_bot.DebateBot.__init__
+    monkeypatch.setattr(debate_bot.DebateBot, "__init__", lambda self, **kw: orig_init(self, metaculus_client=fake, **kw))
+    monkeypatch.setattr("sys.argv", ["run_bot.py", "--mode", "test"])
+    assert run_bot.main() == 1

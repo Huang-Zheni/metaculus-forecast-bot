@@ -64,6 +64,13 @@ def question_block(question: MetaculusQuestion) -> str:
         {question.fine_print or "(none)"}
         {extra}
 
+        METACULUS CONVENTIONS (read carefully):
+        - Questions are forward-looking: unless the text says otherwise, assume the event
+          has NOT already happened as of when the question opened.
+        - "Before <date>" / "by <date>" means the event must happen in the window between
+          now and that date; check exactly which time zone and whether the date is inclusive.
+        - Only the resolution criteria and fine print decide the outcome, not the title.
+
         TODAY: {datetime.now(timezone.utc).strftime("%Y-%m-%d")}
         QUESTION CLOSES: {_fmt_dt(question.close_time)}
         SCHEDULED RESOLUTION: {_fmt_dt(question.scheduled_resolution_time)}
