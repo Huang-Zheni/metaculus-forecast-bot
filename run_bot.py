@@ -239,7 +239,13 @@ def main() -> int:
                 pred = ", ".join(f"{k}: {v:.0%}" for k, v in pred.items())
             elif isinstance(pred, dict) and "declared_percentiles" in pred:
                 pts = dict(pred["declared_percentiles"])
-                pred = "median≈" + str(min(pts.items(), key=lambda kv: abs(kv[0] - 0.5))[1]) if pts else "distribution"
+                med = min(pts.items(), key=lambda kv: abs(kv[0] - 0.5))[1] if pts else None
+                if med is None:
+                    pred = "distribution"
+                elif type(q).__name__ == "DateQuestion":
+                    pred = "median≈" + datetime.fromtimestamp(med, tz=timezone.utc).strftime("%Y-%m-%d")
+                else:
+                    pred = f"median≈{med:.4g}"
             status = "✅ submitted" if submit else "🧪 dry run"
             lines.append(f"| {status} | {link} | {str(pred)[:120]} | ${r.price_estimate or 0:.3f} |")
         elif isinstance(r, BudgetExceeded):
