@@ -26,8 +26,9 @@ permissions:
 
 jobs:
   forecast:
-    # Kill switch: set repository variable BOT_PAUSED=true to stop everything.
-    if: vars.BOT_PAUSED != 'true'
+    # Kill switch: repository variable BOT_PAUSED=true stops the SCHEDULED runs.
+    # Manual runs (Run workflow button) still work, so you can test while paused.
+    if: vars.BOT_PAUSED != 'true' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
