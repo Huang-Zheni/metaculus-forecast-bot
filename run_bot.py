@@ -88,6 +88,7 @@ def openrouter_usage() -> dict | None:
 
 MAX_OPEN_PER_TOURNAMENT = 150  # MiniBench ~60/round; seasonal opens questions gradually
 MAX_PAGES = 5
+LOW_CREDIT_USD = 2.0  # below this, fail the run so GitHub e-mails you
 
 
 def fetch_all_pages(client: MetaculusClient, tournament: str) -> list[MetaculusQuestion]:
@@ -271,6 +272,14 @@ def main() -> int:
             f"OpenRouter actual spend this run: **${spent:.3f}** · remaining credit: "
             f"{usage_after.get('limit_remaining', 'unlimited')}"
         )
+    low_credit = False
+    remaining = (usage_after or {}).get("limit_remaining")
+    if isinstance(remaining, (int, float)) and remaining < LOW_CREDIT_USD:
+        low_credit = True
+        lines.append(
+            f"🚨 OpenRouter credit almost empty (${remaining:.2f} left). New questions will fail "
+            "until you top up at https://openrouter.ai/settings/credits"
+        )
     if fetch_errors:
         lines.append("")
         lines.append("Fetch errors: " + "; ".join(fetch_errors))
@@ -289,7 +298,7 @@ def main() -> int:
     # not for one-off hiccups that the next run will retry.
     # A not-yet-existing tournament slug is expected; only alarm if EVERY fetch failed.
     all_fetches_failed = bool(tournaments) and len(fetch_errors) == len(tournaments)
-    return 1 if (persistent_failures or all_fetches_failed) else 0
+    return 1 if (persistent_failures or all_fetches_failed or low_credit) else 0
 
 
 if __name__ == "__main__":
