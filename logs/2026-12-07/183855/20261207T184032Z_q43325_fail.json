@@ -1,0 +1,65 @@
+{
+  "question_id": 43325,
+  "post_id": 43323,
+  "url": "https://www.metaculus.com/questions/43323",
+  "type": "NumericQuestion",
+  "title": "What will be Donald Trump's net approval on December 31, 2026?",
+  "background": "US President Donald Trump's net approval rating has long hovered between -10 and -20, with him holding an unprecedentedly [stable approval rating](https://en.wikipedia.org/wiki/Opinion_polling_on_the_first_Trump_presidency) during his first term.&#x20;\r\n\r\nDuring Trump's second term, his approval has moved more substantially, starting with a positive approval rating, before dropping into a negative rating, reaching the high teens as of December 2025.",
+  "resolution_criteria": "This question will resolve as Donald Trump's net approval rating on December 31, 2026, according to data from the [Silver Bulletin](https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin).",
+  "fine_print": "If data for December 31, 2026 are not published by the Silver Bulletin, this question will resolve as Trump's net approval on the latest available day in December. If Silver Bulletin ceases to publish Trump's approval rating, this question will be **annulled**.",
+  "close_time": "2026-12-31T00:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+  "tournaments": [
+    "bot-testing-area"
+  ],
+  "run_started_utc": "2026-12-07T18:39:04.479356+00:00",
+  "bounds": {
+    "lower": "-35.0",
+    "upper": "0.0",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "%"
+  },
+  "previous_failures": 0,
+  "research_sources": {
+    "Web search": "As of **December 4, 2026**, Silver Bulletin reports that **36% approve** of Donald Trump’s job performance and **61% disapprove**, implying a **net approval of −25 percentage points**.[1](https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin)\n\nKey context:\n\n- The rating had recently rebounded to 38% approval before declining again to 36%.[1](https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin)\n- Silver Bulletin’s latest update says Trump’s approval on trade was approximately **−29.8 net**, despite recent tariff announcements.[1](https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin)\n- The question will resolve using the Silver Bulletin figure published for **December 31, 2026**; if that date is unavailable, it will use the latest available December observation. The current figure is therefore an interim reading, not the final resolution."
+  },
+  "chains": [
+    {
+      "mode": "debate",
+      "draft": "**−25 percentage points is the best anchor.** The December 4 Silver Bulletin figures imply net approval of 36 − 61 = −25, subject to rounding. There are 24 days from December 7 to the target date. If little changes, I’d expect the year-end reading to remain near −25; sparse holiday polling could also leave an earlier December reading as the resolving value.\n\nApproval recently fell from 38% to 36%, but without the timing and corresponding disapproval figures, that doesn’t establish a net trend rate. A continued slide could put net approval near −28. No separate expert or market forecast is supplied, so I weight the recent overall average more heavily than either the trade-specific rating or Trump’s older historical range.\n\nMy median is **−25**. For a downside surprise, roughly two more voters in every hundred switching from approval to disapproval would move net approval to −29. An equivalent shift in reverse would put it at −21. I use those as the edges of my central 80% range: meaningful moves over a few weeks, without requiring a wholesale change in public opinion.\n\nPercentile 10: -29.0\nPercentile 20: -27.4\nPercentile 40: -25.7\nPercentile 60: -24.3\nPercentile 80: -22.6\nPercentile 90: -21.0",
+      "critique": "1. **Interval width is probably not a problem.** The 10th–90th range of −29 to −21 spans 8 points over 24 days. Silver Bulletin's average is smooth, and its typical month-scale moves are about 1–3 points. The range is therefore slightly generous, though it is defensible given tail risks such as a shock or a rally. Its justification, \"2 voters switch,\" is a rhetorical device and not an empirical volatility estimate. I would not widen it, and a modest narrowing around the center would also be fine.\n\n2. **The anchor should come from the exact decimal value.** The draft derives −25 from the rounded 36 and 61. Silver Bulletin publishes net approval to one decimal, and the true value could be anywhere from about −24 to −26. The draft should have used the published net figure. This is a small risk, but it shifts the center by up to about 1 point.\n\n3. **The \"sparse holiday polling\" caveat is mostly irrelevant.** Silver Bulletin updates its average daily, including at year-end, so the December 31 value will almost certainly exist. This does not change the forecast.\n\n4. **The draft ignores drift and mean reversion.** The background says approval was around −high teens in December 2025, and it is now −25. The draft builds in no drift in either direction. Post-midterm approval has historically been flat to slightly recovering, but the past year shows a downward trend. A symmetric distribution is reasonable, and nothing here is decisive.\n\n5. **The 38%→36% movement was handled correctly.** The draft rightly refuses to extrapolate it. The trade net of −29.8 is irrelevant to the resolution, and the draft treats it that way.\n\nNo substantive misreadings of the resolution criteria, units or timing. The arithmetic checks out: 24 days to the target date, and the ±4 net shifts are correct.\n\nDIRECTION: keep",
+      "final_text": "My median forecast is **−25% net approval** for December 31.\n\n1. **Interval:** I retain −29% to −21% as a judgmental central 80% range. Two voters per hundred switching from approval to disapproval would lower net approval by four points. That illustrates the size of the move, not its probability.\n2. **Anchor:** The published decimal net would be preferable, but the supplied December 4 figures are rounded: 36% approve minus 61% disapprove gives −25%. Rounding could shift that anchor by about one point in either direction; it gives no reason to adjust in a particular direction.\n3. **Timing:** Sparse polling does not itself imply a missing December 31 average. The latest available December reading is the fallback if the December 31 figure is absent and the series has not ceased publication. This does not change my forecast.\n4. **Drift:** The decline since December 2025 is worth considering, but two observations a year apart do not establish that the decline will continue over the remaining weeks. Nor is there strong evidence for a near-term rebound. I retain a symmetric forecast.\n5. **Recent indicators:** The drop from 38% to 36% approval lacks corresponding disapproval figures, so it does not establish the size of a net decline. The −29.8 trade rating measures a different outcome; overall job approval remains the relevant anchor.\n\nPercentile 10: -29.0\nPercentile 20: -27.4\nPercentile 40: -25.7\nPercentile 60: -24.3\nPercentile 80: -22.6\nPercentile 90: -21.0",
+      "parsed": [
+        [
+          0.1,
+          -29.0
+        ],
+        [
+          0.2,
+          -27.4
+        ],
+        [
+          0.4,
+          -25.7
+        ],
+        [
+          0.6,
+          -24.3
+        ],
+        [
+          0.8,
+          -22.6
+        ],
+        [
+          0.9,
+          -21.0
+        ]
+      ]
+    }
+  ],
+  "error": "ValueError: Expected at least 1.7999999999999998 successful predictions, but only got 1. Errors encountered: ['RateLimitError: litellm.RateLimitError: RateLimitError: OpenrouterException - {\"error\":{\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-astra-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"20\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1796668800000\"},\"limit_source\":\"openrouter_new_account\",\"remedy_hint\":\"New accounts are temporarily limited for this model. Please retry shortly.\",\"provider_name\":null,\"previous_errors\":[{\"code\":429,\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-astra-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\"},{\"code\":429,\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-astra-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\"},{\"code\":429,\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-astra-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\"}]}},\"user_id\":\"user_3N9cvbO1MGhLhu3YqZbZvgzh4RX\"}', 'RateLimitError: litellm.RateLimitError: RateLimitError: OpenrouterException - {\"error\":{\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-astra-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"20\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1796668800000\"},\"limit_source\":\"openrouter_new_account\",\"remedy_hint\":\"New accounts are temporarily limited for this model. Please retry shortly.\",\"provider_name\":null,\"previous_errors\":[{\"code\":429,\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-astra-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\"},{\"code\":429,\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-astra-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\"},{\"code\":429,\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-astra-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\"}]}},\"user_id\":\"user_3N9cvbO1MGhLhu3YqZbZvgzh4RX\"}']",
+  "submitted": false,
+  "cost_usd": 0.28252,
+  "seconds": 88.2
+}

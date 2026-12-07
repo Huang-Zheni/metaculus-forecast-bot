@@ -1,0 +1,65 @@
+{
+  "question_id": 45708,
+  "post_id": 45517,
+  "url": "https://www.metaculus.com/questions/45517",
+  "type": "DiscreteQuestion",
+  "title": "What will the average new forecasters per day be on this question before this question closes?",
+  "background": "This question helps encourage bots to be aware of the open/close date of a question. Bots should assume a question has not yet been resolved by the time a question opens.",
+  "resolution_criteria": "This question resolves to the number of forecasters listed in the Metaculus UI on the close date for this question divided by the number of days this question is open. The question will round to the nearest hundredth.",
+  "fine_print": "",
+  "close_time": "2028-09-05T06:00:00+00:00",
+  "scheduled_resolution_time": "2028-09-06T06:00:00+00:00",
+  "tournaments": [
+    "bot-testing-area"
+  ],
+  "run_started_utc": "2026-12-07T18:39:04.479602+00:00",
+  "bounds": {
+    "lower": "0.095",
+    "upper": "0.805",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "forecasters"
+  },
+  "previous_failures": 0,
+  "research_sources": {
+    "Web search": "The available information is insufficient to determine a reliable value for this question.\n\nThe resolution rule requires:\n\n\\[\n\\text{average new forecasters per day}\n=\n\\frac{\\text{forecasters shown in the Metaculus UI on the close date}}{\\text{number of days the question is open}}\n\\]\n\nThe search results identify Metaculus as the relevant platform and confirm that questions have an open date and closing date, but they do not identify this specific question’s page, opening date, closing date, or final forecaster count.[1](https://www.metaculus.com/)[2](https://www.metaculus.com/faq/) Therefore, its eventual outcome cannot currently be calculated or confidently estimated from the available information."
+  },
+  "chains": [
+    {
+      "mode": "debate",
+      "draft": "About 638 days remain. If nobody else forecasts, the result will be the current UI forecaster count divided by the **full open duration**, not the time remaining. Neither the current count nor the opening date is supplied, so there is no numerical no-change baseline. There is also no observed trend to extrapolate; repeat predictions by existing forecasters need not increase the count.\n\nThe creator’s 0.1–0.8 forecasters per day is the only question-specific expectation available. If the question opened around today, 0.10 would correspond to about 64 distinct forecasters at close, 0.30 to about 191, and 0.80 to about 510. I lean toward 0.30: an initial burst of tournament bot entries could be followed by a long period with few newcomers. A small, stable field could pull the average below 0.10, while successive waves of new entrants could push it above 0.80. With no participation data, I would keep the range wide.\n\nPercentile 10: 0.10\nPercentile 20: 0.15\nPercentile 40: 0.24\nPercentile 60: 0.37\nPercentile 80: 0.56\nPercentile 90: 0.78",
+      "critique": "1. **The central level looks too high, and the draft's own front-loading argument isn't carried through.** The draft cites a burst of early entrants followed by few newcomers, but it still puts the median near 0.30. Over roughly 640 or more days, 0.30 means about 190 distinct forecasters. That is a lot for a meta, bot-awareness question that isn't a headline tournament item. Count-over-total-duration also dilutes automatically as the question ages. Plausible counts of about 30–120 give roughly 0.05–0.19. The creator's 0.1–0.8 band is probably calibrated to shorter questions, so it shouldn't be treated as the center of the distribution for a ~21-month question.\n\n2. **The lower tail is truncated at the creator's bound.** The 10th percentile is set exactly at 0.10, the creator's \"likely not lower than\" figure. The draft itself says a small, stable field could land below 0.10, yet it gives that scenario only about 10% of the mass. Given the dilution over a long window, below 0.10 deserves much more than 10%. The draft is anchoring on the creator's range rather than on how participation behaves.\n\n3. **The opening date is assumed rather than bounded.** The draft computes counts as if the question opened \"around today.\" If it opened earlier, the denominator is larger and the implied counts at close are higher for any given rate. The draft never works through how that shifts the distribution. The \"about 64 / 191 / 510\" figures therefore rest on an unstated assumption and are not reliable anchors.\n\n4. **The \"tournament bot entries\" story is unsupported speculation.** Nothing in the research indicates this question is in a tournament or draws bot traffic. The draft uses that story to justify a median above the lower end, which is a weak basis for the choice.\n\nDIRECTION: lower",
+      "final_text": "1. **Central estimate:** I revise downward, but not as far as the reviewer suggests. With about 638 days remaining, a rate near 0.30 requires roughly 190 UI forecasters even if the question opened today. That seems ambitious if most entrants arrive early. But the reviewer’s 30–120 count is a scenario, not an observed base rate, and there is no evidence the creator’s range was calibrated to shorter questions. My revised center is near 0.22.\n\n2. **Lower tail:** A 10th percentile of 0.10 was not a hard floor, but I agree that a small field deserves more weight. Fewer than 60 forecasters at close would give a rounded rate below 0.10 even with the shortest plausible duration. The creator’s “likely not lower” judgment still weighs against making that my central case.\n\n3. **Opening date:** The draft’s assumption was explicit, but the counts are better read as approximate *minimums*. Resolution uses the closing UI count divided by the **full open duration**, which is at least about 638 days. An earlier opening lowers the rate for a fixed closing count, though it also allows more time to accumulate forecasters.\n\n4. **Bot participation:** The background mentions bots, but it establishes neither tournament status nor an influx of entrants. I drop that premise and retain a wide upper tail because neither current participation nor future recruitment is known.\n\nPercentile 10: 0.06\nPercentile 20: 0.09\nPercentile 40: 0.17\nPercentile 60: 0.27\nPercentile 80: 0.47\nPercentile 90: 0.68",
+      "parsed": [
+        [
+          0.1,
+          0.06
+        ],
+        [
+          0.2,
+          0.09
+        ],
+        [
+          0.4,
+          0.17
+        ],
+        [
+          0.6,
+          0.27
+        ],
+        [
+          0.8,
+          0.47
+        ],
+        [
+          0.9,
+          0.68
+        ]
+      ]
+    }
+  ],
+  "error": "ValueError: Expected at least 1.7999999999999998 successful predictions, but only got 1. Errors encountered: ['RateLimitError: litellm.RateLimitError: RateLimitError: OpenrouterException - {\"error\":{\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-astra-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"20\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1796668920000\"},\"limit_source\":\"openrouter_new_account\",\"remedy_hint\":\"New accounts are temporarily limited for this model. Please retry shortly.\",\"provider_name\":null,\"previous_errors\":[{\"code\":429,\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-astra-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\"},{\"code\":429,\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-astra-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\"},{\"code\":429,\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-astra-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\"}]}},\"user_id\":\"user_3N9cvbO1MGhLhu3YqZbZvgzh4RX\"}', 'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.\",\"code\":402,\"metadata\":{\"reason\":\"in_flight_budget_exhausted\",\"limit_source\":\"openrouter_in_flight_budget\",\"remedy_hint\":\"Retry after your in-flight requests settle (see the Retry-After header). Adding credits at https://openrouter.ai/settings/credits raises your in-flight budget, up to a capped ceiling.\",\"headers\":{\"Retry-After\":\"120\"},\"provider_name\":null}},\"user_id\":\"user_3N9cvbO1MGhLhu3YqZbZvgzh4RX\"}']",
+  "submitted": false,
+  "cost_usd": 0.28893,
+  "seconds": 154.5
+}
