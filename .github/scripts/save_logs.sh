@@ -15,7 +15,8 @@ for attempt in 1 2 3; do
   else
     git read-tree --empty
   fi
-  git add -f --ignore-removal -- logs state 2>/dev/null
+  # add only paths that exist: a missing path makes git add abort and commit nothing
+  for p in logs state; do [ -e "$p" ] && git add -f --ignore-removal -- "$p"; done
   TREE=$(git write-tree)
   if [ ${#PARENT[@]} -gt 0 ] && [ "$TREE" = "$(git rev-parse FETCH_HEAD^{tree})" ]; then
     echo "nothing new to save"; exit 0
