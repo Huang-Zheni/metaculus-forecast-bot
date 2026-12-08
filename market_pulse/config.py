@@ -27,10 +27,10 @@ def _b(name: str, default: bool) -> bool:
 
 @dataclass(frozen=True)
 class MPSettings:
-    # Comma-separated tournament slugs. 27Q1 does not exist yet (checked 2026-12-08);
-    # the slug follows the pattern of every earlier quarter (market-pulse-26q4, ...).
-    # A slug that does not exist yet simply returns no questions.
-    tournaments: str = field(default_factory=lambda: _env("MP_TOURNAMENTS", "market-pulse-27q1"))
+    # "auto" = every Market Pulse tournament that has not closed yet, found from the
+    # tournament list (so 27Q1 is picked up the day it opens, whatever its slug).
+    # Or a comma-separated list of slugs. A slug that does not exist yet returns nothing.
+    tournaments: str = field(default_factory=lambda: _env("MP_TOURNAMENTS", "auto"))
 
     # ---- update policy (see scheduler.py) -----------------------------------
     # Always (re)submit in the last N hours before a subquestion's spot scoring time

@@ -6,7 +6,7 @@ name: Market Pulse
 #   push to feature/market-pulse → offline tests + backtest on resolved 26Q3/26Q4
 #                                  questions + dry runs (NOTHING is submitted)
 #   Run workflow, mode=loop      → live: every 30 min for ~5.5 h, then hands over to
-#                                  the next run. Only runs if variable MP_ENABLED=true.
+#                                  the next run (unless variable MP_ENABLED=false).
 #   Run workflow, mode=once / dry_run / backtest → single run for testing.
 # Stop: set variable MP_ENABLED=false and cancel the running loop.
 
@@ -78,13 +78,13 @@ jobs:
         run: uv run python run_market_pulse.py --dry-run --fixture tests/fixtures/market_pulse_26q4.json --now 2026-12-06T23:30:00Z
       - name: Dry run — live tournaments now
         if: github.event_name == 'push' || inputs.mode == 'dry_run'
-        run: uv run python run_market_pulse.py --dry-run --tournament "${{ inputs.tournaments || 'market-pulse-27q1,market-pulse-26q4' }}"
+        run: uv run python run_market_pulse.py --dry-run --tournament "${{ inputs.tournaments || 'auto' }}"
       - name: Save logs to bot-logs
         if: always()
         run: .github/scripts/save_logs.sh || true
 
   live:
-    if: github.event_name == 'workflow_dispatch' && (inputs.mode == 'loop' || inputs.mode == 'once') && vars.MP_ENABLED == 'true'
+    if: github.event_name == 'workflow_dispatch' && (inputs.mode == 'loop' || inputs.mode == 'once') && vars.MP_ENABLED != 'false'
     runs-on: ubuntu-latest
     timeout-minutes: 355
     steps:
@@ -114,7 +114,7 @@ jobs:
             sleep $(( (1800 - (now - 300) % 1800) ))
           done
       - name: Start the next loop run
-        if: always() && inputs.mode == 'loop' && vars.MP_ENABLED == 'true'
+        if: always() && inputs.mode == 'loop' && vars.MP_ENABLED != 'false'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run market_pulse.yaml --ref "${{ github.ref_name }}" -f mode=loop -f tournaments="${{ inputs.tournaments }}"

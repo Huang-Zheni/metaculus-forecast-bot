@@ -96,6 +96,9 @@ def main() -> int:
             print("❌ METACULUS_TOKEN is missing.")
             return 1
         api = MetaculusAPI()
+        if slugs == ["auto"]:
+            slugs = api.active_tournaments(now)
+            logging.info(f"active Market Pulse tournaments: {slugs}")
         statuses = ("open", "closed", "resolved") if args.backtest else ("open",)
         posts = []
         for s in slugs:

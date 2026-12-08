@@ -50,15 +50,15 @@ uv run pytest -q tests/test_market_pulse.py                     # 離線測試
 
 GitHub Actions（`.github/workflows/market_pulse.yaml`）：
 - 推送到 `feature/market-pulse`：跑測試、結算公式比對、回測、dry-run，**不會送出**。
-- 合併到 main 之後：Actions → Market Pulse → Run workflow → `mode=loop`（必須先把 repository variable `MP_ENABLED` 設成 `true`）。
+- 合併到 main 之後：Actions → Market Pulse → Run workflow → `mode=loop`，之後每次 run 結束前會自動接續下一次。
 - 停止：把 `MP_ENABLED` 改成 `false`，再取消正在跑的 run。
 
 ## 可調參數（GitHub Variables）
 
 | 變數 | 預設 | 說明 |
 |---|---|---|
-| `MP_ENABLED` | （未設） | `true` 才會實際送出 |
-| `MP_TOURNAMENTS` | `market-pulse-27q1` | 27Q1 還沒建立，slug 是照往例推測的 |
+| `MP_ENABLED` | （未設＝啟用） | 設成 `false` 就暫停（跟主賽的 `BOT_PAUSED` 同一種做法） |
+| `MP_TOURNAMENTS` | `auto` | 自動找出所有還沒結束的 Market Pulse 賽事（27Q1 一開放就會接上），也可以手動填 slug |
 | `MP_LLM_ENABLED` | `true` | 財報類題組要不要用 LLM |
 | `MP_MAX_RUN_COST_USD` | `3` | 每次 run 的 LLM 費用上限 |
 | `MP_EARNINGS_DATES` | （空） | 手動指定財報日，例如 `NVDA:2027-02-24,AAPL:2027-01-28`；沒填就用研究模型每天查一次 |

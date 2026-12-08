@@ -278,3 +278,12 @@ def test_spec_from_title_only(pid, kind, tickers, fld, fred):
     p["group_of_questions"]["resolution_criteria"] = p["group_of_questions"]["fine_print"] = ""
     s = build_spec(p)
     assert (s.kind, s.tickers, s.price_field, s.fred_series) == (kind, tickers, fld, fred)
+
+
+def test_active_tournament_fallback(monkeypatch):
+    """Tournament list unreachable → naming-pattern guesses for this and next quarter."""
+    from market_pulse.api import MetaculusAPI
+
+    api = MetaculusAPI(token="x")
+    monkeypatch.setattr(api, "_req", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("offline")))
+    assert api.active_tournaments(datetime(2026, 12, 8, tzinfo=timezone.utc)) == ["market-pulse-26q4", "market-pulse-27q1"]

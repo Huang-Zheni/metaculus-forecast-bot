@@ -88,6 +88,38 @@ class MetaculusAPI:
         except ValueError:
             return post
 
+    def active_tournaments(self, now, prefix: str = "market-pulse") -> list[str]:
+        """
+        Slugs of Market Pulse tournaments that have not closed yet (so a new quarter
+        is picked up without anyone confirming its slug). Falls back to the naming
+        pattern market-pulse-<yy>q<n> for this and next quarter.
+        """
+        slugs: list[str] = []
+        try:
+            r = self._req("GET", f"{BASE}/projects/tournaments/")
+            self.fetch_log.append({"tournament_list": r.status_code})
+            if r.status_code == 200:
+                js = r.json()
+                items = js if isinstance(js, list) else js.get("results", [])
+                for t in items:
+                    slug = (t.get("slug") or "")
+                    close = t.get("close_date") or t.get("forecasting_end_date")
+                    if not slug.startswith(prefix):
+                        continue
+                    if close:
+                        from datetime import datetime
+                        if datetime.fromisoformat(close.replace("Z", "+00:00")) < now:
+                            continue
+                    slugs.append(slug)
+        except Exception as e:  # noqa: BLE001
+            self.fetch_log.append({"tournament_list_error": repr(e)[:200]})
+        if not slugs:
+            q = (now.month - 1) // 3 + 1
+            nq = q % 4 + 1
+            ny = now.year + (1 if q == 4 else 0)
+            slugs = [f"{prefix}-{now.year % 100}q{q}", f"{prefix}-{ny % 100}q{nq}"]
+        return sorted(set(slugs))
+
     def post_forecasts(self, forecasts: list[dict]) -> None:
         """forecasts: [{"question": id, "continuous_cdf": [...]}, ...] — one atomic request."""
         payload = [{"source": "api", **f} for f in forecasts]
