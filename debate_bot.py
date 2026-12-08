@@ -91,7 +91,7 @@ class DebateBot(FallTemplateBot2026):
         self._traces: dict[str, dict] = {}
         self._question_semaphore = asyncio.Semaphore(settings.max_concurrent_questions)
         mk = lambda m: GeneralLlm(  # noqa: E731
-            model=m, temperature=0.3, timeout=settings.llm_timeout_s, allowed_tries=3,
+            model=m, temperature=0.3, timeout=settings.llm_timeout_s, allowed_tries=settings.llm_allowed_tries,
             max_tokens=settings.max_output_tokens,
         )
         super().__init__(
@@ -108,7 +108,7 @@ class DebateBot(FallTemplateBot2026):
             llms={
                 "default": mk(settings.forecaster_model),
                 "critic": mk(settings.critic_model),
-                "parser": GeneralLlm(model=settings.parser_model, temperature=0.0, timeout=90, allowed_tries=3, max_tokens=4000),
+                "parser": GeneralLlm(model=settings.parser_model, temperature=0.0, timeout=90, allowed_tries=settings.llm_allowed_tries, max_tokens=4000),
                 "summarizer": GeneralLlm(model=settings.parser_model, temperature=0.0, max_tokens=2000),
                 "researcher": self._make_researcher(settings),
             },
@@ -127,7 +127,7 @@ class DebateBot(FallTemplateBot2026):
             }
         return GeneralLlm(
             model=settings.research_model, temperature=0.3, timeout=settings.llm_timeout_s,
-            allowed_tries=3, max_tokens=settings.max_output_tokens, **extra,
+            allowed_tries=settings.llm_allowed_tries, max_tokens=settings.max_output_tokens, **extra,
         )
 
     @classmethod

@@ -78,17 +78,20 @@ class Settings:
     )
     search_context_size: str = field(default_factory=lambda: _env("SEARCH_CONTEXT", "high"))
     llm_timeout_s: int = field(default_factory=lambda: _env_int("LLM_TIMEOUT_S", 180))
+    # New OpenRouter accounts are limited to ~20 requests/min per model and reject
+    # calls when in-flight reservations exceed the balance: retry patiently.
+    llm_allowed_tries: int = field(default_factory=lambda: _env_int("LLM_ALLOWED_TRIES", 6))
     # Cap on output tokens per call (incl. reasoning). Without a cap, OpenRouter
     # reserves credit for the model's max (65k tokens) on every call.
     max_output_tokens: int = field(
-        default_factory=lambda: _env_int("MAX_OUTPUT_TOKENS", 12000)
+        default_factory=lambda: _env_int("MAX_OUTPUT_TOKENS", 8000)
     )
 
     # ---- Pipeline shape ----------------------------------------------------
     # Independent forecaster→critic→revise chains per question; final = median.
     n_chains: int = field(default_factory=lambda: _env_int("N_CHAINS", 3))
     max_concurrent_questions: int = field(
-        default_factory=lambda: _env_int("MAX_CONCURRENT_QUESTIONS", 4)
+        default_factory=lambda: _env_int("MAX_CONCURRENT_QUESTIONS", 2)
     )
     question_timeout_s: int = field(
         default_factory=lambda: _env_int("QUESTION_TIMEOUT_S", 900)
