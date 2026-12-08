@@ -1,0 +1,31 @@
+{
+  "question_id": 45708,
+  "post_id": 45517,
+  "url": "https://www.metaculus.com/questions/45517",
+  "type": "DiscreteQuestion",
+  "title": "What will the average new forecasters per day be on this question before this question closes?",
+  "background": "This question helps encourage bots to be aware of the open/close date of a question. Bots should assume a question has not yet been resolved by the time a question opens.",
+  "resolution_criteria": "This question resolves to the number of forecasters listed in the Metaculus UI on the close date for this question divided by the number of days this question is open. The question will round to the nearest hundredth.",
+  "fine_print": "",
+  "close_time": "2028-09-05T06:00:00+00:00",
+  "scheduled_resolution_time": "2028-09-06T06:00:00+00:00",
+  "tournaments": [
+    "bot-testing-area"
+  ],
+  "run_started_utc": "2026-12-08T05:39:14.628521+00:00",
+  "bounds": {
+    "lower": "0.095",
+    "upper": "0.805",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "forecasters"
+  },
+  "previous_failures": 0,
+  "research_sources": {
+    "Web search": "## Current status\n\n- **This is a numeric question, not a Yes/No question.** It resolves to the number of forecasters shown in Metaculus’s UI at close, divided by the number of days the question was open, rounded to two decimals.\n- The Metaculus question page currently shows a **community estimate of 0.347 forecasters per day** and lists **553 forecasters**. The search-feed snapshot shows 459, so the displayed count appears to vary by snapshot; in any case, the resolution criterion uses the count **on the close date**, not today’s count. ([metaculus.com](https://www.metaculus.com/questions/45517/average-forecasters-for-fall-futureeval/))\n- **It has not resolved yet:** the question page still offers “Predict share.” So there is no final outcome to report from current information. ([metaculus.com](https://www.metaculus.com/questions/45517/average-forecasters-for-fall-futureeval/))\n\n## Relevant context\n\nThe question is titled **“Average Forecasters for Fall FutureEval.”** Its outcome depends on participation on Metaculus over the question’s open period, rather than on an external event. Metaculus’s Fall 2026 FutureEval tournament is a relevant source of potential platform activity, but the page currently lists no key factors explaining forecaster growth. ([metaculus.com](https://www.metaculus.com/questions/45517/average-forecasters-for-fall-futureeval/))\n\n**Bottom line:** 0.347/day is the current estimate, not the resolved value; the final number requires the close-date forecaster count and the full open duration.\n\n**Sources:**\n- [1](https://www.metaculus.com/questions/45517/average-forecasters-for-fall-futureeval/)"
+  },
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.\",\"code\":402,\"metadata\":{\"reason\":\"in_flight_budget_exhausted\",\"limit_source\":\"openrouter_in_flight_budget\",\"remedy_hint\":\"Retry after your in-flight requests settle (see the Retry-After header). Adding credits at https://openrouter.ai/settings/credits raises your in-flight budget, up to a capped ceiling.\",\"headers\":{\"Retry-After\":\"120\"},\"provider_name\":null}},\"user_id\":\"user_3N9cvbO1MGhLhu3YqZbZvgzh4RX\"}\\', \\'RateLimitError: litellm.RateLimitError: RateLimitError: OpenrouterException - {\"error\":{\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-sol-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"20\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1796708460000\"},\"limit_source\":\"openrouter_new_account\",\"remedy_hint\":\"New accounts are temporarily limited for this model. Please retry shortly.\",\"provider_name\":null,\"previous_errors\":[{\"code\":429,\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-sol-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\"},{\"code\":429,\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-sol-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\"},{\"code\":429,\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-sol-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\"}]}},\"user_id\":\"user_3N9cvbO1MGhLhu3YqZbZvgzh4RX\"}\\', \\'RateLimitError: litellm.RateLimitError: RateLimitError: OpenrouterException - {\"error\":{\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-sol-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"20\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1796708460000\"},\"limit_source\":\"openrouter_new_account\",\"remedy_hint\":\"New accounts are temporarily limited for this model. Please retry shortly.\",\"provider_name\":null,\"previous_errors\":[{\"code\":429,\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-sol-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\"},{\"code\":429,\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-sol-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\"},{\"code\":429,\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-sol-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\"}]}},\"user_id\":\"user_3N9cvbO1MGhLhu3YqZbZvgzh4RX\"}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.12528,
+  "seconds": 107.7
+}
