@@ -1,0 +1,160 @@
+{
+ "now": "2026-12-06T23:30:00+00:00",
+ "submit": false,
+ "groups": [
+  {
+   "post_id": 46007,
+   "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "kind": "spread",
+   "subs": [
+    {
+     "qid": 46204,
+     "label": "Dec 7 - Dec 18",
+     "decision": "first forecast",
+     "p10_p50_p90": [
+      -11.416633244873042,
+      0.02714245595302645,
+      12.031575042043606
+     ],
+     "info": {
+      "model": "joint FHS",
+      "pair": "CL=F-ES=F",
+      "price_field": "close",
+      "data_through": "2026-12-04",
+      "P0_date": "2026-12-04",
+      "P1_date": "2026-12-18",
+      "sim_days": 10,
+      "live_fraction": 0.0,
+      "realised_pp": 0.0,
+      "daily_vol_pct": {
+       "CL=F": 2.621,
+       "ES=F": 1.272
+      },
+      "corr_1y": -0.369,
+      "implied": {
+       "CL=F": {
+        "iv_index": "^OVX",
+        "iv": 41.45000076293945
+       },
+       "ES=F": {
+        "iv_index": "^VIX",
+        "iv": 21.670000076293945
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "post_id": 46012,
+   "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026?",
+   "kind": "spread",
+   "subs": [
+    {
+     "qid": 46228,
+     "label": "Dec 7 - Dec 18",
+     "decision": "first forecast",
+     "p10_p50_p90": [
+      -15.0,
+      1.698064407014894,
+      15.0
+     ],
+     "info": {
+      "model": "joint FHS",
+      "pair": "NVDA-AAPL",
+      "price_field": "adjclose",
+      "data_through": "2026-12-04",
+      "P0_date": "2026-12-04",
+      "P1_date": "2026-12-18",
+      "sim_days": 10,
+      "live_fraction": 0.0,
+      "realised_pp": 0.0,
+      "daily_vol_pct": {
+       "NVDA": 6.204,
+       "AAPL": 1.392
+      },
+      "corr_1y": 0.097
+     }
+    }
+   ]
+  },
+  {
+   "post_id": 46014,
+   "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of Q4 2026?",
+   "kind": "level",
+   "subs": [
+    {
+     "qid": 46240,
+     "label": "Dec 7 - Dec 18",
+     "decision": "first forecast",
+     "p10_p50_p90": [
+      4.807614680134496,
+      5.042386230183374,
+      5.285241766824665
+     ],
+     "info": {
+      "model": "FHS on daily changes",
+      "series": "DGS10",
+      "level0": 5.026,
+      "fred_through": "2026-12-03",
+      "target_date": "2026-12-18",
+      "sim_days": 10,
+      "daily_sd_pp": 0.0568,
+      "proxy": "^TNX",
+      "adj_pp": -0.054,
+      "proxy_through": "2026-12-04"
+     }
+    }
+   ]
+  },
+  {
+   "post_id": 46010,
+   "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026?",
+   "kind": "level",
+   "subs": []
+  },
+  {
+   "post_id": 46015,
+   "title": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026?",
+   "kind": "vixmax",
+   "subs": [
+    {
+     "qid": 46246,
+     "label": "Dec 7 - Dec 18",
+     "decision": "first forecast",
+     "p10_p50_p90": [
+      21.932327118491937,
+      24.36702264741787,
+      30.39418585695851
+     ],
+     "info": {
+      "model": "VIX analogs since 1990",
+      "ref_level": 21.67,
+      "live": false,
+      "data_through": "2026-12-04",
+      "days_ahead": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "observed_max": null,
+      "effective_analogs": 2703
+     }
+    }
+   ]
+  },
+  {
+   "post_id": 46016,
+   "title": "What will be NVIDIA's forward guidance in its Q3 FY2027 earnings release?",
+   "kind": "other",
+   "subs": []
+  }
+ ]
+}
