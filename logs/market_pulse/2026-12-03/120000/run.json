@@ -12,9 +12,9 @@
      "label": "Dec 7 - Dec 18",
      "decision": "first forecast",
      "p10_p50_p90": [
-      -11.577611372370388,
-      -0.22534066021276772,
-      11.547260455832808
+      -14.966006996365522,
+      -0.38041170704674143,
+      14.998973969989214
      ],
      "info": {
       "model": "joint FHS",
@@ -56,7 +56,7 @@
      "decision": "first forecast",
      "p10_p50_p90": [
       -15.0,
-      -2.0333980437011383,
+      -3.228032274618122,
       15.0
      ],
      "info": {
@@ -144,7 +144,7 @@
      "decision": "first forecast",
      "p10_p50_p90": [
       18.439556725042994,
-      21.12941827812233,
+      21.129418277456065,
       26.664382884885978
      ],
      "info": {
@@ -177,28 +177,28 @@
    "subs": [],
    "llm": {
     "reason": "2 sub-question(s) never forecast",
-    "cost": 0.213,
+    "cost": 0.1933,
     "percentiles": {
      "46248": {
-      "0.05": 129.993,
-      "0.1": 129.996,
-      "0.25": 129.99849999999998,
+      "0.05": 129.97500000000002,
+      "0.1": 129.98250000000002,
+      "0.25": 129.994,
       "0.5": 130.0,
-      "0.75": 130.00150000000002,
-      "0.9": 130.004,
-      "0.95": 130.007
+      "0.75": 130.006,
+      "0.9": 130.01749999999998,
+      "0.95": 130.02499999999998
      },
      "46249": {
-      "0.05": 71.4993,
-      "0.1": 71.4996,
-      "0.25": 71.49985,
+      "0.05": 71.4975,
+      "0.1": 71.49825,
+      "0.25": 71.4994,
       "0.5": 71.5,
-      "0.75": 71.50015,
-      "0.9": 71.5004,
-      "0.95": 71.5007
+      "0.75": 71.5006,
+      "0.9": 71.50175,
+      "0.95": 71.5025
      }
     },
-    "reasoning": "- **Revenue (46248):** The supplied NVIDIA outlook gives $130.0 billion ±3%. The midpoint is $130.0 billion, which resolves to **$130 billion**.\n- **GAAP gross margin (46249):** The same outlook gives a range of 71.0%–72.0%. The midpoint is **71.5%**, already at the required precision.\n\nBoth questions resolve from the same published outlook, not from actual Q4 results. The percentile spreads are intentionally narrow and strictly increasing; all listed percentiles round to the published resolution values.\n\n{\"46248\":{\"0.05\":129.99,\"0.1\":129.995,\"0.25\":129.998,\"0.5\":130.0,\"0.75\":130.002,\"0.9\":130.005,\"0.95\":130.01},\"46249\":{\"0.05\":71.499,\"0.1\":71.4995,\"0.25\":71.4998,\"0.5\":71.5,\"0.75\":71.5002,\"0.9\":71.5005,\"0.95\":71.501}}"
+    "reasoning": "Both questions resolve on the Q4 outlook in the same published NVIDIA release, not on Q4 actuals or analyst estimates. The revenue guidance of $130.0B ±3% has a midpoint of **$130B** after rounding. The GAAP gross-margin range of 71.0%–72.0% has a midpoint of **71.5%**. The narrow percentile spreads keep each distribution strictly increasing while staying well within its resolution rounding interval.\n\n{\n  \"46248\": {\"0.05\": 129.99, \"0.1\": 129.995, \"0.25\": 129.998, \"0.5\": 130.0, \"0.75\": 130.002, \"0.9\": 130.005, \"0.95\": 130.01},\n  \"46249\": {\"0.05\": 71.499, \"0.1\": 71.4995, \"0.25\": 71.4998, \"0.5\": 71.5, \"0.75\": 71.5002, \"0.9\": 71.5005, \"0.95\": 71.501}\n}"
    }
   }
  ]
