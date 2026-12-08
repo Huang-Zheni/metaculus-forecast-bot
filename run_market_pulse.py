@@ -60,6 +60,7 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--backtest", action="store_true")
     ap.add_argument("--tournament", help="comma-separated slugs (default: MP_TOURNAMENTS)")
+    ap.add_argument("--tune", action="store_true", help="with --backtest: try width multipliers")
     ap.add_argument("--fixture", help="JSON file with {'results': [posts]} instead of the API")
     ap.add_argument("--verify-resolutions", action="store_true",
                     help="compare computed vs official 26Q4 resolutions (tests/fixtures/market_pulse_official.json)")
@@ -111,6 +112,9 @@ def main() -> int:
     if args.backtest:
         from market_pulse.backtest import backtest
         rows, report = backtest(posts, cfg)
+        if args.tune:
+            from market_pulse.backtest import tune
+            report += "\n\n" + tune(posts, cfg)
         print(report)
         out = Path("logs/market_pulse/backtest") / now.strftime("%Y-%m-%d_%H%M%S")
         out.mkdir(parents=True, exist_ok=True)

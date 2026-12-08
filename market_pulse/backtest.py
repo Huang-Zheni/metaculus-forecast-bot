@@ -18,7 +18,7 @@ from datetime import timedelta
 
 import numpy as np
 
-from market_pulse.cdf import Grid, log_score_at
+from market_pulse.cdf import Grid, cdf_quantiles, log_score_at
 from market_pulse.config import MPSettings
 from market_pulse.data import MarketData
 from market_pulse.realized import as_resolution, realized_value
@@ -94,8 +94,10 @@ def backtest(posts: list[dict], cfg: MPSettings, md_full: MarketData | None = No
                 continue
             g = Grid.from_question(q)
             u = pit(cdf, g, res)
+            q10, q50, q90 = cdf_quantiles(cdf, g)
             rows.append({
                 "post": post["id"], "qid": q["id"], "label": q.get("label"), "kind": spec.kind,
+                "p10": round(q10, 3), "p50": round(q50, 3), "p90": round(q90, 3), "info": info,
                 "group": post.get("title", "")[:70], "resolution": res, "source": source,
                 "score": round(log_score_at(cdf, g, res), 2), "pit": round(u, 3),
                 "in50": 0.25 <= u <= 0.75, "in80": 0.1 <= u <= 0.9,
@@ -121,3 +123,21 @@ def backtest(posts: list[dict], cfg: MPSettings, md_full: MarketData | None = No
     if not rows:
         lines.append("No resolved market sub-questions found.")
     return rows, "\n".join(lines)
+
+
+def tune(posts: list[dict], cfg: MPSettings, md_full: MarketData | None = None) -> str:
+    """Mean score per width multiplier and model kind (same downloads reused)."""
+    from dataclasses import replace
+    md_full = md_full or MarketData()
+    grid = {"spread": ("width_spread", [1.0, 1.25, 1.5, 1.75, 2.0, 2.5]),
+            "level": ("width_level", [0.8, 1.0, 1.25, 1.5]),
+            "vixmax": ("width_vixmax", [0.8, 1.0, 1.25, 1.5])}
+    lines = ["## Width tuning (mean score vs uniform; 80% coverage)", "", "| kind | width | n | score | 80% cover |", "|---|---|---|---|---|"]
+    for kind, (attr, values) in grid.items():
+        for v in values:
+            c = replace(cfg, **{attr: v}, n_sims=min(cfg.n_sims, 8000))
+            rows, _ = backtest(posts, c, md_full)
+            rs = [r for r in rows if "score" in r and r["kind"] == kind]
+            if rs:
+                lines.append(f"| {kind} | {v} | {len(rs)} | {np.mean([r['score'] for r in rs]):+.1f} | {np.mean([r['in80'] for r in rs]):.0%} |")
+    return "\n".join(lines)
