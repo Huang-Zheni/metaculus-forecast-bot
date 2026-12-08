@@ -1,0 +1,389 @@
+{
+ "_note": "Trimmed copy of real Market Pulse 26Q4 groups (fetched 2026-12-08). Statuses/close times of the 'Dec 7 - Dec 18' and NVIDIA rows adjusted so they are open at --now 2026-12-03T12:00:00Z.",
+ "results": [
+  {
+   "id": 46007,
+   "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "status": "open",
+   "projects": {
+    "tournament": [
+     {
+      "id": 33131,
+      "slug": "market-pulse-26q4"
+     }
+    ]
+   },
+   "group_of_questions": {
+    "description": "",
+    "resolution_criteria": "Each subquestion will resolve as the difference between the percent total price return of [Crude Oil Futures (CL)](https://finance.yahoo.com/quote/CL%3DF/history/) and that of [S\\&P 500 Futures (ES)](https://finance.yahoo.com/quote/ES%3DF/history/) for the corresponding biweekly period, according to Yahoo Finance data.\n\nReturns will be calculated as follows: If P0 is the Close price of a company stock on the last trading day or half-day *before* the start of the period and P1 is the Close price of the stock on the last trading day *of* the designated period",
+    "fine_print": "* If ES outperforms CL, the subquestion resolves negative.",
+    "questions": [
+     {
+      "id": 46204,
+      "label": "Dec 7 - Dec 18",
+      "type": "numeric",
+      "scaling": {
+       "range_min": -25,
+       "range_max": 25,
+       "zero_point": null,
+       "open_upper_bound": true,
+       "open_lower_bound": true,
+       "inbound_outcome_count": 200
+      },
+      "open_lower_bound": true,
+      "open_upper_bound": true,
+      "unit": "pp",
+      "open_time": "2026-11-30T17:00:00Z",
+      "scheduled_close_time": "2026-12-07T04:00:00Z",
+      "spot_scoring_time": "2026-12-07T04:00:00Z",
+      "cp_reveal_time": "2026-12-04T17:00:00Z",
+      "status": "open",
+      "resolution": null
+     },
+     {
+      "id": 46203,
+      "label": "Nov 23 - Dec 4",
+      "type": "numeric",
+      "scaling": {
+       "range_min": -25,
+       "range_max": 25,
+       "zero_point": null,
+       "open_upper_bound": true,
+       "open_lower_bound": true,
+       "inbound_outcome_count": 200
+      },
+      "open_lower_bound": true,
+      "open_upper_bound": true,
+      "unit": "pp",
+      "open_time": "2026-11-16T17:00:00Z",
+      "scheduled_close_time": "2026-11-23T04:00:00Z",
+      "spot_scoring_time": "2026-11-23T04:00:00Z",
+      "cp_reveal_time": "2026-11-20T17:00:00Z",
+      "status": "resolved",
+      "resolution": "-6.32"
+     },
+     {
+      "id": 46205,
+      "label": "Dec 21 - Jan 1",
+      "type": "numeric",
+      "scaling": {
+       "range_min": -25,
+       "range_max": 25,
+       "zero_point": null,
+       "open_upper_bound": true,
+       "open_lower_bound": true,
+       "inbound_outcome_count": 200
+      },
+      "open_lower_bound": true,
+      "open_upper_bound": true,
+      "unit": "pp",
+      "open_time": "2026-12-14T17:00:00Z",
+      "scheduled_close_time": "2026-12-21T04:00:00Z",
+      "spot_scoring_time": "2026-12-21T04:00:00Z",
+      "cp_reveal_time": "2026-12-18T17:00:00Z",
+      "status": "upcoming",
+      "resolution": null
+     }
+    ]
+   }
+  },
+  {
+   "id": 46012,
+   "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026?",
+   "status": "open",
+   "projects": {
+    "tournament": [
+     {
+      "id": 33131,
+      "slug": "market-pulse-26q4"
+     }
+    ]
+   },
+   "group_of_questions": {
+    "description": "",
+    "resolution_criteria": "Each subquestion will resolve as the difference between the percent stock price return of [NVDA](https://finance.yahoo.com/quote/NVDA/history/) and that of [AAPL](https://finance.yahoo.com/quote/AAPL/history/) for the corresponding biweekly period, according to Yahoo Finance data.\n\nReturns will be calculated as follows: If P0 is the Adj Close price of a company stock on the last trading day or half-day *before* the start of the period",
+    "fine_print": "",
+    "questions": [
+     {
+      "id": 46228,
+      "label": "Dec 7 - Dec 18",
+      "type": "numeric",
+      "scaling": {
+       "range_min": -15,
+       "range_max": 15,
+       "zero_point": null,
+       "open_upper_bound": true,
+       "open_lower_bound": true,
+       "inbound_outcome_count": 200
+      },
+      "open_lower_bound": true,
+      "open_upper_bound": true,
+      "unit": "pp",
+      "open_time": "2026-11-30T17:00:00Z",
+      "scheduled_close_time": "2026-12-07T04:00:00Z",
+      "spot_scoring_time": "2026-12-07T04:00:00Z",
+      "cp_reveal_time": "2026-12-04T17:00:00Z",
+      "status": "open",
+      "resolution": null
+     },
+     {
+      "id": 46226,
+      "label": "Nov 9 - Nov 20",
+      "type": "numeric",
+      "scaling": {
+       "range_min": -15,
+       "range_max": 15,
+       "zero_point": null,
+       "open_upper_bound": true,
+       "open_lower_bound": true,
+       "inbound_outcome_count": 200
+      },
+      "open_lower_bound": true,
+      "open_upper_bound": true,
+      "unit": "pp",
+      "open_time": "2026-11-02T17:00:00Z",
+      "scheduled_close_time": "2026-11-09T04:00:00Z",
+      "spot_scoring_time": "2026-11-09T04:00:00Z",
+      "cp_reveal_time": "2026-11-06T17:00:00Z",
+      "status": "resolved",
+      "resolution": "below_lower_bound"
+     }
+    ]
+   }
+  },
+  {
+   "id": 46014,
+   "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of Q4 2026?",
+   "status": "open",
+   "projects": {
+    "tournament": [
+     {
+      "id": 33131,
+      "slug": "market-pulse-26q4"
+     }
+    ]
+   },
+   "group_of_questions": {
+    "description": "",
+    "resolution_criteria": "Each subquestion will resolve as the last available daily value of the U.S. Treasury Securities at 10-Year Constant Maturity published on the [FRED website](https://fred.stlouisfed.org/series/DGS10) for the final calendar day (typically the final Friday) of the corresponding biweekly period.",
+    "fine_print": "",
+    "questions": [
+     {
+      "id": 46240,
+      "label": "Dec 7 - Dec 18",
+      "type": "discrete",
+      "scaling": {
+       "range_min": 4.255,
+       "range_max": 6.255,
+       "zero_point": null,
+       "open_upper_bound": true,
+       "open_lower_bound": true,
+       "inbound_outcome_count": 200
+      },
+      "open_lower_bound": true,
+      "open_upper_bound": true,
+      "unit": "pp",
+      "open_time": "2026-11-30T17:00:00Z",
+      "scheduled_close_time": "2026-12-07T04:00:00Z",
+      "spot_scoring_time": "2026-12-07T04:00:00Z",
+      "cp_reveal_time": "2026-12-04T17:00:00Z",
+      "status": "open",
+      "resolution": null
+     },
+     {
+      "id": 46239,
+      "label": "Nov 23 - Dec 4",
+      "type": "discrete",
+      "scaling": {
+       "range_min": 4.255,
+       "range_max": 6.255,
+       "zero_point": null,
+       "open_upper_bound": true,
+       "open_lower_bound": true,
+       "inbound_outcome_count": 200
+      },
+      "open_lower_bound": true,
+      "open_upper_bound": true,
+      "unit": "pp",
+      "open_time": "2026-11-16T17:00:00Z",
+      "scheduled_close_time": "2026-11-23T04:00:00Z",
+      "spot_scoring_time": "2026-11-23T04:00:00Z",
+      "cp_reveal_time": "2026-11-20T17:00:00Z",
+      "status": "resolved",
+      "resolution": "5.01"
+     }
+    ]
+   }
+  },
+  {
+   "id": 46010,
+   "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026?",
+   "status": "open",
+   "projects": {
+    "tournament": [
+     {
+      "id": 33131,
+      "slug": "market-pulse-26q4"
+     }
+    ]
+   },
+   "group_of_questions": {
+    "description": "",
+    "resolution_criteria": "Each subquestion will resolve as the last available daily value of the ICE BofA US High Yield OAS published on the [FRED website](https://fred.stlouisfed.org/series/BAMLH0A0HYM2) for the final calendar day.",
+    "fine_print": "",
+    "questions": [
+     {
+      "id": 47055,
+      "label": "Dec 7 - Dec 18 (wider range)",
+      "type": "discrete",
+      "scaling": {
+       "range_min": 1.745,
+       "range_max": 4.755,
+       "zero_point": null,
+       "open_upper_bound": true,
+       "open_lower_bound": true,
+       "inbound_outcome_count": 301
+      },
+      "open_lower_bound": true,
+      "open_upper_bound": true,
+      "unit": "pp",
+      "open_time": "2026-11-30T16:00:00Z",
+      "scheduled_close_time": "2026-12-07T04:00:00Z",
+      "spot_scoring_time": "2026-12-04T13:00:00Z",
+      "cp_reveal_time": "2026-12-04T13:00:00Z",
+      "status": "open",
+      "resolution": null
+     }
+    ]
+   }
+  },
+  {
+   "id": 46015,
+   "title": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026?",
+   "status": "open",
+   "projects": {
+    "tournament": [
+     {
+      "id": 33131,
+      "slug": "market-pulse-26q4"
+     }
+    ]
+   },
+   "group_of_questions": {
+    "description": "",
+    "resolution_criteria": "Each subquestion will resolve as the maximum intraday value of the VIX recorded from the market open on the first Monday to the market close on the last Friday of the specified biweekly period. Specifically, it will resolve as the highest HIGH value for the relevant days in the CSV published [on the Cboe website](https://www.cboe.com/tradable_products/vix/vix_historical_data/).",
+    "fine_print": "",
+    "questions": [
+     {
+      "id": 46246,
+      "label": "Dec 7 - Dec 18",
+      "type": "numeric",
+      "scaling": {
+       "range_min": 10,
+       "range_max": 50,
+       "zero_point": null,
+       "open_upper_bound": true,
+       "open_lower_bound": true,
+       "inbound_outcome_count": 200
+      },
+      "open_lower_bound": true,
+      "open_upper_bound": true,
+      "unit": "pp",
+      "open_time": "2026-11-30T17:00:00Z",
+      "scheduled_close_time": "2026-12-07T04:00:00Z",
+      "spot_scoring_time": "2026-12-07T04:00:00Z",
+      "cp_reveal_time": "2026-12-04T17:00:00Z",
+      "status": "open",
+      "resolution": null
+     },
+     {
+      "id": 46245,
+      "label": "Nov 23 - Dec 4",
+      "type": "numeric",
+      "scaling": {
+       "range_min": 10,
+       "range_max": 50,
+       "zero_point": null,
+       "open_upper_bound": true,
+       "open_lower_bound": true,
+       "inbound_outcome_count": 200
+      },
+      "open_lower_bound": true,
+      "open_upper_bound": true,
+      "unit": "pp",
+      "open_time": "2026-11-16T17:00:00Z",
+      "scheduled_close_time": "2026-11-23T04:00:00Z",
+      "spot_scoring_time": "2026-11-23T04:00:00Z",
+      "cp_reveal_time": "2026-11-20T17:00:00Z",
+      "status": "resolved",
+      "resolution": "35.08"
+     }
+    ]
+   }
+  },
+  {
+   "id": 46016,
+   "title": "What will be NVIDIA's forward guidance in its Q3 FY2027 earnings release?",
+   "status": "open",
+   "projects": {
+    "tournament": [
+     {
+      "id": 33131,
+      "slug": "market-pulse-26q4"
+     }
+    ]
+   },
+   "group_of_questions": {
+    "description": "",
+    "resolution_criteria": "This question will resolve as the midpoint of the guidance range for Q4 FY2027 as stated in NVIDIA's Outlook section of its Q3 FY2027 earnings press release. Revenue in billions rounded to the nearest billion; gross margin to the nearest tenth of a percent.",
+    "fine_print": "",
+    "questions": [
+     {
+      "id": 46248,
+      "label": "Revenue",
+      "type": "discrete",
+      "scaling": {
+       "range_min": 117.5,
+       "range_max": 135.5,
+       "zero_point": null,
+       "open_upper_bound": true,
+       "open_lower_bound": true,
+       "inbound_outcome_count": 18
+      },
+      "open_lower_bound": true,
+      "open_upper_bound": true,
+      "unit": "Billion $",
+      "open_time": "2026-10-07T20:00:00Z",
+      "scheduled_close_time": "2026-12-17T11:00:00Z",
+      "spot_scoring_time": "2026-12-17T11:00:00Z",
+      "cp_reveal_time": "2026-12-15T11:00:00Z",
+      "status": "open",
+      "resolution": null
+     },
+     {
+      "id": 46249,
+      "label": "Gross margin (GAAP)",
+      "type": "discrete",
+      "scaling": {
+       "range_min": 68.95,
+       "range_max": 73.05,
+       "zero_point": null,
+       "open_upper_bound": true,
+       "open_lower_bound": true,
+       "inbound_outcome_count": 41
+      },
+      "open_lower_bound": true,
+      "open_upper_bound": true,
+      "unit": "%",
+      "open_time": "2026-10-07T20:00:00Z",
+      "scheduled_close_time": "2026-12-17T11:00:00Z",
+      "spot_scoring_time": "2026-12-17T11:00:00Z",
+      "cp_reveal_time": "2026-12-15T11:00:00Z",
+      "status": "open",
+      "resolution": null
+     }
+    ]
+   }
+  }
+ ]
+}
