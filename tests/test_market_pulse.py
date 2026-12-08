@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import zlib
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -51,7 +52,7 @@ class FakeMD(MarketData):
         self.end, self.vol = end, vol
 
     def _series(self, name, kind):
-        rng = np.random.default_rng(abs(hash(name)) % 2**32)
+        rng = np.random.default_rng(zlib.crc32(name.encode()))
         ds = _days(self.end, 2600)
         if kind == "price":
             r = rng.normal(0, self.vol, len(ds))
