@@ -23,6 +23,7 @@ class MetaculusAPI:
     def __init__(self, token: str | None = None, timeout: int = 30) -> None:
         self.token = token or os.getenv("METACULUS_TOKEN", "")
         self.timeout = timeout
+        self.fetch_log: list[dict] = []  # diagnostics, written to the run logs
 
     @property
     def _headers(self) -> dict:
@@ -46,11 +47,15 @@ class MetaculusAPI:
                       ("with_cp", "true"), ("include_descriptions", "true")]
             params += [("statuses", s) for s in statuses]
             r = self._req("GET", f"{BASE}/posts/", params=params)
-            if r.status_code == 404:
-                return []
+            entry = {"slug": slug, "offset": offset, "http": r.status_code}
+            self.fetch_log.append(entry)
+            if r.status_code in (400, 404):  # unknown / not-yet-created tournament
+                entry["body"] = r.text[:300]
+                return posts
             r.raise_for_status()
             js = r.json()
             batch = js.get("results", [])
+            entry["raw"] = len(batch)
             # The API ignores unknown tournament slugs on some versions: keep only
             # posts that really belong to this tournament.
             for p in batch:
@@ -59,6 +64,7 @@ class MetaculusAPI:
                     t.get("slug") for t in proj.get("question_series", [])}
                 if slug in slugs or str(slug).isdigit():
                     posts.append(p)
+            entry["kept"] = len(posts)
             if not js.get("next") or not batch:
                 break
             offset += len(batch)

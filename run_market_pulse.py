@@ -33,6 +33,26 @@ from market_pulse.config import MPSettings  # noqa: E402
 from market_pulse.runner import Runner  # noqa: E402
 
 
+def _write_fetch_debug(api, posts: list[dict], now: datetime) -> None:
+    """What the API returned (for diagnosing from the bot-logs branch)."""
+    from market_pulse.spec import build_spec
+    out = {"fetch": api.fetch_log, "posts": []}
+    for p in posts:
+        g = p.get("group_of_questions") or {}
+        try:
+            k = build_spec(p).kind
+        except Exception as e:  # noqa: BLE001
+            k = f"error {e!r}"
+        out["posts"].append({"id": p.get("id"), "title": (p.get("title") or "")[:80], "status": p.get("status"),
+                             "kind": k, "n_sub": len(g.get("questions") or []),
+                             "group_rc_len": len(g.get("resolution_criteria") or ""),
+                             "sub_status": sorted({q.get("status") for q in g.get("questions") or []} - {None}),
+                             "keys": sorted(g.keys())[:20]})
+    d = Path("logs/market_pulse/fetch") / now.strftime("%Y-%m-%d_%H%M%S")
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "fetch.json").write_text(json.dumps(out, indent=1, default=str))
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -61,9 +81,15 @@ def main() -> int:
         statuses = ("open", "closed", "resolved") if args.backtest else ("open",)
         posts = []
         for s in slugs:
-            got = api.tournament_posts(s, statuses)
+            try:
+                got = api.tournament_posts(s, statuses)
+            except Exception as e:  # noqa: BLE001 — one bad slug must not stop the others
+                logging.error(f"{s}: fetch failed: {e}")
+                api.fetch_log.append({"slug": s, "error": repr(e)[:300]})
+                got = []
             logging.info(f"{s}: {len(got)} post(s)")
             posts += got
+        _write_fetch_debug(api, posts, now)
 
     if args.backtest:
         from market_pulse.backtest import backtest
