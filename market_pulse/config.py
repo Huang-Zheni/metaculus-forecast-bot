@@ -69,7 +69,7 @@ class MPSettings:
     # Per-path lognormal vol-of-vol (fattens tails for parameter uncertainty).
     vol_of_vol: float = field(default_factory=lambda: _f("MP_VOL_OF_VOL", 0.25))
     # Global width multiplier per model kind ("spread", "level", "vixmax").
-    width_spread: float = field(default_factory=lambda: _f("MP_WIDTH_SPREAD", 1.0))
+    width_spread: float = field(default_factory=lambda: _f("MP_WIDTH_SPREAD", 1.3))  # backtest 26Q2–26Q4: 80% cover ≈ 77%
     width_level: float = field(default_factory=lambda: _f("MP_WIDTH_LEVEL", 1.0))
     width_vixmax: float = field(default_factory=lambda: _f("MP_WIDTH_VIXMAX", 1.0))
 
