@@ -56,7 +56,7 @@
      "decision": "first forecast",
      "p10_p50_p90": [
       -15.0,
-      -3.228032274618122,
+      -3.2280345786008215,
       15.0
      ],
      "info": {
@@ -177,28 +177,28 @@
    "subs": [],
    "llm": {
     "reason": "2 sub-question(s) never forecast",
-    "cost": 0.1933,
+    "cost": 0.1505,
     "percentiles": {
      "46248": {
-      "0.05": 129.97500000000002,
-      "0.1": 129.98250000000002,
-      "0.25": 129.994,
+      "0.05": 129.97,
+      "0.1": 129.98,
+      "0.25": 129.99,
       "0.5": 130.0,
-      "0.75": 130.006,
-      "0.9": 130.01749999999998,
-      "0.95": 130.02499999999998
+      "0.75": 130.01,
+      "0.9": 130.02,
+      "0.95": 130.03
      },
      "46249": {
-      "0.05": 71.4975,
-      "0.1": 71.49825,
-      "0.25": 71.4994,
+      "0.05": 71.497,
+      "0.1": 71.498,
+      "0.25": 71.499,
       "0.5": 71.5,
-      "0.75": 71.5006,
-      "0.9": 71.50175,
-      "0.95": 71.5025
+      "0.75": 71.501,
+      "0.9": 71.502,
+      "0.95": 71.503
      }
     },
-    "reasoning": "Both questions resolve on the Q4 outlook in the same published NVIDIA release, not on Q4 actuals or analyst estimates. The revenue guidance of $130.0B ±3% has a midpoint of **$130B** after rounding. The GAAP gross-margin range of 71.0%–72.0% has a midpoint of **71.5%**. The narrow percentile spreads keep each distribution strictly increasing while staying well within its resolution rounding interval.\n\n{\n  \"46248\": {\"0.05\": 129.99, \"0.1\": 129.995, \"0.25\": 129.998, \"0.5\": 130.0, \"0.75\": 130.002, \"0.9\": 130.005, \"0.95\": 130.01},\n  \"46249\": {\"0.05\": 71.499, \"0.1\": 71.4995, \"0.25\": 71.4998, \"0.5\": 71.5, \"0.75\": 71.5002, \"0.9\": 71.5005, \"0.95\": 71.501}\n}"
+    "reasoning": "Both outcomes follow from the same November 17 NVIDIA earnings release, which predates the December 3 cutoff. The question asks for the guidance printed in that release, not for Q4 actuals, so historical beats and later developments do not widen either forecast.\n\n- **46248 — Revenue:** The midpoint of $130.0 billion ±3% is **$130 billion**, rounded to the nearest billion.\n- **46249 — GAAP gross margin:** The midpoint of 71.0%–72.0% is **71.5%**, rounded to the nearest tenth of a percentage point.\n\nThe percentiles are narrowly spaced around the published values to satisfy the strictly increasing requirement.\n\n{\n  \"46248\": {\"0.05\": 129.97, \"0.1\": 129.98, \"0.25\": 129.99, \"0.5\": 130.0, \"0.75\": 130.01, \"0.9\": 130.02, \"0.95\": 130.03},\n  \"46249\": {\"0.05\": 71.497, \"0.1\": 71.498, \"0.25\": 71.499, \"0.5\": 71.5, \"0.75\": 71.501, \"0.9\": 71.502, \"0.95\": 71.503}\n}"
    }
   }
  ]

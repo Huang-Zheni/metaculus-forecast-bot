@@ -10,4 +10,4 @@
 | 🧪 | 46016 | Revenue | llm | 129.6 / 130 / 130.4 | 2 sub-question(s) never forecast |
 | 🧪 | 46016 | Gross margin (GAAP) | llm | 71.46 / 71.5 / 71.54 | 2 sub-question(s) never forecast |
 
-LLM cost this run: $0.215
+LLM cost this run: $0.172

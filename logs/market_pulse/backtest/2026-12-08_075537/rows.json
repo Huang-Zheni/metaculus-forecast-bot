@@ -1,0 +1,4615 @@
+[
+ {
+  "post": 46015,
+  "qid": 46245,
+  "label": "Nov 23 - Dec 4",
+  "kind": "vixmax",
+  "p10": 34.661,
+  "p50": 41.609,
+  "p90": 50.0,
+  "info": {
+   "model": "VIX analogs since 1990",
+   "ref_level": 35.89,
+   "live": false,
+   "data_through": "2026-11-20",
+   "days_ahead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "observed_max": null,
+   "effective_analogs": 84
+  },
+  "group": "What will be the maximum intraday value of the VIX over these biweekly",
+  "resolution": 35.08,
+  "source": "computed",
+  "score": 38.34,
+  "pit": 0.119,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 46015,
+  "qid": 46243,
+  "label": "Oct 26 - Nov 6",
+  "kind": "vixmax",
+  "p10": 19.415,
+  "p50": 21.807,
+  "p90": 28.094,
+  "info": {
+   "model": "VIX analogs since 1990",
+   "ref_level": 19.45,
+   "live": false,
+   "data_through": "2026-10-23",
+   "days_ahead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "observed_max": null,
+   "effective_analogs": 2332
+  },
+  "group": "What will be the maximum intraday value of the VIX over these biweekly",
+  "resolution": 28.36,
+  "source": "computed",
+  "score": -8.19,
+  "pit": 0.905,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 46015,
+  "qid": 46244,
+  "label": "Nov 9 - Nov 20",
+  "kind": "vixmax",
+  "p10": 25.383,
+  "p50": 29.253,
+  "p90": 38.423,
+  "info": {
+   "model": "VIX analogs since 1990",
+   "ref_level": 25.64,
+   "live": false,
+   "data_through": "2026-11-06",
+   "days_ahead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "observed_max": null,
+   "effective_analogs": 699
+  },
+  "group": "What will be the maximum intraday value of the VIX over these biweekly",
+  "resolution": 40.03,
+  "source": "computed",
+  "score": -43.45,
+  "pit": 0.918,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 46015,
+  "qid": 46242,
+  "label": "Oct 12 - Oct 23",
+  "kind": "vixmax",
+  "p10": 15.286,
+  "p50": 17.178,
+  "p90": 21.862,
+  "info": {
+   "model": "VIX analogs since 1990",
+   "ref_level": 14.84,
+   "live": false,
+   "data_through": "2026-10-09",
+   "days_ahead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "observed_max": null,
+   "effective_analogs": 3711
+  },
+  "group": "What will be the maximum intraday value of the VIX over these biweekly",
+  "resolution": 22.31,
+  "source": "computed",
+  "score": 5.12,
+  "pit": 0.912,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 46014,
+  "qid": 46236,
+  "label": "Oct 12 - Oct 23",
+  "kind": "level",
+  "p10": 5.046,
+  "p50": 5.247,
+  "p90": 5.453,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "DGS10",
+   "level0": 5.233,
+   "fred_through": "2026-10-08",
+   "target_date": "2026-10-23",
+   "sim_days": 10,
+   "daily_sd_pp": 0.0483,
+   "proxy": "^TNX",
+   "adj_pp": 0.013,
+   "proxy_through": "2026-10-09"
+  },
+  "group": "What will be the ending value of the UST 10Y Yield for these biweekly ",
+  "resolution": 5.0,
+  "source": "computed",
+  "score": 17.29,
+  "pit": 0.063,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 46014,
+  "qid": 46238,
+  "label": "Nov 9 - Nov 20",
+  "kind": "level",
+  "p10": 4.661,
+  "p50": 4.878,
+  "p90": 5.098,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "DGS10",
+   "level0": 4.862,
+   "fred_through": "2026-11-05",
+   "target_date": "2026-11-20",
+   "sim_days": 10,
+   "daily_sd_pp": 0.052,
+   "proxy": "^TNX",
+   "adj_pp": 0.022,
+   "proxy_through": "2026-11-06"
+  },
+  "group": "What will be the ending value of the UST 10Y Yield for these biweekly ",
+  "resolution": 4.92,
+  "source": "computed",
+  "score": 84.12,
+  "pit": 0.605,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 46014,
+  "qid": 46237,
+  "label": "Oct 26 - Nov 6",
+  "kind": "level",
+  "p10": 4.777,
+  "p50": 5.009,
+  "p90": 5.252,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "DGS10",
+   "level0": 4.995,
+   "fred_through": "2026-10-22",
+   "target_date": "2026-11-06",
+   "sim_days": 10,
+   "daily_sd_pp": 0.0567,
+   "proxy": "^TNX",
+   "adj_pp": 0.035,
+   "proxy_through": "2026-10-23"
+  },
+  "group": "What will be the ending value of the UST 10Y Yield for these biweekly ",
+  "resolution": 4.86,
+  "source": "computed",
+  "score": 60.0,
+  "pit": 0.197,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 46014,
+  "qid": 46239,
+  "label": "Nov 23 - Dec 4",
+  "kind": "level",
+  "p10": 4.708,
+  "p50": 4.912,
+  "p90": 5.128,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "DGS10",
+   "level0": 4.9,
+   "fred_through": "2026-11-19",
+   "target_date": "2026-12-04",
+   "sim_days": 9,
+   "daily_sd_pp": 0.0526,
+   "proxy": "^TNX",
+   "adj_pp": -0.14,
+   "proxy_through": "2026-11-20"
+  },
+  "group": "What will be the ending value of the UST 10Y Yield for these biweekly ",
+  "resolution": 5.01,
+  "source": "computed",
+  "score": 74.45,
+  "pit": 0.734,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 46013,
+  "qid": 46230,
+  "label": "Oct 12 - Oct 23",
+  "kind": "spread",
+  "p10": -10.229,
+  "p50": -0.253,
+  "p90": 10.369,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-MSFT",
+   "price_field": "adjclose",
+   "data_through": "2026-10-09",
+   "P0_date": "2026-10-09",
+   "P1_date": "2026-10-23",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.044,
+    "MSFT": 1.788
+   },
+   "corr_1y": 0.255,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "MSFT": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Microsoft's in these",
+  "resolution": -6.016646558465482,
+  "source": "computed",
+  "score": 7.79,
+  "pit": 0.215,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 46013,
+  "qid": 46233,
+  "label": "Nov 23 - Dec 4",
+  "kind": "spread",
+  "p10": -15.0,
+  "p50": -0.878,
+  "p90": 15.0,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-MSFT",
+   "price_field": "adjclose",
+   "data_through": "2026-11-20",
+   "P0_date": "2026-11-20",
+   "P1_date": "2026-12-04",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 4.043,
+    "MSFT": 2.119
+   },
+   "corr_1y": 0.241,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.14",
+    "MSFT": "unknown date, p=0.14"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Microsoft's in these",
+  "resolution": "above_upper_bound",
+  "source": "computed",
+  "score": 48.64,
+  "pit": 0.934,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 46013,
+  "qid": 46232,
+  "label": "Nov 9 - Nov 20",
+  "kind": "spread",
+  "p10": -13.485,
+  "p50": -0.337,
+  "p90": 14.051,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-MSFT",
+   "price_field": "adjclose",
+   "data_through": "2026-11-06",
+   "P0_date": "2026-11-06",
+   "P1_date": "2026-11-20",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.885,
+    "MSFT": 2.248
+   },
+   "corr_1y": 0.25,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "MSFT": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Microsoft's in these",
+  "resolution": "below_lower_bound",
+  "source": "computed",
+  "score": 22.93,
+  "pit": 0.04,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 46013,
+  "qid": 46231,
+  "label": "Oct 26 - Nov 6",
+  "kind": "spread",
+  "p10": -10.22,
+  "p50": -0.233,
+  "p90": 10.548,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-MSFT",
+   "price_field": "adjclose",
+   "data_through": "2026-10-23",
+   "P0_date": "2026-10-23",
+   "P1_date": "2026-11-06",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.145,
+    "MSFT": 1.668
+   },
+   "corr_1y": 0.259,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "MSFT": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Microsoft's in these",
+  "resolution": -12.691243942859918,
+  "source": "computed",
+  "score": -42.73,
+  "pit": 0.06,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 46012,
+  "qid": 46226,
+  "label": "Nov 9 - Nov 20",
+  "kind": "spread",
+  "p10": -14.533,
+  "p50": -0.85,
+  "p90": 14.863,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-AAPL",
+   "price_field": "adjclose",
+   "data_through": "2026-11-06",
+   "P0_date": "2026-11-06",
+   "P1_date": "2026-11-20",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.885,
+    "AAPL": 1.66
+   },
+   "corr_1y": 0.055,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "AAPL": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Apple's in these biw",
+  "resolution": "below_lower_bound",
+  "source": "computed",
+  "score": 31.05,
+  "pit": 0.047,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 46012,
+  "qid": 46227,
+  "label": "Nov 23 - Dec 4",
+  "kind": "spread",
+  "p10": -15.0,
+  "p50": -1.123,
+  "p90": 15.0,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-AAPL",
+   "price_field": "adjclose",
+   "data_through": "2026-11-20",
+   "P0_date": "2026-11-20",
+   "P1_date": "2026-12-04",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 4.043,
+    "AAPL": 1.523
+   },
+   "corr_1y": 0.085,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.14",
+    "AAPL": "unknown date, p=0.14"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Apple's in these biw",
+  "resolution": 9.789624685406976,
+  "source": "computed",
+  "score": -24.12,
+  "pit": 0.771,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 46012,
+  "qid": 46224,
+  "label": "Oct 12 - Oct 23",
+  "kind": "spread",
+  "p10": -10.785,
+  "p50": -0.413,
+  "p90": 11.194,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-AAPL",
+   "price_field": "adjclose",
+   "data_through": "2026-10-09",
+   "P0_date": "2026-10-09",
+   "P1_date": "2026-10-23",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.044,
+    "AAPL": 1.378
+   },
+   "corr_1y": 0.087,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "AAPL": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Apple's in these biw",
+  "resolution": -11.28454437552713,
+  "source": "computed",
+  "score": -27.44,
+  "pit": 0.091,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 46012,
+  "qid": 46225,
+  "label": "Oct 26 - Nov 6",
+  "kind": "spread",
+  "p10": -11.196,
+  "p50": -0.658,
+  "p90": 11.252,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-AAPL",
+   "price_field": "adjclose",
+   "data_through": "2026-10-23",
+   "P0_date": "2026-10-23",
+   "P1_date": "2026-11-06",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.145,
+    "AAPL": 1.227
+   },
+   "corr_1y": 0.066,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "AAPL": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Apple's in these biw",
+  "resolution": -9.98681689551344,
+  "source": "computed",
+  "score": -12.81,
+  "pit": 0.125,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 46011,
+  "qid": 46220,
+  "label": "Nov 9 - Nov 20",
+  "kind": "spread",
+  "p10": -4.24,
+  "p50": -0.056,
+  "p90": 4.339,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NQ=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-11-06",
+   "P0_date": "2026-11-06",
+   "P1_date": "2026-11-20",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NQ=F": 1.822,
+    "ES=F": 1.268
+   },
+   "corr_1y": 0.928,
+   "implied": {
+    "NQ=F": {
+     "iv_index": "^VXN",
+     "iv": 34.02000045776367
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 25.639999389648438
+    }
+   }
+  },
+  "group": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Fu",
+  "resolution": -0.9226902565521105,
+  "source": "computed",
+  "score": 16.2,
+  "pit": 0.386,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 46011,
+  "qid": 46218,
+  "label": "Oct 12 - Oct 23",
+  "kind": "spread",
+  "p10": -2.631,
+  "p50": 0.03,
+  "p90": 2.708,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NQ=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-10-09",
+   "P0_date": "2026-10-09",
+   "P1_date": "2026-10-23",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NQ=F": 1.104,
+    "ES=F": 0.751
+   },
+   "corr_1y": 0.929,
+   "implied": {
+    "NQ=F": {
+     "iv_index": "^VXN",
+     "iv": 20.549999237060547
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 14.84000015258789
+    }
+   }
+  },
+  "group": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Fu",
+  "resolution": -3.855518383661598,
+  "source": "computed",
+  "score": -52.58,
+  "pit": 0.039,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 46011,
+  "qid": 46219,
+  "label": "Oct 26 - Nov 6",
+  "kind": "spread",
+  "p10": -3.572,
+  "p50": -0.024,
+  "p90": 3.568,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NQ=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-10-23",
+   "P0_date": "2026-10-23",
+   "P1_date": "2026-11-06",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NQ=F": 1.393,
+    "ES=F": 0.882
+   },
+   "corr_1y": 0.925,
+   "implied": {
+    "NQ=F": {
+     "iv_index": "^VXN",
+     "iv": 28.299999237060547
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 19.450000762939453
+    }
+   }
+  },
+  "group": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Fu",
+  "resolution": -3.615286022514398,
+  "source": "computed",
+  "score": -26.0,
+  "pit": 0.098,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 46011,
+  "qid": 46221,
+  "label": "Nov 23 - Dec 4",
+  "kind": "spread",
+  "p10": -4.776,
+  "p50": -0.108,
+  "p90": 4.686,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NQ=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-11-20",
+   "P0_date": "2026-11-20",
+   "P1_date": "2026-12-04",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NQ=F": 2.235,
+    "ES=F": 1.64
+   },
+   "corr_1y": 0.934,
+   "implied": {
+    "NQ=F": {
+     "iv_index": "^VXN",
+     "iv": 45.25
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 35.88999938964844
+    }
+   }
+  },
+  "group": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Fu",
+  "resolution": 1.8732689160978113,
+  "source": "computed",
+  "score": 2.65,
+  "pit": 0.717,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 46010,
+  "qid": 46215,
+  "label": "Nov 23 - Dec 4",
+  "kind": "level",
+  "p10": 3.252,
+  "p50": 3.515,
+  "p90": 3.745,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "BAMLH0A0HYM2",
+   "level0": 3.52,
+   "fred_through": "2026-11-19",
+   "target_date": "2026-12-04",
+   "sim_days": 10,
+   "daily_sd_pp": 0.0714
+  },
+  "group": "What will be the ending value of the ICE BofA US High Yield Option-Adj",
+  "resolution": 3.55,
+  "source": "computed",
+  "score": 67.2,
+  "pit": 0.564,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 46010,
+  "qid": 46709,
+  "label": "Nov 9-20 (wider range)",
+  "kind": "level",
+  "p10": 3.034,
+  "p50": 3.319,
+  "p90": 3.718,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "BAMLH0A0HYM2",
+   "level0": 3.32,
+   "fred_through": "2026-11-04",
+   "target_date": "2026-11-20",
+   "sim_days": 12,
+   "daily_sd_pp": 0.071
+  },
+  "group": "What will be the ending value of the ICE BofA US High Yield Option-Adj",
+  "resolution": 3.76,
+  "source": "computed",
+  "score": -2.28,
+  "pit": 0.916,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 46010,
+  "qid": 46214,
+  "label": "Nov 9 - Nov 20",
+  "kind": "level",
+  "p10": 3.181,
+  "p50": 3.477,
+  "p90": 3.745,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "BAMLH0A0HYM2",
+   "level0": 3.48,
+   "fred_through": "2026-11-05",
+   "target_date": "2026-11-20",
+   "sim_days": 11,
+   "daily_sd_pp": 0.0763
+  },
+  "group": "What will be the ending value of the ICE BofA US High Yield Option-Adj",
+  "resolution": "above_upper_bound",
+  "source": "computed",
+  "score": 63.01,
+  "pit": 0.912,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 46010,
+  "qid": 46213,
+  "label": "Oct 26 - Nov 6",
+  "kind": "level",
+  "p10": 3.16,
+  "p50": 3.399,
+  "p90": 3.727,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "BAMLH0A0HYM2",
+   "level0": 3.4,
+   "fred_through": "2026-10-22",
+   "target_date": "2026-11-06",
+   "sim_days": 11,
+   "daily_sd_pp": 0.062
+  },
+  "group": "What will be the ending value of the ICE BofA US High Yield Option-Adj",
+  "resolution": 3.42,
+  "source": "computed",
+  "score": 73.8,
+  "pit": 0.541,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 46010,
+  "qid": 46212,
+  "label": "Oct 12 - Oct 23",
+  "kind": "level",
+  "p10": 2.909,
+  "p50": 3.141,
+  "p90": 3.48,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "BAMLH0A0HYM2",
+   "level0": 3.15,
+   "fred_through": "2026-10-08",
+   "target_date": "2026-10-23",
+   "sim_days": 11,
+   "daily_sd_pp": 0.0613
+  },
+  "group": "What will be the ending value of the ICE BofA US High Yield Option-Adj",
+  "resolution": 3.38,
+  "source": "computed",
+  "score": 28.08,
+  "pit": 0.841,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 46008,
+  "qid": 46207,
+  "label": "Oct 26 - Nov 6",
+  "kind": "spread",
+  "p10": -7.681,
+  "p50": -0.189,
+  "p90": 7.942,
+  "info": {
+   "model": "joint FHS",
+   "pair": "GC=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-10-23",
+   "P0_date": "2026-10-23",
+   "P1_date": "2026-11-06",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "GC=F": 1.328,
+    "ES=F": 0.882
+   },
+   "corr_1y": 0.306,
+   "implied": {
+    "GC=F": {
+     "iv_index": "^GVZ",
+     "iv": 24.34000015258789
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 19.450000762939453
+    }
+   }
+  },
+  "group": "How much will Gold Futures total price returns exceed S&P 500 Futures ",
+  "resolution": 5.036690766437939,
+  "source": "computed",
+  "score": -6.33,
+  "pit": 0.811,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 46008,
+  "qid": 46208,
+  "label": "Nov 9 - Nov 20",
+  "kind": "spread",
+  "p10": -9.338,
+  "p50": -0.315,
+  "p90": 9.693,
+  "info": {
+   "model": "joint FHS",
+   "pair": "GC=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-11-06",
+   "P0_date": "2026-11-06",
+   "P1_date": "2026-11-20",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "GC=F": 1.478,
+    "ES=F": 1.268
+   },
+   "corr_1y": 0.306,
+   "implied": {
+    "GC=F": {
+     "iv_index": "^GVZ",
+     "iv": 25.969999313354492
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 25.639999389648438
+    }
+   }
+  },
+  "group": "How much will Gold Futures total price returns exceed S&P 500 Futures ",
+  "resolution": -7.4212929739135145,
+  "source": "computed",
+  "score": -17.01,
+  "pit": 0.153,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 46008,
+  "qid": 46209,
+  "label": "Nov 23 - Dec 4",
+  "kind": "spread",
+  "p10": -10.0,
+  "p50": -0.181,
+  "p90": 10.0,
+  "info": {
+   "model": "joint FHS",
+   "pair": "GC=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-11-20",
+   "P0_date": "2026-11-20",
+   "P1_date": "2026-12-04",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "GC=F": 1.875,
+    "ES=F": 1.64
+   },
+   "corr_1y": 0.332,
+   "implied": {
+    "GC=F": {
+     "iv_index": "^GVZ",
+     "iv": 34.79999923706055
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 35.88999938964844
+    }
+   }
+  },
+  "group": "How much will Gold Futures total price returns exceed S&P 500 Futures ",
+  "resolution": 2.285502825493184,
+  "source": "computed",
+  "score": 0.45,
+  "pit": 0.615,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 46008,
+  "qid": 46206,
+  "label": "Oct 12 - Oct 23",
+  "kind": "spread",
+  "p10": -7.297,
+  "p50": -0.104,
+  "p90": 7.693,
+  "info": {
+   "model": "joint FHS",
+   "pair": "GC=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-10-09",
+   "P0_date": "2026-10-09",
+   "P1_date": "2026-10-23",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "GC=F": 1.307,
+    "ES=F": 0.751
+   },
+   "corr_1y": 0.289,
+   "implied": {
+    "GC=F": {
+     "iv_index": "^GVZ",
+     "iv": 22.790000915527344
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 14.84000015258789
+    }
+   }
+  },
+  "group": "How much will Gold Futures total price returns exceed S&P 500 Futures ",
+  "resolution": -2.398110007334354,
+  "source": "computed",
+  "score": 19.92,
+  "pit": 0.338,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 46007,
+  "qid": 46201,
+  "label": "Oct 26 - Nov 6",
+  "kind": "spread",
+  "p10": -16.519,
+  "p50": -0.368,
+  "p90": 16.815,
+  "info": {
+   "model": "joint FHS",
+   "pair": "CL=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-10-23",
+   "P0_date": "2026-10-23",
+   "P1_date": "2026-11-06",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "CL=F": 3.08,
+    "ES=F": 0.882
+   },
+   "corr_1y": -0.379,
+   "implied": {
+    "CL=F": {
+     "iv_index": "^OVX",
+     "iv": 60.02000045776367
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 19.450000762939453
+    }
+   }
+  },
+  "group": "How much will Crude Oil Futures total price returns exceed S&P 500 Fut",
+  "resolution": -8.681095804359265,
+  "source": "computed",
+  "score": 18.25,
+  "pit": 0.254,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 46007,
+  "qid": 46202,
+  "label": "Nov 9 - Nov 20",
+  "kind": "spread",
+  "p10": -17.897,
+  "p50": -0.42,
+  "p90": 18.085,
+  "info": {
+   "model": "joint FHS",
+   "pair": "CL=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-11-06",
+   "P0_date": "2026-11-06",
+   "P1_date": "2026-11-20",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "CL=F": 3.272,
+    "ES=F": 1.268
+   },
+   "corr_1y": -0.384,
+   "implied": {
+    "CL=F": {
+     "iv_index": "^OVX",
+     "iv": 58.290000915527344
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 25.639999389648438
+    }
+   }
+  },
+  "group": "How much will Crude Oil Futures total price returns exceed S&P 500 Fut",
+  "resolution": -1.2324536791255571,
+  "source": "computed",
+  "score": 24.51,
+  "pit": 0.476,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 46007,
+  "qid": 46200,
+  "label": "Oct 12 - Oct 23",
+  "kind": "spread",
+  "p10": -14.773,
+  "p50": -0.402,
+  "p90": 14.659,
+  "info": {
+   "model": "joint FHS",
+   "pair": "CL=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-10-09",
+   "P0_date": "2026-10-09",
+   "P1_date": "2026-10-23",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "CL=F": 2.727,
+    "ES=F": 0.751
+   },
+   "corr_1y": -0.337,
+   "implied": {
+    "CL=F": {
+     "iv_index": "^OVX",
+     "iv": 48.900001525878906
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 14.84000015258789
+    }
+   }
+  },
+  "group": "How much will Crude Oil Futures total price returns exceed S&P 500 Fut",
+  "resolution": 14.977923598355655,
+  "source": "computed",
+  "score": -18.48,
+  "pit": 0.904,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 46007,
+  "qid": 46203,
+  "label": "Nov 23 - Dec 4",
+  "kind": "spread",
+  "p10": -16.306,
+  "p50": -0.536,
+  "p90": 16.363,
+  "info": {
+   "model": "joint FHS",
+   "pair": "CL=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-11-20",
+   "P0_date": "2026-11-20",
+   "P1_date": "2026-12-04",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "CL=F": 2.984,
+    "ES=F": 1.64
+   },
+   "corr_1y": -0.368,
+   "implied": {
+    "CL=F": {
+     "iv_index": "^OVX",
+     "iv": 54.119998931884766
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 35.88999938964844
+    }
+   }
+  },
+  "group": "How much will Crude Oil Futures total price returns exceed S&P 500 Fut",
+  "resolution": -6.323588643822928,
+  "source": "computed",
+  "score": 23.64,
+  "pit": 0.316,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44536,
+  "qid": 44692,
+  "label": "Jul 27 - Aug 7",
+  "kind": "spread",
+  "p10": -10.813,
+  "p50": -0.325,
+  "p90": 11.081,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-MSFT",
+   "price_field": "adjclose",
+   "data_through": "2026-07-24",
+   "P0_date": "2026-07-24",
+   "P1_date": "2026-08-07",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.303,
+    "MSFT": 1.924
+   },
+   "corr_1y": 0.297,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "MSFT": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Microsoft's in these",
+  "resolution": "below_lower_bound",
+  "source": "computed",
+  "score": -9.72,
+  "pit": 0.021,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 44536,
+  "qid": 44693,
+  "label": "Aug 10 - Aug 21",
+  "kind": "spread",
+  "p10": -14.836,
+  "p50": 0.147,
+  "p90": 14.646,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-MSFT",
+   "price_field": "adjclose",
+   "data_through": "2026-08-07",
+   "P0_date": "2026-08-07",
+   "P1_date": "2026-08-21",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.487,
+    "MSFT": 3.255
+   },
+   "corr_1y": 0.287,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "MSFT": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Microsoft's in these",
+  "resolution": -0.9576147052492145,
+  "source": "computed",
+  "score": 13.33,
+  "pit": 0.457,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44536,
+  "qid": 44696,
+  "label": "Sep 21 - Oct 2",
+  "kind": "spread",
+  "p10": -11.64,
+  "p50": -0.286,
+  "p90": 11.987,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-MSFT",
+   "price_field": "adjclose",
+   "data_through": "2026-09-18",
+   "P0_date": "2026-09-18",
+   "P1_date": "2026-10-02",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.446,
+    "MSFT": 2.005
+   },
+   "corr_1y": 0.248,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "MSFT": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Microsoft's in these",
+  "resolution": 0.4450267114856983,
+  "source": "computed",
+  "score": 23.34,
+  "pit": 0.535,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44536,
+  "qid": 44694,
+  "label": "Aug 24 - Sep 4",
+  "kind": "spread",
+  "p10": -12.532,
+  "p50": 0.013,
+  "p90": 12.59,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-MSFT",
+   "price_field": "adjclose",
+   "data_through": "2026-08-21",
+   "P0_date": "2026-08-21",
+   "P1_date": "2026-09-04",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.192,
+    "MSFT": 2.647
+   },
+   "corr_1y": 0.269,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "MSFT": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Microsoft's in these",
+  "resolution": 3.8777209527984122,
+  "source": "computed",
+  "score": 14.49,
+  "pit": 0.668,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44536,
+  "qid": 44691,
+  "label": "Jul 13 - Jul 24",
+  "kind": "spread",
+  "p10": -11.013,
+  "p50": -0.383,
+  "p90": 11.435,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-MSFT",
+   "price_field": "adjclose",
+   "data_through": "2026-07-10",
+   "P0_date": "2026-07-10",
+   "P1_date": "2026-07-24",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.39,
+    "MSFT": 2.042
+   },
+   "corr_1y": 0.326,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "MSFT": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Microsoft's in these",
+  "resolution": -1.070099074174911,
+  "source": "computed",
+  "score": 27.24,
+  "pit": 0.464,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44536,
+  "qid": 44695,
+  "label": "Sep 7 - Sep 18",
+  "kind": "spread",
+  "p10": -12.081,
+  "p50": -0.258,
+  "p90": 12.29,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-MSFT",
+   "price_field": "adjclose",
+   "data_through": "2026-09-04",
+   "P0_date": "2026-09-04",
+   "P1_date": "2026-09-18",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.712,
+    "MSFT": 2.291
+   },
+   "corr_1y": 0.259,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.14",
+    "MSFT": "unknown date, p=0.14"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Microsoft's in these",
+  "resolution": -2.2192131864546196,
+  "source": "computed",
+  "score": 22.5,
+  "pit": 0.405,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44535,
+  "qid": 44686,
+  "label": "Jul 27 - Aug 7",
+  "kind": "spread",
+  "p10": -12.303,
+  "p50": -0.415,
+  "p90": 13.052,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-AAPL",
+   "price_field": "adjclose",
+   "data_through": "2026-07-24",
+   "P0_date": "2026-07-24",
+   "P1_date": "2026-08-07",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.303,
+    "AAPL": 1.888
+   },
+   "corr_1y": 0.17,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "AAPL": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Apple's in these biw",
+  "resolution": 14.189499810978582,
+  "source": "computed",
+  "score": -45.98,
+  "pit": 0.914,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 44535,
+  "qid": 44689,
+  "label": "Sep 7 - Sep 18",
+  "kind": "spread",
+  "p10": -12.983,
+  "p50": -0.598,
+  "p90": 13.468,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-AAPL",
+   "price_field": "adjclose",
+   "data_through": "2026-09-04",
+   "P0_date": "2026-09-04",
+   "P1_date": "2026-09-18",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.712,
+    "AAPL": 1.662
+   },
+   "corr_1y": 0.09,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.14",
+    "AAPL": "unknown date, p=0.14"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Apple's in these biw",
+  "resolution": -8.45440201601814,
+  "source": "computed",
+  "score": -1.58,
+  "pit": 0.203,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 44535,
+  "qid": 44685,
+  "label": "Jul 13 - Jul 24",
+  "kind": "spread",
+  "p10": -12.449,
+  "p50": -0.537,
+  "p90": 13.013,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-AAPL",
+   "price_field": "adjclose",
+   "data_through": "2026-07-10",
+   "P0_date": "2026-07-10",
+   "P1_date": "2026-07-24",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.39,
+    "AAPL": 1.883
+   },
+   "corr_1y": 0.187,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "AAPL": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Apple's in these biw",
+  "resolution": -7.566329825626228,
+  "source": "computed",
+  "score": 2.1,
+  "pit": 0.215,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 44535,
+  "qid": 44687,
+  "label": "Aug 10 - Aug 21",
+  "kind": "spread",
+  "p10": -13.435,
+  "p50": -0.633,
+  "p90": 13.788,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-AAPL",
+   "price_field": "adjclose",
+   "data_through": "2026-08-07",
+   "P0_date": "2026-08-07",
+   "P1_date": "2026-08-21",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.487,
+    "AAPL": 2.067
+   },
+   "corr_1y": 0.122,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "AAPL": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Apple's in these biw",
+  "resolution": -2.9406725227927053,
+  "source": "computed",
+  "score": 15.23,
+  "pit": 0.405,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44535,
+  "qid": 44688,
+  "label": "Aug 24 - Sep 4",
+  "kind": "spread",
+  "p10": -11.814,
+  "p50": -0.373,
+  "p90": 12.505,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-AAPL",
+   "price_field": "adjclose",
+   "data_through": "2026-08-21",
+   "P0_date": "2026-08-21",
+   "P1_date": "2026-09-04",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.192,
+    "AAPL": 1.786
+   },
+   "corr_1y": 0.114,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "AAPL": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Apple's in these biw",
+  "resolution": 3.850904781619893,
+  "source": "computed",
+  "score": 10.79,
+  "pit": 0.682,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44535,
+  "qid": 44690,
+  "label": "Sep 21 - Oct 2",
+  "kind": "spread",
+  "p10": -12.434,
+  "p50": -0.555,
+  "p90": 12.87,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-AAPL",
+   "price_field": "adjclose",
+   "data_through": "2026-09-18",
+   "P0_date": "2026-09-18",
+   "P1_date": "2026-10-02",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.446,
+    "AAPL": 1.578
+   },
+   "corr_1y": 0.104,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "AAPL": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Apple's in these biw",
+  "resolution": 5.980777881873142,
+  "source": "computed",
+  "score": -0.56,
+  "pit": 0.755,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 44534,
+  "qid": 44683,
+  "label": "Sep 7 - Sep 18",
+  "kind": "vixmax",
+  "p10": 14.922,
+  "p50": 16.656,
+  "p90": 21.003,
+  "info": {
+   "model": "VIX analogs since 1990",
+   "ref_level": 14.53,
+   "live": false,
+   "data_through": "2026-09-04",
+   "days_ahead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "observed_max": null,
+   "effective_analogs": 3710
+  },
+  "group": "What will be the maximum intraday value of the VIX over these biweekly",
+  "resolution": 18.94,
+  "source": "computed",
+  "score": 48.83,
+  "pit": 0.795,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 44534,
+  "qid": 44680,
+  "label": "Jul 27 - Aug 7",
+  "kind": "vixmax",
+  "p10": 18.649,
+  "p50": 20.933,
+  "p90": 26.572,
+  "info": {
+   "model": "VIX analogs since 1990",
+   "ref_level": 18.58,
+   "live": false,
+   "data_through": "2026-07-24",
+   "days_ahead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "observed_max": null,
+   "effective_analogs": 2949
+  },
+  "group": "What will be the maximum intraday value of the VIX over these biweekly",
+  "resolution": 20.88,
+  "source": "computed",
+  "score": 88.22,
+  "pit": 0.492,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44534,
+  "qid": 44681,
+  "label": "Aug 10 - Aug 21",
+  "kind": "vixmax",
+  "p10": 15.386,
+  "p50": 17.296,
+  "p90": 22.003,
+  "info": {
+   "model": "VIX analogs since 1990",
+   "ref_level": 14.9,
+   "live": false,
+   "data_through": "2026-08-07",
+   "days_ahead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "observed_max": null,
+   "effective_analogs": 3133
+  },
+  "group": "What will be the maximum intraday value of the VIX over these biweekly",
+  "resolution": 16.14,
+  "source": "computed",
+  "score": 92.99,
+  "pit": 0.254,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44534,
+  "qid": 44682,
+  "label": "Aug 24 - Sep 4",
+  "kind": "vixmax",
+  "p10": 15.557,
+  "p50": 17.489,
+  "p90": 22.198,
+  "info": {
+   "model": "VIX analogs since 1990",
+   "ref_level": 15.13,
+   "live": false,
+   "data_through": "2026-08-21",
+   "days_ahead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "observed_max": null,
+   "effective_analogs": 3667
+  },
+  "group": "What will be the maximum intraday value of the VIX over these biweekly",
+  "resolution": 16.82,
+  "source": "computed",
+  "score": 93.95,
+  "pit": 0.366,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44534,
+  "qid": 44684,
+  "label": "Sep 21 - Oct 2",
+  "kind": "vixmax",
+  "p10": 15.254,
+  "p50": 17.137,
+  "p90": 21.78,
+  "info": {
+   "model": "VIX analogs since 1990",
+   "ref_level": 14.81,
+   "live": false,
+   "data_through": "2026-09-18",
+   "days_ahead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "observed_max": null,
+   "effective_analogs": 3684
+  },
+  "group": "What will be the maximum intraday value of the VIX over these biweekly",
+  "resolution": 17.59,
+  "source": "computed",
+  "score": 76.45,
+  "pit": 0.575,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44534,
+  "qid": 44679,
+  "label": "Jul 13 - Jul 24",
+  "kind": "vixmax",
+  "p10": 15.498,
+  "p50": 17.42,
+  "p90": 22.168,
+  "info": {
+   "model": "VIX analogs since 1990",
+   "ref_level": 15.03,
+   "live": false,
+   "data_through": "2026-07-10",
+   "days_ahead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "observed_max": null,
+   "effective_analogs": 3291
+  },
+  "group": "What will be the maximum intraday value of the VIX over these biweekly",
+  "resolution": 20.31,
+  "source": "computed",
+  "score": 40.2,
+  "pit": 0.819,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 44531,
+  "qid": 44676,
+  "label": "Sep 7 - Sep 18",
+  "kind": "level",
+  "p10": 4.64,
+  "p50": 4.802,
+  "p90": 4.964,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "DGS10",
+   "level0": 4.792,
+   "fred_through": "2026-09-03",
+   "target_date": "2026-09-18",
+   "sim_days": 9,
+   "daily_sd_pp": 0.0406,
+   "proxy": "^TNX",
+   "adj_pp": 0.022,
+   "proxy_through": "2026-09-04"
+  },
+  "group": "What will be the ending value of the UST 10Y Yield for these biweekly ",
+  "resolution": 5.01,
+  "source": "computed",
+  "score": 15.78,
+  "pit": 0.946,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 44531,
+  "qid": 44672,
+  "label": "Jul 13 - Jul 24",
+  "kind": "level",
+  "p10": 4.4,
+  "p50": 4.577,
+  "p90": 4.754,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "DGS10",
+   "level0": 4.57,
+   "fred_through": "2026-07-09",
+   "target_date": "2026-07-24",
+   "sim_days": 10,
+   "daily_sd_pp": 0.042,
+   "proxy": "^TNX",
+   "adj_pp": 0.03,
+   "proxy_through": "2026-07-10"
+  },
+  "group": "What will be the ending value of the UST 10Y Yield for these biweekly ",
+  "resolution": 4.69,
+  "source": "computed",
+  "score": 67.05,
+  "pit": 0.802,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 44531,
+  "qid": 44674,
+  "label": "Aug 10 - Aug 21",
+  "kind": "level",
+  "p10": 4.511,
+  "p50": 4.689,
+  "p90": 4.871,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "DGS10",
+   "level0": 4.68,
+   "fred_through": "2026-08-06",
+   "target_date": "2026-08-21",
+   "sim_days": 10,
+   "daily_sd_pp": 0.0432,
+   "proxy": "^TNX",
+   "adj_pp": -0.01,
+   "proxy_through": "2026-08-07"
+  },
+  "group": "What will be the ending value of the UST 10Y Yield for these biweekly ",
+  "resolution": 4.74,
+  "source": "computed",
+  "score": 82.54,
+  "pit": 0.648,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44531,
+  "qid": 44677,
+  "label": "Sep 21 - Oct 2",
+  "kind": "level",
+  "p10": 4.817,
+  "p50": 4.998,
+  "p90": 5.179,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "DGS10",
+   "level0": 4.991,
+   "fred_through": "2026-09-17",
+   "target_date": "2026-10-02",
+   "sim_days": 10,
+   "daily_sd_pp": 0.0434,
+   "proxy": "^TNX",
+   "adj_pp": 0.051,
+   "proxy_through": "2026-09-18"
+  },
+  "group": "What will be the ending value of the UST 10Y Yield for these biweekly ",
+  "resolution": "above_upper_bound",
+  "source": "computed",
+  "score": -10.52,
+  "pit": 0.98,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 44531,
+  "qid": 44673,
+  "label": "Jul 27 - Aug 7",
+  "kind": "level",
+  "p10": 4.527,
+  "p50": 4.696,
+  "p90": 4.865,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "DGS10",
+   "level0": 4.686,
+   "fred_through": "2026-07-23",
+   "target_date": "2026-08-07",
+   "sim_days": 10,
+   "daily_sd_pp": 0.0402,
+   "proxy": "^TNX",
+   "adj_pp": -0.024,
+   "proxy_through": "2026-07-24"
+  },
+  "group": "What will be the ending value of the UST 10Y Yield for these biweekly ",
+  "resolution": 4.65,
+  "source": "computed",
+  "score": 88.06,
+  "pit": 0.352,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44531,
+  "qid": 44675,
+  "label": "Aug 24 - Sep 4",
+  "kind": "level",
+  "p10": 4.56,
+  "p50": 4.744,
+  "p90": 4.922,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "DGS10",
+   "level0": 4.732,
+   "fred_through": "2026-08-20",
+   "target_date": "2026-09-04",
+   "sim_days": 10,
+   "daily_sd_pp": 0.043,
+   "proxy": "^TNX",
+   "adj_pp": 0.042,
+   "proxy_through": "2026-08-21"
+  },
+  "group": "What will be the ending value of the UST 10Y Yield for these biweekly ",
+  "resolution": 4.78,
+  "source": "computed",
+  "score": 85.91,
+  "pit": 0.607,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44530,
+  "qid": 44666,
+  "label": "Jul 13 - Jul 24",
+  "kind": "level",
+  "p10": 2.531,
+  "p50": 2.688,
+  "p90": 2.911,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "BAMLH0A0HYM2",
+   "level0": 2.7,
+   "fred_through": "2026-07-09",
+   "target_date": "2026-07-24",
+   "sim_days": 11,
+   "daily_sd_pp": 0.0423
+  },
+  "group": "What will be the ending value of the ICE BofA US High Yield Option-Adj",
+  "resolution": 2.79,
+  "source": "computed",
+  "score": 64.12,
+  "pit": 0.755,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 44530,
+  "qid": 44671,
+  "label": "Sep 21 - Oct 2",
+  "kind": "level",
+  "p10": 2.54,
+  "p50": 2.692,
+  "p90": 2.898,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "BAMLH0A0HYM2",
+   "level0": 2.7,
+   "fred_through": "2026-09-17",
+   "target_date": "2026-10-02",
+   "sim_days": 11,
+   "daily_sd_pp": 0.0404
+  },
+  "group": "What will be the ending value of the ICE BofA US High Yield Option-Adj",
+  "resolution": 3.1,
+  "source": "computed",
+  "score": -60.06,
+  "pit": 0.975,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 44530,
+  "qid": 44667,
+  "label": "Jul 27 - Aug 7",
+  "kind": "level",
+  "p10": 2.605,
+  "p50": 2.761,
+  "p90": 2.981,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "BAMLH0A0HYM2",
+   "level0": 2.77,
+   "fred_through": "2026-07-23",
+   "target_date": "2026-08-07",
+   "sim_days": 11,
+   "daily_sd_pp": 0.0417
+  },
+  "group": "What will be the ending value of the ICE BofA US High Yield Option-Adj",
+  "resolution": 2.7,
+  "source": "computed",
+  "score": 85.99,
+  "pit": 0.308,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44530,
+  "qid": 44670,
+  "label": "Sep 7 - Sep 18",
+  "kind": "level",
+  "p10": 2.51,
+  "p50": 2.642,
+  "p90": 2.822,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "BAMLH0A0HYM2",
+   "level0": 2.65,
+   "fred_through": "2026-09-03",
+   "target_date": "2026-09-18",
+   "sim_days": 10,
+   "daily_sd_pp": 0.0368
+  },
+  "group": "What will be the ending value of the ICE BofA US High Yield Option-Adj",
+  "resolution": 2.68,
+  "source": "computed",
+  "score": 89.86,
+  "pit": 0.631,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44530,
+  "qid": 44668,
+  "label": "Aug 10 - Aug 21",
+  "kind": "level",
+  "p10": 2.542,
+  "p50": 2.7,
+  "p90": 2.919,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "BAMLH0A0HYM2",
+   "level0": 2.71,
+   "fred_through": "2026-08-06",
+   "target_date": "2026-08-21",
+   "sim_days": 11,
+   "daily_sd_pp": 0.042
+  },
+  "group": "What will be the ending value of the ICE BofA US High Yield Option-Adj",
+  "resolution": 2.7,
+  "source": "computed",
+  "score": 90.83,
+  "pit": 0.501,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44530,
+  "qid": 44669,
+  "label": "Aug 24 - Sep 4",
+  "kind": "level",
+  "p10": 2.594,
+  "p50": 2.741,
+  "p90": 2.943,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "BAMLH0A0HYM2",
+   "level0": 2.75,
+   "fred_through": "2026-08-20",
+   "target_date": "2026-09-04",
+   "sim_days": 11,
+   "daily_sd_pp": 0.0388
+  },
+  "group": "What will be the ending value of the ICE BofA US High Yield Option-Adj",
+  "resolution": 2.68,
+  "source": "computed",
+  "score": 89.38,
+  "pit": 0.295,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44528,
+  "qid": 44659,
+  "label": "Jul 13 - Jul 24",
+  "kind": "spread",
+  "p10": -3.859,
+  "p50": 0.006,
+  "p90": 3.906,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NQ=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-07-10",
+   "P0_date": "2026-07-10",
+   "P1_date": "2026-07-24",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NQ=F": 1.402,
+    "ES=F": 0.808
+   },
+   "corr_1y": 0.932,
+   "implied": {
+    "NQ=F": {
+     "iv_index": "^VXN",
+     "iv": 24.889999389648438
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 15.029999732971191
+    }
+   }
+  },
+  "group": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Fu",
+  "resolution": -3.5600832426336306,
+  "source": "computed",
+  "score": -21.34,
+  "pit": 0.117,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 44528,
+  "qid": 44663,
+  "label": "Aug 24 - Sep 4",
+  "kind": "spread",
+  "p10": -3.144,
+  "p50": -0.012,
+  "p90": 3.071,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NQ=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-08-21",
+   "P0_date": "2026-08-21",
+   "P1_date": "2026-09-04",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NQ=F": 1.231,
+    "ES=F": 0.787
+   },
+   "corr_1y": 0.929,
+   "implied": {
+    "NQ=F": {
+     "iv_index": "^VXN",
+     "iv": 21.979999542236328
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 15.130000114440918
+    }
+   }
+  },
+  "group": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Fu",
+  "resolution": 0.20418818723166648,
+  "source": "computed",
+  "score": 34.56,
+  "pit": 0.539,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44528,
+  "qid": 44661,
+  "label": "Jul 27 - Aug 7",
+  "kind": "spread",
+  "p10": -3.896,
+  "p50": -0.042,
+  "p90": 3.879,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NQ=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-07-24",
+   "P0_date": "2026-07-24",
+   "P1_date": "2026-08-07",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NQ=F": 1.462,
+    "ES=F": 0.883
+   },
+   "corr_1y": 0.931,
+   "implied": {
+    "NQ=F": {
+     "iv_index": "^VXN",
+     "iv": 28.389999389648438
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 18.579999923706055
+    }
+   }
+  },
+  "group": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Fu",
+  "resolution": 1.0280800651275515,
+  "source": "computed",
+  "score": 18.99,
+  "pit": 0.647,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44528,
+  "qid": 44662,
+  "label": "Aug 10 - Aug 21",
+  "kind": "spread",
+  "p10": -3.589,
+  "p50": -0.011,
+  "p90": 3.641,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NQ=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-08-07",
+   "P0_date": "2026-08-07",
+   "P1_date": "2026-08-21",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NQ=F": 1.369,
+    "ES=F": 0.836
+   },
+   "corr_1y": 0.93,
+   "implied": {
+    "NQ=F": {
+     "iv_index": "^VXN",
+     "iv": 22.81999969482422
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 14.899999618530273
+    }
+   }
+  },
+  "group": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Fu",
+  "resolution": -0.36068418832022187,
+  "source": "computed",
+  "score": 24.82,
+  "pit": 0.447,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44528,
+  "qid": 44664,
+  "label": "Sep 7 - Sep 18",
+  "kind": "spread",
+  "p10": -2.621,
+  "p50": -0.009,
+  "p90": 2.552,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NQ=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-09-04",
+   "P0_date": "2026-09-04",
+   "P1_date": "2026-09-18",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NQ=F": 1.109,
+    "ES=F": 0.741
+   },
+   "corr_1y": 0.928,
+   "implied": {
+    "NQ=F": {
+     "iv_index": "^VXN",
+     "iv": 20.040000915527344
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 14.529999732971191
+    }
+   }
+  },
+  "group": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Fu",
+  "resolution": 1.0010231878560079,
+  "source": "computed",
+  "score": 32.3,
+  "pit": 0.704,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44528,
+  "qid": 44665,
+  "label": "Sep 21 - Oct 2",
+  "kind": "spread",
+  "p10": -2.46,
+  "p50": -0.002,
+  "p90": 2.491,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NQ=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-09-18",
+   "P0_date": "2026-09-18",
+   "P1_date": "2026-10-02",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NQ=F": 1.055,
+    "ES=F": 0.743
+   },
+   "corr_1y": 0.929,
+   "implied": {
+    "NQ=F": {
+     "iv_index": "^VXN",
+     "iv": 19.290000915527344
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 14.8100004196167
+    }
+   }
+  },
+  "group": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Fu",
+  "resolution": 3.3240550182168254,
+  "source": "computed",
+  "score": -35.62,
+  "pit": 0.949,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 44527,
+  "qid": 44654,
+  "label": "Jul 27 - Aug 7",
+  "kind": "spread",
+  "p10": -8.301,
+  "p50": -0.182,
+  "p90": 8.727,
+  "info": {
+   "model": "joint FHS",
+   "pair": "GC=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-07-24",
+   "P0_date": "2026-07-24",
+   "P1_date": "2026-08-07",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "GC=F": 1.461,
+    "ES=F": 0.883
+   },
+   "corr_1y": 0.259,
+   "implied": {
+    "GC=F": {
+     "iv_index": "^GVZ",
+     "iv": 24.329999923706055
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 18.579999923706055
+    }
+   }
+  },
+  "group": "How much will Gold Futures total price returns exceed S&P 500 Futures ",
+  "resolution": 3.618267875658577,
+  "source": "computed",
+  "score": 5.04,
+  "pit": 0.732,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44527,
+  "qid": 44653,
+  "label": "Jul 13 - Jul 24",
+  "kind": "spread",
+  "p10": -8.138,
+  "p50": -0.257,
+  "p90": 8.472,
+  "info": {
+   "model": "joint FHS",
+   "pair": "GC=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-07-10",
+   "P0_date": "2026-07-10",
+   "P1_date": "2026-07-24",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "GC=F": 1.452,
+    "ES=F": 0.808
+   },
+   "corr_1y": 0.241,
+   "implied": {
+    "GC=F": {
+     "iv_index": "^GVZ",
+     "iv": 23.950000762939453
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 15.029999732971191
+    }
+   }
+  },
+  "group": "How much will Gold Futures total price returns exceed S&P 500 Futures ",
+  "resolution": 1.224125684310215,
+  "source": "computed",
+  "score": 17.92,
+  "pit": 0.598,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44527,
+  "qid": 44655,
+  "label": "Aug 10 - Aug 21",
+  "kind": "spread",
+  "p10": -8.503,
+  "p50": -0.179,
+  "p90": 8.781,
+  "info": {
+   "model": "joint FHS",
+   "pair": "GC=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-08-07",
+   "P0_date": "2026-08-07",
+   "P1_date": "2026-08-21",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "GC=F": 1.519,
+    "ES=F": 0.836
+   },
+   "corr_1y": 0.28,
+   "implied": {
+    "GC=F": {
+     "iv_index": "^GVZ",
+     "iv": 25.639999389648438
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 14.899999618530273
+    }
+   }
+  },
+  "group": "How much will Gold Futures total price returns exceed S&P 500 Futures ",
+  "resolution": 7.522092402601687,
+  "source": "computed",
+  "score": -24.41,
+  "pit": 0.869,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 44527,
+  "qid": 44656,
+  "label": "Aug 24 - Sep 4",
+  "kind": "spread",
+  "p10": -8.477,
+  "p50": -0.237,
+  "p90": 8.903,
+  "info": {
+   "model": "joint FHS",
+   "pair": "GC=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-08-21",
+   "P0_date": "2026-08-21",
+   "P1_date": "2026-09-04",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "GC=F": 1.538,
+    "ES=F": 0.787
+   },
+   "corr_1y": 0.276,
+   "implied": {
+    "GC=F": {
+     "iv_index": "^GVZ",
+     "iv": 27.290000915527344
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 15.130000114440918
+    }
+   }
+  },
+  "group": "How much will Gold Futures total price returns exceed S&P 500 Futures ",
+  "resolution": -4.758220469994796,
+  "source": "computed",
+  "score": 3.92,
+  "pit": 0.235,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 44527,
+  "qid": 44657,
+  "label": "Sep 7 - Sep 18",
+  "kind": "spread",
+  "p10": -8.033,
+  "p50": -0.176,
+  "p90": 8.281,
+  "info": {
+   "model": "joint FHS",
+   "pair": "GC=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-09-04",
+   "P0_date": "2026-09-04",
+   "P1_date": "2026-09-18",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "GC=F": 1.537,
+    "ES=F": 0.741
+   },
+   "corr_1y": 0.295,
+   "implied": {
+    "GC=F": {
+     "iv_index": "^GVZ",
+     "iv": 26.6299991607666
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 14.529999732971191
+    }
+   }
+  },
+  "group": "How much will Gold Futures total price returns exceed S&P 500 Futures ",
+  "resolution": -0.31768160465669804,
+  "source": "computed",
+  "score": 21.35,
+  "pit": 0.49,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44527,
+  "qid": 44658,
+  "label": "Sep 21 - Oct 2",
+  "kind": "spread",
+  "p10": -7.473,
+  "p50": -0.175,
+  "p90": 7.778,
+  "info": {
+   "model": "joint FHS",
+   "pair": "GC=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-09-18",
+   "P0_date": "2026-09-18",
+   "P1_date": "2026-10-02",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "GC=F": 1.355,
+    "ES=F": 0.743
+   },
+   "corr_1y": 0.297,
+   "implied": {
+    "GC=F": {
+     "iv_index": "^GVZ",
+     "iv": 23.309999465942383
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 14.8100004196167
+    }
+   }
+  },
+  "group": "How much will Gold Futures total price returns exceed S&P 500 Futures ",
+  "resolution": -7.500414284811811,
+  "source": "computed",
+  "score": -25.46,
+  "pit": 0.099,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 44521,
+  "qid": 44642,
+  "label": "Jul 13 - Jul 24",
+  "kind": "spread",
+  "p10": -14.271,
+  "p50": -0.328,
+  "p90": 13.932,
+  "info": {
+   "model": "joint FHS",
+   "pair": "CL=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-07-10",
+   "P0_date": "2026-07-10",
+   "P1_date": "2026-07-24",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "CL=F": 2.732,
+    "ES=F": 0.808
+   },
+   "corr_1y": -0.265,
+   "implied": {
+    "CL=F": {
+     "iv_index": "^OVX",
+     "iv": 44.66999816894531
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 15.029999732971191
+    }
+   }
+  },
+  "group": "How much will Crude Oil Futures total price returns exceed S&P 500 Fut",
+  "resolution": "above_upper_bound",
+  "source": "computed",
+  "score": -36.53,
+  "pit": 0.988,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 44521,
+  "qid": 44647,
+  "label": "Jul 27 - Aug 7",
+  "kind": "spread",
+  "p10": -18.133,
+  "p50": -0.645,
+  "p90": 18.531,
+  "info": {
+   "model": "joint FHS",
+   "pair": "CL=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-07-24",
+   "P0_date": "2026-07-24",
+   "P1_date": "2026-08-07",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "CL=F": 3.536,
+    "ES=F": 0.883
+   },
+   "corr_1y": -0.281,
+   "implied": {
+    "CL=F": {
+     "iv_index": "^OVX",
+     "iv": 68.0
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 18.579999923706055
+    }
+   }
+  },
+  "group": "How much will Crude Oil Futures total price returns exceed S&P 500 Fut",
+  "resolution": -16.923436144341018,
+  "source": "computed",
+  "score": -13.85,
+  "pit": 0.116,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 44521,
+  "qid": 44649,
+  "label": "Aug 10 - Aug 21",
+  "kind": "spread",
+  "p10": -17.405,
+  "p50": -0.517,
+  "p90": 17.455,
+  "info": {
+   "model": "joint FHS",
+   "pair": "CL=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-08-07",
+   "P0_date": "2026-08-07",
+   "P1_date": "2026-08-21",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "CL=F": 3.322,
+    "ES=F": 0.836
+   },
+   "corr_1y": -0.314,
+   "implied": {
+    "CL=F": {
+     "iv_index": "^OVX",
+     "iv": 55.79999923706055
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 14.899999618530273
+    }
+   }
+  },
+  "group": "How much will Crude Oil Futures total price returns exceed S&P 500 Fut",
+  "resolution": 12.495968814257166,
+  "source": "computed",
+  "score": -4.46,
+  "pit": 0.834,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 44521,
+  "qid": 44650,
+  "label": "Aug 24 - Sep 4",
+  "kind": "spread",
+  "p10": -15.386,
+  "p50": -0.52,
+  "p90": 15.126,
+  "info": {
+   "model": "joint FHS",
+   "pair": "CL=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-08-21",
+   "P0_date": "2026-08-21",
+   "P1_date": "2026-09-04",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "CL=F": 2.926,
+    "ES=F": 0.787
+   },
+   "corr_1y": -0.322,
+   "implied": {
+    "CL=F": {
+     "iv_index": "^OVX",
+     "iv": 49.619998931884766
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 15.130000114440918
+    }
+   }
+  },
+  "group": "How much will Crude Oil Futures total price returns exceed S&P 500 Fut",
+  "resolution": 4.677160248834554,
+  "source": "computed",
+  "score": 28.03,
+  "pit": 0.679,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 44521,
+  "qid": 44651,
+  "label": "Sep 7 - Sep 18",
+  "kind": "spread",
+  "p10": -13.553,
+  "p50": -0.16,
+  "p90": 13.488,
+  "info": {
+   "model": "joint FHS",
+   "pair": "CL=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-09-04",
+   "P0_date": "2026-09-04",
+   "P1_date": "2026-09-18",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "CL=F": 2.682,
+    "ES=F": 0.741
+   },
+   "corr_1y": -0.321,
+   "implied": {
+    "CL=F": {
+     "iv_index": "^OVX",
+     "iv": 44.959999084472656
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 14.529999732971191
+    }
+   }
+  },
+  "group": "How much will Crude Oil Futures total price returns exceed S&P 500 Fut",
+  "resolution": 10.478668068597397,
+  "source": "computed",
+  "score": 5.73,
+  "pit": 0.848,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 44521,
+  "qid": 44652,
+  "label": "Sep 21 - Oct 2",
+  "kind": "spread",
+  "p10": -15.433,
+  "p50": -0.474,
+  "p90": 15.448,
+  "info": {
+   "model": "joint FHS",
+   "pair": "CL=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-09-18",
+   "P0_date": "2026-09-18",
+   "P1_date": "2026-10-02",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "CL=F": 2.902,
+    "ES=F": 0.743
+   },
+   "corr_1y": -0.33,
+   "implied": {
+    "CL=F": {
+     "iv_index": "^OVX",
+     "iv": 50.38999938964844
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 14.8100004196167
+    }
+   }
+  },
+  "group": "How much will Crude Oil Futures total price returns exceed S&P 500 Fut",
+  "resolution": -10.728329172769381,
+  "source": "computed",
+  "score": 12.67,
+  "pit": 0.185,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 43034,
+  "qid": 43026,
+  "label": "Apr 6 - Apr 17",
+  "kind": "level",
+  "p10": 4.107,
+  "p50": 4.32,
+  "p90": 4.536,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "DGS10",
+   "level0": 4.31,
+   "fred_through": "2026-04-02",
+   "target_date": "2026-04-17",
+   "sim_days": 10,
+   "daily_sd_pp": 0.0513,
+   "proxy": "^TNX",
+   "adj_pp": 0.0,
+   "proxy_through": "2026-04-02"
+  },
+  "group": "What will be the ending value of the UST 10Y Yield for these biweekly ",
+  "resolution": 4.26,
+  "source": "computed",
+  "score": 93.1,
+  "pit": 0.351,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43034,
+  "qid": 43031,
+  "label": "Jun 15 - Jun 26",
+  "kind": "level",
+  "p10": 4.3,
+  "p50": 4.485,
+  "p90": 4.67,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "DGS10",
+   "level0": 4.474,
+   "fred_through": "2026-06-11",
+   "target_date": "2026-06-26",
+   "sim_days": 9,
+   "daily_sd_pp": 0.0458,
+   "proxy": "^TNX",
+   "adj_pp": 0.024,
+   "proxy_through": "2026-06-12"
+  },
+  "group": "What will be the ending value of the UST 10Y Yield for these biweekly ",
+  "resolution": 4.38,
+  "source": "computed",
+  "score": 88.24,
+  "pit": 0.221,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 43034,
+  "qid": 43027,
+  "label": "Apr 20 - May 1",
+  "kind": "level",
+  "p10": 4.085,
+  "p50": 4.266,
+  "p90": 4.452,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "DGS10",
+   "level0": 4.257,
+   "fred_through": "2026-04-16",
+   "target_date": "2026-05-01",
+   "sim_days": 10,
+   "daily_sd_pp": 0.0433,
+   "proxy": "^TNX",
+   "adj_pp": -0.063,
+   "proxy_through": "2026-04-17"
+  },
+  "group": "What will be the ending value of the UST 10Y Yield for these biweekly ",
+  "resolution": 4.39,
+  "source": "computed",
+  "score": 80.4,
+  "pit": 0.811,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 43034,
+  "qid": 43028,
+  "label": "May 4 - May 15",
+  "kind": "level",
+  "p10": 4.224,
+  "p50": 4.396,
+  "p90": 4.571,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "DGS10",
+   "level0": 4.388,
+   "fred_through": "2026-04-30",
+   "target_date": "2026-05-15",
+   "sim_days": 10,
+   "daily_sd_pp": 0.0409,
+   "proxy": "^TNX",
+   "adj_pp": -0.012,
+   "proxy_through": "2026-05-01"
+  },
+  "group": "What will be the ending value of the UST 10Y Yield for these biweekly ",
+  "resolution": 4.59,
+  "source": "computed",
+  "score": 43.09,
+  "pit": 0.919,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 43034,
+  "qid": 43029,
+  "label": "May 18 - May 29",
+  "kind": "level",
+  "p10": 4.453,
+  "p50": 4.611,
+  "p90": 4.772,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "DGS10",
+   "level0": 4.604,
+   "fred_through": "2026-05-14",
+   "target_date": "2026-05-29",
+   "sim_days": 9,
+   "daily_sd_pp": 0.04,
+   "proxy": "^TNX",
+   "adj_pp": 0.134,
+   "proxy_through": "2026-05-15"
+  },
+  "group": "What will be the ending value of the UST 10Y Yield for these biweekly ",
+  "resolution": 4.45,
+  "source": "computed",
+  "score": 59.4,
+  "pit": 0.095,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 43034,
+  "qid": 43030,
+  "label": "Jun 1 - Jun 12",
+  "kind": "level",
+  "p10": 4.265,
+  "p50": 4.456,
+  "p90": 4.652,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "DGS10",
+   "level0": 4.448,
+   "fred_through": "2026-05-28",
+   "target_date": "2026-06-12",
+   "sim_days": 10,
+   "daily_sd_pp": 0.046,
+   "proxy": "^TNX",
+   "adj_pp": -0.002,
+   "proxy_through": "2026-05-29"
+  },
+  "group": "What will be the ending value of the UST 10Y Yield for these biweekly ",
+  "resolution": 4.48,
+  "source": "computed",
+  "score": 101.06,
+  "pit": 0.566,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43033,
+  "qid": 43022,
+  "label": "May 4 - May 15",
+  "kind": "level",
+  "p10": 2.588,
+  "p50": 2.819,
+  "p90": 3.158,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "BAMLH0A0HYM2",
+   "level0": 2.83,
+   "fred_through": "2026-04-30",
+   "target_date": "2026-05-15",
+   "sim_days": 11,
+   "daily_sd_pp": 0.0607
+  },
+  "group": "What will be the ending value of the ICE BofA US High Yield Option-Adj",
+  "resolution": 2.8,
+  "source": "computed",
+  "score": 132.8,
+  "pit": 0.46,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43033,
+  "qid": 43023,
+  "label": "May 18 - May 29",
+  "kind": "level",
+  "p10": 2.562,
+  "p50": 2.751,
+  "p90": 3.032,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "BAMLH0A0HYM2",
+   "level0": 2.76,
+   "fred_through": "2026-05-14",
+   "target_date": "2026-05-29",
+   "sim_days": 10,
+   "daily_sd_pp": 0.0527
+  },
+  "group": "What will be the ending value of the ICE BofA US High Yield Option-Adj",
+  "resolution": 2.72,
+  "source": "computed",
+  "score": 144.26,
+  "pit": 0.417,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43033,
+  "qid": 43024,
+  "label": "Jun 1 - Jun 12",
+  "kind": "level",
+  "p10": 2.539,
+  "p50": 2.71,
+  "p90": 2.965,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "BAMLH0A0HYM2",
+   "level0": 2.72,
+   "fred_through": "2026-05-28",
+   "target_date": "2026-06-12",
+   "sim_days": 11,
+   "daily_sd_pp": 0.0467
+  },
+  "group": "What will be the ending value of the ICE BofA US High Yield Option-Adj",
+  "resolution": 2.71,
+  "source": "computed",
+  "score": 146.08,
+  "pit": 0.5,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43033,
+  "qid": 43025,
+  "label": "Jun 15 - Jun 26",
+  "kind": "level",
+  "p10": 2.632,
+  "p50": 2.774,
+  "p90": 2.979,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "BAMLH0A0HYM2",
+   "level0": 2.78,
+   "fred_through": "2026-06-11",
+   "target_date": "2026-06-26",
+   "sim_days": 10,
+   "daily_sd_pp": 0.0405
+  },
+  "group": "What will be the ending value of the ICE BofA US High Yield Option-Adj",
+  "resolution": 2.83,
+  "source": "computed",
+  "score": 143.28,
+  "pit": 0.666,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43033,
+  "qid": 43020,
+  "label": "Apr 6 - Apr 17",
+  "kind": "level",
+  "p10": 2.871,
+  "p50": 3.167,
+  "p90": 3.591,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "BAMLH0A0HYM2",
+   "level0": 3.17,
+   "fred_through": "2026-04-02",
+   "target_date": "2026-04-17",
+   "sim_days": 10,
+   "daily_sd_pp": 0.081
+  },
+  "group": "What will be the ending value of the ICE BofA US High Yield Option-Adj",
+  "resolution": 2.83,
+  "source": "computed",
+  "score": 67.11,
+  "pit": 0.073,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 43033,
+  "qid": 43021,
+  "label": "Apr 20 - May 1",
+  "kind": "level",
+  "p10": 2.559,
+  "p50": 2.846,
+  "p90": 3.273,
+  "info": {
+   "model": "FHS on daily changes",
+   "series": "BAMLH0A0HYM2",
+   "level0": 2.86,
+   "fred_through": "2026-04-16",
+   "target_date": "2026-05-01",
+   "sim_days": 11,
+   "daily_sd_pp": 0.0764
+  },
+  "group": "What will be the ending value of the ICE BofA US High Yield Option-Adj",
+  "resolution": 2.77,
+  "source": "computed",
+  "score": 120.39,
+  "pit": 0.371,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43032,
+  "qid": 43019,
+  "label": "Jun 15 - Jun 26",
+  "kind": "vixmax",
+  "p10": 17.879,
+  "p50": 19.938,
+  "p90": 24.921,
+  "info": {
+   "model": "VIX analogs since 1990",
+   "ref_level": 17.68,
+   "live": false,
+   "data_through": "2026-06-12",
+   "days_ahead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "observed_max": null,
+   "effective_analogs": 3455
+  },
+  "group": "What will be the maximum intraday value of the VIX over these biweekly",
+  "resolution": 20.72,
+  "source": "computed",
+  "score": 106.43,
+  "pit": 0.614,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43032,
+  "qid": 43014,
+  "label": "Apr 6 - Apr 17",
+  "kind": "vixmax",
+  "p10": 24.119,
+  "p50": 26.729,
+  "p90": 33.095,
+  "info": {
+   "model": "VIX analogs since 1990",
+   "ref_level": 23.87,
+   "live": false,
+   "data_through": "2026-04-02",
+   "days_ahead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "observed_max": null,
+   "effective_analogs": 2145
+  },
+  "group": "What will be the maximum intraday value of the VIX over these biweekly",
+  "resolution": 28.0,
+  "source": "computed",
+  "score": 94.42,
+  "pit": 0.65,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43032,
+  "qid": 43016,
+  "label": "May 4 - May 15",
+  "kind": "vixmax",
+  "p10": 17.401,
+  "p50": 19.518,
+  "p90": 24.543,
+  "info": {
+   "model": "VIX analogs since 1990",
+   "ref_level": 16.99,
+   "live": false,
+   "data_through": "2026-05-01",
+   "days_ahead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "observed_max": null,
+   "effective_analogs": 3084
+  },
+  "group": "What will be the maximum intraday value of the VIX over these biweekly",
+  "resolution": 19.27,
+  "source": "computed",
+  "score": 125.96,
+  "pit": 0.458,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43032,
+  "qid": 43015,
+  "label": "Apr 20 - May 1",
+  "kind": "vixmax",
+  "p10": 18.044,
+  "p50": 20.199,
+  "p90": 25.297,
+  "info": {
+   "model": "VIX analogs since 1990",
+   "ref_level": 17.48,
+   "live": false,
+   "data_through": "2026-04-17",
+   "days_ahead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "observed_max": null,
+   "effective_analogs": 1415
+  },
+  "group": "What will be the maximum intraday value of the VIX over these biweekly",
+  "resolution": 21.56,
+  "source": "computed",
+  "score": 90.69,
+  "pit": 0.671,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43032,
+  "qid": 43017,
+  "label": "May 18 - May 29",
+  "kind": "vixmax",
+  "p10": 18.585,
+  "p50": 20.719,
+  "p90": 25.876,
+  "info": {
+   "model": "VIX analogs since 1990",
+   "ref_level": 18.43,
+   "live": false,
+   "data_through": "2026-05-15",
+   "days_ahead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "observed_max": null,
+   "effective_analogs": 3348
+  },
+  "group": "What will be the maximum intraday value of the VIX over these biweekly",
+  "resolution": 19.44,
+  "source": "computed",
+  "score": 129.85,
+  "pit": 0.257,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43032,
+  "qid": 43018,
+  "label": "Jun 1 - Jun 12",
+  "kind": "vixmax",
+  "p10": 15.783,
+  "p50": 17.734,
+  "p90": 22.582,
+  "info": {
+   "model": "VIX analogs since 1990",
+   "ref_level": 15.32,
+   "live": false,
+   "data_through": "2026-05-29",
+   "days_ahead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "observed_max": null,
+   "effective_analogs": 3266
+  },
+  "group": "What will be the maximum intraday value of the VIX over these biweekly",
+  "resolution": 23.34,
+  "source": "computed",
+  "score": 18.63,
+  "pit": 0.919,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 43031,
+  "qid": 43008,
+  "label": "Apr 6 - Apr 17",
+  "kind": "spread",
+  "p10": -2.873,
+  "p50": -0.003,
+  "p90": 2.883,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NQ=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-04-02",
+   "P0_date": "2026-04-02",
+   "P1_date": "2026-04-17",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NQ=F": 1.4,
+    "ES=F": 1.185
+   },
+   "corr_1y": 0.976,
+   "implied": {
+    "NQ=F": {
+     "iv_index": "^VXN",
+     "iv": 27.040000915527344
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 23.8700008392334
+    }
+   }
+  },
+  "group": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Fu",
+  "resolution": 2.6237822800627697,
+  "source": "computed",
+  "score": -7.87,
+  "pit": 0.881,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 43031,
+  "qid": 43013,
+  "label": "Jun 15 - Jun 26",
+  "kind": "spread",
+  "p10": -3.563,
+  "p50": -0.014,
+  "p90": 3.565,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NQ=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-06-12",
+   "P0_date": "2026-06-12",
+   "P1_date": "2026-06-26",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NQ=F": 1.461,
+    "ES=F": 0.922
+   },
+   "corr_1y": 0.943,
+   "implied": {
+    "NQ=F": {
+     "iv_index": "^VXN",
+     "iv": 27.270000457763672
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 17.68000030517578
+    }
+   }
+  },
+  "group": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Fu",
+  "resolution": -0.5431151747482519,
+  "source": "computed",
+  "score": 26.27,
+  "pit": 0.418,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43031,
+  "qid": 43009,
+  "label": "Apr 20 - May 1",
+  "kind": "spread",
+  "p10": -2.572,
+  "p50": -0.016,
+  "p90": 2.482,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NQ=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-04-17",
+   "P0_date": "2026-04-17",
+   "P1_date": "2026-05-01",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NQ=F": 1.195,
+    "ES=F": 0.962
+   },
+   "corr_1y": 0.959,
+   "implied": {
+    "NQ=F": {
+     "iv_index": "^VXN",
+     "iv": 21.56999969482422
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 17.479999542236328
+    }
+   }
+  },
+  "group": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Fu",
+  "resolution": 2.4185231562304277,
+  "source": "computed",
+  "score": -6.24,
+  "pit": 0.895,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 43031,
+  "qid": 43012,
+  "label": "Jun 1 - Jun 12",
+  "kind": "spread",
+  "p10": -2.748,
+  "p50": -0.022,
+  "p90": 2.726,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NQ=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-05-29",
+   "P0_date": "2026-05-29",
+   "P1_date": "2026-06-12",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NQ=F": 1.135,
+    "ES=F": 0.77
+   },
+   "corr_1y": 0.948,
+   "implied": {
+    "NQ=F": {
+     "iv_index": "^VXN",
+     "iv": 22.579999923706055
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 15.319999694824219
+    }
+   }
+  },
+  "group": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Fu",
+  "resolution": -0.3281641160739577,
+  "source": "computed",
+  "score": 39.3,
+  "pit": 0.439,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43031,
+  "qid": 43011,
+  "label": "May 18 - May 29",
+  "kind": "spread",
+  "p10": -2.737,
+  "p50": -0.012,
+  "p90": 2.713,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NQ=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-05-15",
+   "P0_date": "2026-05-15",
+   "P1_date": "2026-05-29",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NQ=F": 1.254,
+    "ES=F": 0.899
+   },
+   "corr_1y": 0.949,
+   "implied": {
+    "NQ=F": {
+     "iv_index": "^VXN",
+     "iv": 25.329999923706055
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 18.43000030517578
+    }
+   }
+  },
+  "group": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Fu",
+  "resolution": 1.8145983884252228,
+  "source": "computed",
+  "score": 14.78,
+  "pit": 0.814,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 43031,
+  "qid": 43010,
+  "label": "May 4 - May 15",
+  "kind": "spread",
+  "p10": -2.503,
+  "p50": -0.008,
+  "p90": 2.549,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NQ=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-05-01",
+   "P0_date": "2026-05-01",
+   "P1_date": "2026-05-15",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NQ=F": 1.152,
+    "ES=F": 0.879
+   },
+   "corr_1y": 0.953,
+   "implied": {
+    "NQ=F": {
+     "iv_index": "^VXN",
+     "iv": 21.920000076293945
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 16.989999771118164
+    }
+   }
+  },
+  "group": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Fu",
+  "resolution": 2.6143342983452555,
+  "source": "computed",
+  "score": -11.52,
+  "pit": 0.905,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 43030,
+  "qid": 43006,
+  "label": "Jun 1 - Jun 12",
+  "kind": "spread",
+  "p10": -7.799,
+  "p50": -0.125,
+  "p90": 8.189,
+  "info": {
+   "model": "joint FHS",
+   "pair": "GC=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-05-29",
+   "P0_date": "2026-05-29",
+   "P1_date": "2026-06-12",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "GC=F": 1.409,
+    "ES=F": 0.77
+   },
+   "corr_1y": 0.192,
+   "implied": {
+    "GC=F": {
+     "iv_index": "^GVZ",
+     "iv": 24.90999984741211
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 15.319999694824219
+    }
+   }
+  },
+  "group": "How much will Gold Futures total price returns exceed S&P 500 Futures ",
+  "resolution": -5.595424457090042,
+  "source": "computed",
+  "score": -2.99,
+  "pit": 0.176,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 43030,
+  "qid": 43003,
+  "label": "Apr 20 - May 1",
+  "kind": "spread",
+  "p10": -9.913,
+  "p50": -0.358,
+  "p90": 10.0,
+  "info": {
+   "model": "joint FHS",
+   "pair": "GC=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-04-17",
+   "P0_date": "2026-04-17",
+   "P1_date": "2026-05-01",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "GC=F": 1.75,
+    "ES=F": 0.962
+   },
+   "corr_1y": 0.018,
+   "implied": {
+    "GC=F": {
+     "iv_index": "^GVZ",
+     "iv": 28.950000762939453
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 17.479999542236328
+    }
+   }
+  },
+  "group": "How much will Gold Futures total price returns exceed S&P 500 Futures ",
+  "resolution": -6.165502844399526,
+  "source": "computed",
+  "score": -8.52,
+  "pit": 0.207,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 43030,
+  "qid": 43005,
+  "label": "May 18 - May 29",
+  "kind": "spread",
+  "p10": -8.135,
+  "p50": -0.185,
+  "p90": 8.233,
+  "info": {
+   "model": "joint FHS",
+   "pair": "GC=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-05-15",
+   "P0_date": "2026-05-15",
+   "P1_date": "2026-05-29",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "GC=F": 1.52,
+    "ES=F": 0.899
+   },
+   "corr_1y": 0.158,
+   "implied": {
+    "GC=F": {
+     "iv_index": "^GVZ",
+     "iv": 26.34000015258789
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 18.43000030517578
+    }
+   }
+  },
+  "group": "How much will Gold Futures total price returns exceed S&P 500 Futures ",
+  "resolution": -1.518136535154862,
+  "source": "computed",
+  "score": 16.1,
+  "pit": 0.411,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43030,
+  "qid": 43007,
+  "label": "Jun 15 - Jun 26",
+  "kind": "spread",
+  "p10": -8.468,
+  "p50": -0.081,
+  "p90": 8.87,
+  "info": {
+   "model": "joint FHS",
+   "pair": "GC=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-06-12",
+   "P0_date": "2026-06-12",
+   "P1_date": "2026-06-26",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "GC=F": 1.591,
+    "ES=F": 0.922
+   },
+   "corr_1y": 0.228,
+   "implied": {
+    "GC=F": {
+     "iv_index": "^GVZ",
+     "iv": 26.850000381469727
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 17.68000030517578
+    }
+   }
+  },
+  "group": "How much will Gold Futures total price returns exceed S&P 500 Futures ",
+  "resolution": -2.914591518549507,
+  "source": "computed",
+  "score": 9.47,
+  "pit": 0.332,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43030,
+  "qid": 43002,
+  "label": "Apr 6 - Apr 17",
+  "kind": "spread",
+  "p10": -10.0,
+  "p50": -0.273,
+  "p90": 10.0,
+  "info": {
+   "model": "joint FHS",
+   "pair": "GC=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-04-02",
+   "P0_date": "2026-04-02",
+   "P1_date": "2026-04-17",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "GC=F": 2.191,
+    "ES=F": 1.185
+   },
+   "corr_1y": 0.07,
+   "implied": {
+    "GC=F": {
+     "iv_index": "^GVZ",
+     "iv": 37.849998474121094
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 23.8700008392334
+    }
+   }
+  },
+  "group": "How much will Gold Futures total price returns exceed S&P 500 Futures ",
+  "resolution": -3.8713636764176913,
+  "source": "computed",
+  "score": -5.27,
+  "pit": 0.347,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43030,
+  "qid": 43004,
+  "label": "May 4 - May 15",
+  "kind": "spread",
+  "p10": -8.779,
+  "p50": -0.227,
+  "p90": 9.064,
+  "info": {
+   "model": "joint FHS",
+   "pair": "GC=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-05-01",
+   "P0_date": "2026-05-01",
+   "P1_date": "2026-05-15",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "GC=F": 1.561,
+    "ES=F": 0.879
+   },
+   "corr_1y": 0.077,
+   "implied": {
+    "GC=F": {
+     "iv_index": "^GVZ",
+     "iv": 26.43000030517578
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 16.989999771118164
+    }
+   }
+  },
+  "group": "How much will Gold Futures total price returns exceed S&P 500 Futures ",
+  "resolution": -4.179248847060331,
+  "source": "computed",
+  "score": 6.14,
+  "pit": 0.27,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43029,
+  "qid": 43001,
+  "label": "Jun 15 - Jun 26",
+  "kind": "spread",
+  "p10": -11.839,
+  "p50": -0.525,
+  "p90": 12.405,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-AAPL",
+   "price_field": "adjclose",
+   "data_through": "2026-06-12",
+   "P0_date": "2026-06-12",
+   "P1_date": "2026-06-26",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.584,
+    "AAPL": 1.525
+   },
+   "corr_1y": 0.192,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.14",
+    "AAPL": "unknown date, p=0.14"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Apple's in these biw",
+  "resolution": -3.645241597820832,
+  "source": "computed",
+  "score": 17.62,
+  "pit": 0.359,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43029,
+  "qid": 42998,
+  "label": "May 4 - May 15",
+  "kind": "spread",
+  "p10": -11.418,
+  "p50": -0.512,
+  "p90": 12.014,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-AAPL",
+   "price_field": "adjclose",
+   "data_through": "2026-05-01",
+   "P0_date": "2026-05-01",
+   "P1_date": "2026-05-15",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.324,
+    "AAPL": 1.581
+   },
+   "corr_1y": 0.246,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "AAPL": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Apple's in these biw",
+  "resolution": 6.269775929666167,
+  "source": "computed",
+  "score": 0.72,
+  "pit": 0.775,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 43029,
+  "qid": 42999,
+  "label": "May 18 - May 29",
+  "kind": "spread",
+  "p10": -11.54,
+  "p50": -0.674,
+  "p90": 11.921,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-AAPL",
+   "price_field": "adjclose",
+   "data_through": "2026-05-15",
+   "P0_date": "2026-05-15",
+   "P1_date": "2026-05-29",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.547,
+    "AAPL": 1.443
+   },
+   "corr_1y": 0.231,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.14",
+    "AAPL": "unknown date, p=0.14"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Apple's in these biw",
+  "resolution": -10.233572735304865,
+  "source": "computed",
+  "score": -13.21,
+  "pit": 0.127,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 43029,
+  "qid": 43000,
+  "label": "Jun 1 - Jun 12",
+  "kind": "spread",
+  "p10": -10.732,
+  "p50": -0.573,
+  "p90": 11.05,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-AAPL",
+   "price_field": "adjclose",
+   "data_through": "2026-05-29",
+   "P0_date": "2026-05-29",
+   "P1_date": "2026-06-12",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.195,
+    "AAPL": 1.26
+   },
+   "corr_1y": 0.209,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "AAPL": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Apple's in these biw",
+  "resolution": 4.002271154947454,
+  "source": "computed",
+  "score": 14.41,
+  "pit": 0.711,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43029,
+  "qid": 42997,
+  "label": "Apr 20 - May 1",
+  "kind": "spread",
+  "p10": -10.819,
+  "p50": -0.451,
+  "p90": 11.349,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-AAPL",
+   "price_field": "adjclose",
+   "data_through": "2026-04-17",
+   "P0_date": "2026-04-17",
+   "P1_date": "2026-05-01",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.163,
+    "AAPL": 1.528
+   },
+   "corr_1y": 0.313,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "AAPL": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Apple's in these biw",
+  "resolution": -5.2687935249586,
+  "source": "computed",
+  "score": 16.04,
+  "pit": 0.268,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43029,
+  "qid": 42996,
+  "label": "Apr 6 - Apr 17",
+  "kind": "spread",
+  "p10": -12.245,
+  "p50": -0.632,
+  "p90": 12.645,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-AAPL",
+   "price_field": "adjclose",
+   "data_through": "2026-04-02",
+   "P0_date": "2026-04-02",
+   "P1_date": "2026-04-17",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.466,
+    "AAPL": 1.563
+   },
+   "corr_1y": 0.533,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "AAPL": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Apple's in these biw",
+  "resolution": 8.10140304663227,
+  "source": "computed",
+  "score": -12.25,
+  "pit": 0.814,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 43024,
+  "qid": 42981,
+  "label": "Jun 1 - Jun 12",
+  "kind": "spread",
+  "p10": -10.346,
+  "p50": -0.151,
+  "p90": 10.717,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-MSFT",
+   "price_field": "adjclose",
+   "data_through": "2026-05-29",
+   "P0_date": "2026-05-29",
+   "P1_date": "2026-06-12",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.195,
+    "MSFT": 1.951
+   },
+   "corr_1y": 0.341,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "MSFT": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Microsoft's in these",
+  "resolution": 10.510414237489528,
+  "source": "computed",
+  "score": -25.55,
+  "pit": 0.896,
+  "in50": false,
+  "in80": true
+ },
+ {
+  "post": 43024,
+  "qid": 42982,
+  "label": "Jun 15 - Jun 26",
+  "kind": "spread",
+  "p10": -10.961,
+  "p50": -0.369,
+  "p90": 11.259,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-MSFT",
+   "price_field": "adjclose",
+   "data_through": "2026-06-12",
+   "P0_date": "2026-06-12",
+   "P1_date": "2026-06-26",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.584,
+    "MSFT": 1.968
+   },
+   "corr_1y": 0.37,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.14",
+    "MSFT": "unknown date, p=0.14"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Microsoft's in these",
+  "resolution": -1.6221155601337687,
+  "source": "computed",
+  "score": 27.76,
+  "pit": 0.435,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43024,
+  "qid": 42977,
+  "label": "Apr 6 - Apr 17",
+  "kind": "spread",
+  "p10": -10.949,
+  "p50": -0.544,
+  "p90": 11.213,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-MSFT",
+   "price_field": "adjclose",
+   "data_through": "2026-04-02",
+   "P0_date": "2026-04-02",
+   "P1_date": "2026-04-17",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.466,
+    "MSFT": 1.688
+   },
+   "corr_1y": 0.566,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "MSFT": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Microsoft's in these",
+  "resolution": 0.4840782721602679,
+  "source": "computed",
+  "score": 26.12,
+  "pit": 0.553,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43024,
+  "qid": 42978,
+  "label": "Apr 20 - May 1",
+  "kind": "spread",
+  "p10": -10.028,
+  "p50": -0.41,
+  "p90": 10.038,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-MSFT",
+   "price_field": "adjclose",
+   "data_through": "2026-04-17",
+   "P0_date": "2026-04-17",
+   "P1_date": "2026-05-01",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.163,
+    "MSFT": 1.846
+   },
+   "corr_1y": 0.439,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "MSFT": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Microsoft's in these",
+  "resolution": 0.3734245623587067,
+  "source": "computed",
+  "score": 32.07,
+  "pit": 0.545,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43024,
+  "qid": 42979,
+  "label": "May 4 - May 15",
+  "kind": "spread",
+  "p10": -10.219,
+  "p50": -0.197,
+  "p90": 11.155,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-MSFT",
+   "price_field": "adjclose",
+   "data_through": "2026-05-01",
+   "P0_date": "2026-05-01",
+   "P1_date": "2026-05-15",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.324,
+    "MSFT": 1.934
+   },
+   "corr_1y": 0.407,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.16",
+    "MSFT": "unknown date, p=0.16"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Microsoft's in these",
+  "resolution": 11.735096514978405,
+  "source": "computed",
+  "score": -34.37,
+  "pit": 0.909,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 43024,
+  "qid": 42980,
+  "label": "May 18 - May 29",
+  "kind": "spread",
+  "p10": -10.35,
+  "p50": -0.557,
+  "p90": 10.863,
+  "info": {
+   "model": "joint FHS",
+   "pair": "NVDA-MSFT",
+   "price_field": "adjclose",
+   "data_through": "2026-05-15",
+   "P0_date": "2026-05-15",
+   "P1_date": "2026-05-29",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "NVDA": 2.547,
+    "MSFT": 1.72
+   },
+   "corr_1y": 0.37,
+   "earnings_jumps": {
+    "NVDA": "unknown date, p=0.14",
+    "MSFT": "unknown date, p=0.14"
+   }
+  },
+  "group": "How much will Nvidia's stock price returns exceed Microsoft's in these",
+  "resolution": -13.236571343095871,
+  "source": "computed",
+  "score": -46.74,
+  "pit": 0.055,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 43023,
+  "qid": 42974,
+  "label": "May 18 - May 29",
+  "kind": "spread",
+  "p10": -18.577,
+  "p50": 0.224,
+  "p90": 20.0,
+  "info": {
+   "model": "joint FHS",
+   "pair": "CL=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-05-15",
+   "P0_date": "2026-05-15",
+   "P1_date": "2026-05-29",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "CL=F": 3.984,
+    "ES=F": 0.899
+   },
+   "corr_1y": -0.301,
+   "implied": {
+    "CL=F": {
+     "iv_index": "^OVX",
+     "iv": 72.3499984741211
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 18.43000030517578
+    }
+   }
+  },
+  "group": "How much will Crude Oil Futures total price returns exceed S&P 500 Fut",
+  "resolution": -19.331344263940068,
+  "source": "computed",
+  "score": -40.68,
+  "pit": 0.092,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 43023,
+  "qid": 42972,
+  "label": "Apr 20 - May 1",
+  "kind": "spread",
+  "p10": -20.0,
+  "p50": 0.306,
+  "p90": 20.0,
+  "info": {
+   "model": "joint FHS",
+   "pair": "CL=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-04-17",
+   "P0_date": "2026-04-17",
+   "P1_date": "2026-05-01",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "CL=F": 4.484,
+    "ES=F": 0.962
+   },
+   "corr_1y": -0.225,
+   "implied": {
+    "CL=F": {
+     "iv_index": "^OVX",
+     "iv": 69.01000213623047
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 17.479999542236328
+    }
+   }
+  },
+  "group": "How much will Crude Oil Futures total price returns exceed S&P 500 Fut",
+  "resolution": "above_upper_bound",
+  "source": "computed",
+  "score": 53.2,
+  "pit": 0.928,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 43023,
+  "qid": 42973,
+  "label": "May 4 - May 15",
+  "kind": "spread",
+  "p10": -20.0,
+  "p50": 0.091,
+  "p90": 20.0,
+  "info": {
+   "model": "joint FHS",
+   "pair": "CL=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-05-01",
+   "P0_date": "2026-05-01",
+   "P1_date": "2026-05-15",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "CL=F": 4.316,
+    "ES=F": 0.879
+   },
+   "corr_1y": -0.262,
+   "implied": {
+    "CL=F": {
+     "iv_index": "^OVX",
+     "iv": 75.4000015258789
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 16.989999771118164
+    }
+   }
+  },
+  "group": "How much will Crude Oil Futures total price returns exceed S&P 500 Fut",
+  "resolution": 1.012969416409026,
+  "source": "computed",
+  "score": 7.32,
+  "pit": 0.524,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43023,
+  "qid": 42975,
+  "label": "Jun 1 - Jun 12",
+  "kind": "spread",
+  "p10": -17.394,
+  "p50": 0.314,
+  "p90": 18.793,
+  "info": {
+   "model": "joint FHS",
+   "pair": "CL=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-05-29",
+   "P0_date": "2026-05-29",
+   "P1_date": "2026-06-12",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "CL=F": 3.499,
+    "ES=F": 0.77
+   },
+   "corr_1y": -0.316,
+   "implied": {
+    "CL=F": {
+     "iv_index": "^OVX",
+     "iv": 57.84000015258789
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 15.319999694824219
+    }
+   }
+  },
+  "group": "How much will Crude Oil Futures total price returns exceed S&P 500 Fut",
+  "resolution": -0.7225166170404442,
+  "source": "computed",
+  "score": 16.29,
+  "pit": 0.468,
+  "in50": true,
+  "in80": true
+ },
+ {
+  "post": 43023,
+  "qid": 42971,
+  "label": "Apr 6 - Apr 17",
+  "kind": "spread",
+  "p10": -20.0,
+  "p50": 0.337,
+  "p90": 20.0,
+  "info": {
+   "model": "joint FHS",
+   "pair": "CL=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-04-02",
+   "P0_date": "2026-04-02",
+   "P1_date": "2026-04-17",
+   "sim_days": 10,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "CL=F": 4.801,
+    "ES=F": 1.185
+   },
+   "corr_1y": 0.068,
+   "implied": {
+    "CL=F": {
+     "iv_index": "^OVX",
+     "iv": 93.13999938964844
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 23.8700008392334
+    }
+   }
+  },
+  "group": "How much will Crude Oil Futures total price returns exceed S&P 500 Fut",
+  "resolution": "below_lower_bound",
+  "source": "computed",
+  "score": 50.49,
+  "pit": 0.069,
+  "in50": false,
+  "in80": false
+ },
+ {
+  "post": 43023,
+  "qid": 42976,
+  "label": "Jun 15 - Jun 26",
+  "kind": "spread",
+  "p10": -15.5,
+  "p50": -0.328,
+  "p90": 15.279,
+  "info": {
+   "model": "joint FHS",
+   "pair": "CL=F-ES=F",
+   "price_field": "close",
+   "data_through": "2026-06-12",
+   "P0_date": "2026-06-12",
+   "P1_date": "2026-06-26",
+   "sim_days": 9,
+   "live_fraction": 0.0,
+   "realised_pp": 0.0,
+   "daily_vol_pct": {
+    "CL=F": 3.216,
+    "ES=F": 0.922
+   },
+   "corr_1y": -0.305,
+   "implied": {
+    "CL=F": {
+     "iv_index": "^OVX",
+     "iv": 54.099998474121094
+    },
+    "ES=F": {
+     "iv_index": "^VIX",
+     "iv": 17.68000030517578
+    }
+   }
+  },
+  "group": "How much will Crude Oil Futures total price returns exceed S&P 500 Fut",
+  "resolution": -17.99057879338686,
+  "source": "computed",
+  "score": -39.63,
+  "pit": 0.071,
+  "in50": false,
+  "in80": false
+ }
+]
