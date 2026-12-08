@@ -1,0 +1,23 @@
+{
+  "question": "What will be Donald Trump's net approval on December 31, 2026?",
+  "url": "https://www.metaculus.com/questions/43323",
+  "resolution_criteria": "This question will resolve as Donald Trump's net approval rating on December 31, 2026, according to data from the [Silver Bulletin](https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin).",
+  "results": [
+    {
+      "source": "luna_native_high",
+      "seconds": 20.8,
+      "cost": 0.0535789,
+      "chars": 1740,
+      "error": null,
+      "text": "## Briefing as of December 8, 2026\n\n- **Current Silver Bulletin reading:** Its latest published update I found is dated **December 3** and reports **36% approve, 61% disapprove**—about **−25 net approval**. The underlying tracker’s latest dated figures I found are **36.1% approve and 60.7% disapprove, or −24.6 net, as of December 2**. Silver Bulletin says approval had briefly rebounded to about 38% before turning down again, and notes that holiday polling has been sparse. ([natesilver.net](https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin?action=restack-comment&triedRedirect=true))\n- **Political context:** Republicans suffered major losses in the November midterms despite a $471 million spending effort by Trump’s super PAC; Democrats gained control of the Senate and their largest House majority since 1990. Recent analysis linked the losses and Trump’s low approval particularly to dissatisfaction with the economy and the Iran war. ([apnews.com](https://apnews.com/article/trump-midterms-spending-campaign-super-pac-e860e73a22214d688c69a99269211495))\n- **Resolution status:** **Not yet determined.** The target date, **December 31, 2026**, is still in the future. This is a **numeric-outcome question, not a Yes/No question**; the current reading is only a reference point, not the resolution value. Under the stated rule, the value will be the Silver Bulletin figure for December 31—or its latest available December day if no December 31 figure is published.\n\n**Sources:**\n- [1](https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin?action=restack-comment&triedRedirect=true)\n- [2](https://apnews.com/article/trump-midterms-spending-campaign-super-pac-e860e73a22214d688c69a99269211495)"
+    },
+    {
+      "source": "sol_native_medium",
+      "seconds": 20.4,
+      "cost": 0.1072421,
+      "chars": 1927,
+      "error": null,
+      "text": "**Still unresolved as of December 8, 2026.** The latest Silver Bulletin reading I could verify was **about −23.5 percentage points on December 7**: 36.6% approved and 60.1% disapproved, according to USA TODAY’s report of the tracker. Silver Bulletin’s own update gave rounded figures of 37% approval and 60% disapproval. ([aol.com](https://www.aol.com/articles/trump-approval-rating-hovers-near-220925000.html?utm_source=openai))\n\n- **Trend:** Silver Bulletin reported that approval had briefly rebounded to 38% before slipping again, with no sustained post-midterm rebound and sparse holiday polling. ([natesilver.net](https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin?stream=top&utm_source=openai))\n- **Fresh polling:** Reuters/Ipsos, fielded December 2–7 among 4,136 U.S. adults, found 32% approval and 66% disapproval (**−34 points**). Overall approval was in line with pre-midterm readings, while 65% disapproved of Trump’s handling of the economy and 71% disapproved of his handling of the cost of living. This is a single poll, not the resolution measure. ([ipsos.com](https://www.ipsos.com/en-us/two-thirds-disapprove-trumps-handling-economy))\n\nThis is a **numeric**, not Yes/No, question. It resolves to Silver Bulletin’s December 31 net approval, or its latest available December reading if there is no December 31 figure. If Silver Bulletin ceases publishing Trump’s approval rating, the question is annulled. The tracker was still active in the December 7 update. ([natesilver.net](https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin?stream=top&utm_source=openai))\n\n**Sources:**\n- [1](https://www.aol.com/articles/trump-approval-rating-hovers-near-220925000.html?utm_source=openai)\n- [2](https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin?stream=top&utm_source=openai)\n- [3](https://www.ipsos.com/en-us/two-thirds-disapprove-trumps-handling-economy)"
+    }
+  ]
+}

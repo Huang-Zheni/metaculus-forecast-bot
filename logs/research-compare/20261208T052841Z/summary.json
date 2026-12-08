@@ -1,0 +1,132 @@
+[
+  {
+    "q": "What will net outlays by the US government be in millions of dollars i",
+    "luna_native_high": {
+      "chars": 1748,
+      "cost": 0.0227738,
+      "err": null
+    },
+    "sol_native_medium": {
+      "chars": 2625,
+      "cost": 0.1834232,
+      "err": null
+    }
+  },
+  {
+    "q": "Which party's nominee will win the 2028 US presidential election?",
+    "luna_native_high": {
+      "chars": 3450,
+      "cost": 0.0224851,
+      "err": null
+    },
+    "sol_native_medium": {
+      "chars": 3387,
+      "cost": 0.0875269,
+      "err": null
+    }
+  },
+  {
+    "q": "What will the average new forecasters per day be on this question befo",
+    "luna_native_high": {
+      "chars": 919,
+      "cost": 0.062596925,
+      "err": null
+    },
+    "sol_native_medium": {
+      "chars": 979,
+      "cost": 0.1127262,
+      "err": null
+    }
+  },
+  {
+    "q": "Will any of Belgium, France, Italy, Luxembourg, Netherlands, and/or Ge",
+    "luna_native_high": {
+      "chars": 2862,
+      "cost": 0.03324435,
+      "err": null
+    },
+    "sol_native_medium": {
+      "chars": 2296,
+      "cost": 0.0514899,
+      "err": null
+    }
+  },
+  {
+    "q": "Will the sitting U.S. president’s net worth reach ≥4x its value before",
+    "luna_native_high": {
+      "chars": 2271,
+      "cost": 0.03385785,
+      "err": null
+    },
+    "sol_native_medium": {
+      "chars": 2245,
+      "cost": 0.0808463,
+      "err": null
+    }
+  },
+  {
+    "q": "Will the sitting U.S. president’s net worth reach ≥4x its value before",
+    "luna_native_high": {
+      "chars": 2193,
+      "cost": 0.04476355,
+      "err": null
+    },
+    "sol_native_medium": {
+      "chars": 2219,
+      "cost": 0.1060723,
+      "err": null
+    }
+  },
+  {
+    "q": "When will martial law be lifted in at least 3/4 of Ukraine?",
+    "luna_native_high": {
+      "chars": 2110,
+      "cost": 0.033253875,
+      "err": null
+    },
+    "sol_native_medium": {
+      "chars": 2113,
+      "cost": 0.1271964,
+      "err": null
+    }
+  },
+  {
+    "q": "What will be Donald Trump's net approval on December 31, 2026?",
+    "luna_native_high": {
+      "chars": 1740,
+      "cost": 0.0535789,
+      "err": null
+    },
+    "sol_native_medium": {
+      "chars": 1927,
+      "cost": 0.1072421,
+      "err": null
+    }
+  },
+  {
+    "q": "What will the average interest rate on the US federal government's tot",
+    "luna_native_high": {
+      "chars": 2635,
+      "cost": 0.053964125,
+      "err": null
+    },
+    "sol_native_medium": {
+      "chars": 3165,
+      "cost": 0.1383682,
+      "err": null
+    }
+  },
+  {
+    "q": "How many of these 15 top US executive branch officials will be out bef",
+    "luna_native_high": {
+      "chars": 3230,
+      "cost": 0.077861175,
+      "err": null
+    },
+    "sol_native_medium": {
+      "chars": 3316,
+      "cost": 0.1932684,
+      "err": null
+    }
+  }
+]

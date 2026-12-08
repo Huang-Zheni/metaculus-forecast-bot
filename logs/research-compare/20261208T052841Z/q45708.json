@@ -1,0 +1,23 @@
+{
+  "question": "What will the average new forecasters per day be on this question before this question closes?",
+  "url": "https://www.metaculus.com/questions/45517",
+  "resolution_criteria": "This question resolves to the number of forecasters listed in the Metaculus UI on the close date for this question divided by the number of days this question is open. The question will round to the nearest hundredth.",
+  "results": [
+    {
+      "source": "luna_native_high",
+      "seconds": 19.5,
+      "cost": 0.062596925,
+      "chars": 919,
+      "error": null,
+      "text": "**Current status:** Metaculus shows a current estimate of **0.347 forecasters per day** for this question; the feed’s displayed range is **0.18–0.61**. The question page currently lists **553 forecasters**. ([metaculus.com](https://www.metaculus.com/questions/45517/average-forecasters-for-fall-futureeval/))\n\n**What matters:** This is a numeric participation-rate question, not a Yes/No event. Its final value depends on the forecaster count shown at close divided by how many days the question was open. So the current count is only a snapshot; the eventual value is not yet determined. The main indicator to watch is how quickly that count grows relative to the time remaining.\n\n**Relevant news:** No external news appears relevant; this is driven by Metaculus participation and the question’s open/close window.\n\n**Sources:**\n- [1](https://www.metaculus.com/questions/45517/average-forecasters-for-fall-futureeval/)"
+    },
+    {
+      "source": "sol_native_medium",
+      "seconds": 17.7,
+      "cost": 0.1127262,
+      "chars": 979,
+      "error": null,
+      "text": "**Metaculus question #45517 is unresolved as of December 8, 2026.** It resolves to a number, not Yes or No. The question page lists **553 forecasters**, up from **459** in an earlier Metaculus feed snapshot. The displayed estimate of **0.347 forecasters per day** is the community forecast, not the observed rate or the resolution. ([metaculus.com](https://www.metaculus.com/questions/45517/average-forecasters-for-fall-futureeval/))\n\nThe result will be the **UI forecaster count at close ÷ the number of days the question was open**, rounded to the nearest hundredth. I could verify the current count but not the question’s own opening and closing dates. The Fall FutureEval tournament closes on **January 6, 2027**, but that does not establish this question’s close date. ([metaculus.com](https://www.metaculus.com/questions/45517/average-forecasters-for-fall-futureeval/))\n\n**Sources:**\n- [1](https://www.metaculus.com/questions/45517/average-forecasters-for-fall-futureeval/)"
+    }
+  ]
+}
