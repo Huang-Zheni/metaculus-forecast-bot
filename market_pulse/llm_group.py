@@ -21,6 +21,7 @@ from forecasting_tools import GeneralLlm
 from forecasting_tools.ai_models.resource_managers.monetary_cost_manager import MonetaryCostManager
 
 from config import Settings
+from market_pulse.spec import group_text
 
 logger = logging.getLogger(__name__)
 PCTS = (0.05, 0.1, 0.25, 0.5, 0.75, 0.9, 0.95)
@@ -44,7 +45,6 @@ def _sub_lines(subs: list[dict]) -> str:
 
 
 def research_prompt(post: dict, subs: list[dict], today: date) -> str:
-    g = post.get("group_of_questions") or {}
     return f"""Today is {today.isoformat()}. You are a research assistant for a forecaster.
 Find the most relevant, up-to-date facts for forecasting each sub-question below. Prioritise:
 - whether the figure has ALREADY been published (exact value, source, date) — if so say so clearly;
@@ -54,24 +54,23 @@ Find the most relevant, up-to-date facts for forecasting each sub-question below
 Be concise and quantitative; cite sources with dates.
 
 Question group: {post.get("title")}
-Background: {_clean(g.get("description"), 2000)}
-Resolution criteria: {_clean(g.get("resolution_criteria"), 3000)}
-Fine print: {_clean(g.get("fine_print"), 1500)}
+Background: {_clean(group_text(post, "description"), 2000)}
+Resolution criteria: {_clean(group_text(post, "resolution_criteria"), 3000)}
+Fine print: {_clean(group_text(post, "fine_print"), 1500)}
 Sub-questions:
 {_sub_lines(subs)}
 """
 
 
 def forecast_prompt(post: dict, subs: list[dict], research: str, today: date) -> str:
-    g = post.get("group_of_questions") or {}
     example = {str(subs[0]["id"]): {str(p): 0.0 for p in PCTS}}
     return f"""Today is {today.isoformat()}. You are an expert, well-calibrated forecaster competing in a
 Metaculus tournament scored by log score on your full probability distribution.
 
 Question group: {post.get("title")}
-Background: {_clean(g.get("description"), 2000)}
-Resolution criteria (follow exactly, including units and rounding): {_clean(g.get("resolution_criteria"), 3000)}
-Fine print: {_clean(g.get("fine_print"), 1500)}
+Background: {_clean(group_text(post, "description"), 2000)}
+Resolution criteria (follow exactly, including units and rounding): {_clean(group_text(post, "resolution_criteria"), 3000)}
+Fine print: {_clean(group_text(post, "fine_print"), 1500)}
 
 Sub-questions (answer ALL of them, in the question's units):
 {_sub_lines(subs)}

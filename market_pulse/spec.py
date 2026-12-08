@@ -61,10 +61,26 @@ def _parse_dt(s: str | None) -> datetime | None:
     return datetime.fromisoformat(s.replace("Z", "+00:00"))
 
 
+def group_text(post: dict, field_name: str) -> str:
+    """
+    A group's description / resolution_criteria / fine_print. The authenticated
+    API leaves the group-level fields empty and repeats them on every
+    sub-question, the website proxy does the opposite — accept both.
+    """
+    g = post.get("group_of_questions") or {}
+    txt = g.get(field_name) or ""
+    if not txt.strip():
+        for q in g.get("questions") or []:
+            if (q.get(field_name) or "").strip():
+                txt = q[field_name]
+                break
+    return txt
+
+
 def build_spec(post: dict) -> GroupSpec:
     title = post.get("title") or ""
     g = post.get("group_of_questions") or {}
-    rc = (g.get("resolution_criteria") or "") + "\n" + (g.get("fine_print") or "")
+    rc = group_text(post, "resolution_criteria") + "\n" + group_text(post, "fine_print")
     tl = title.lower()
     spec = GroupSpec(post_id=post["id"], kind="other", title=title)
 

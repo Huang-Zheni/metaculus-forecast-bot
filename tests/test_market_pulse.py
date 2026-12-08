@@ -246,3 +246,15 @@ def test_backtest_runs(cfg):
     scored = [r for r in rows if "score" in r]
     assert {r["qid"] for r in scored} >= {46203, 46239, 46245}
     assert "mean score vs uniform" in report
+
+
+def test_spec_reads_subquestion_level_criteria():
+    """Authenticated API: group-level RC empty, repeated on each sub-question."""
+    import copy
+    p = copy.deepcopy(_post(46012))
+    g = p["group_of_questions"]
+    for q in g["questions"]:
+        q["resolution_criteria"], q["fine_print"] = g["resolution_criteria"], g["fine_print"]
+    g["resolution_criteria"] = g["fine_print"] = ""
+    spec = build_spec(p)
+    assert spec.kind == "spread" and spec.tickers == ("NVDA", "AAPL") and spec.price_field == "adjclose"
