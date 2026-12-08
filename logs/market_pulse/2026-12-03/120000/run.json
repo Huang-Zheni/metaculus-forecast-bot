@@ -56,7 +56,7 @@
      "decision": "first forecast",
      "p10_p50_p90": [
       -15.0,
-      1.762277306482076,
+      1.7622768206652961,
       15.0
      ],
      "info": {
@@ -144,7 +144,7 @@
      "decision": "first forecast",
      "p10_p50_p90": [
       18.439556725042994,
-      21.129418277456065,
+      21.12941827812233,
       26.664382884885978
      ],
      "info": {
@@ -177,7 +177,7 @@
    "subs": [],
    "llm": {
     "reason": "2 sub-question(s) never forecast",
-    "cost": 0.106,
+    "cost": 0.2402,
     "percentiles": {
      "46248": {
       "0.05": 129.97500000000002,
@@ -198,7 +198,7 @@
       "0.95": 71.5025
      }
     },
-    "reasoning": "- **46248 — Revenue:** The reported Q4 FY2027 outlook is $130.0 billion ±3%. Its midpoint rounds to **$130 billion**. The ±3% describes NVIDIA’s guidance range, not uncertainty about the midpoint.\n- **46249 — GAAP gross margin:** The reported guidance range is 71.0%–72.0%, giving a midpoint of **71.5%** to the nearest tenth of a percent.\n\nBoth values come from the same Outlook section, so neither depends on future Q4 results. The small spreads below approximate point masses while keeping the percentiles strictly increasing.\n\n{\n  \"46248\": {\"0.05\": 129.96, \"0.1\": 129.97, \"0.25\": 129.99, \"0.5\": 130.0, \"0.75\": 130.01, \"0.9\": 130.03, \"0.95\": 130.04},\n  \"46249\": {\"0.05\": 71.496, \"0.1\": 71.497, \"0.25\": 71.499, \"0.5\": 71.5, \"0.75\": 71.501, \"0.9\": 71.503, \"0.95\": 71.504}\n}"
+    "reasoning": "The supplied NVIDIA earnings release fixes both outcomes. Its Q4 FY2027 revenue outlook of $130.0 billion ±3% has a midpoint of **$130 billion** after rounding. Its GAAP gross margin outlook of 71.0%–72.0% has a midpoint of **71.5%**.\n\nBoth forecasts use the same Outlook section. The guidance ranges describe uncertainty about Q4 results, not about the published midpoints that resolve these questions. The percentiles are therefore tightly spaced around those midpoints.\n\n{\n  \"46248\": {\"0.05\": 129.99, \"0.1\": 129.995, \"0.25\": 129.998, \"0.5\": 130.0, \"0.75\": 130.002, \"0.9\": 130.005, \"0.95\": 130.01},\n  \"46249\": {\"0.05\": 71.499, \"0.1\": 71.4995, \"0.25\": 71.4998, \"0.5\": 71.5, \"0.75\": 71.5002, \"0.9\": 71.5005, \"0.95\": 71.501}\n}"
    }
   }
  ]
