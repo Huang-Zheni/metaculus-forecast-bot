@@ -116,6 +116,7 @@ class FakeAPI:
 def cfg(tmp_path, monkeypatch):
     monkeypatch.setenv("MP_STATE_PATH", str(tmp_path / "mp.json"))
     monkeypatch.setenv("MP_N_SIMS", "6000")
+    monkeypatch.setenv("MP_WIDTH_SPREAD", "1.0")  # model-theory tests use the raw width
     return MPSettings()
 
 
