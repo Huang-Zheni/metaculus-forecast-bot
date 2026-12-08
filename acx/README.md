@@ -31,7 +31,7 @@
 | 極端值門檻 | <5% 或 >95% 需全部一致 | <7% 或 >93% 需全部一致；最終限制在 3%–97%；多選每個選項至少 2% |
 | 費用上限 | 每輪 $15 | **整場比賽累計 $25**（`ACX_MAX_TOTAL_COST_USD`） |
 
-每題大約 4 × 3 = 12 次 LLM 呼叫加搜尋，用預設模型估計每題約 $0.4–0.6，35 題總共約 $15–20。不使用主賽的免費額度。
+每題大約 4 × 3 = 12 次 LLM 呼叫加搜尋，用預設模型估計每題約 $0.4–0.6，35 題總共約 $15–20。
 
 ## 要做的設定（GitHub → Settings → Secrets and variables → Actions → Variables）
 
@@ -43,7 +43,7 @@
 | `ACX_MAX_TOTAL_COST_USD` | 選填 | 預設 25 |
 | `ACX_ACTIVE_UNTIL` | 選填 | 預設 `2027-03-01T00:00:00+00:00` |
 
-Secrets 跟主賽共用（`METACULUS_TOKEN`、`OPENROUTER_API_KEY`、AskNews），不用另外設定。
+Secrets：`METACULUS_TOKEN`、AskNews 跟主賽共用。**LLM 費用請用另一個 OpenRouter 帳號**：OpenRouter 的額度是整個帳號共用的（Metaculus 發的免費額度也在主帳號裡），所以要另外註冊一個 OpenRouter 帳號、儲值約 $25，把它的 key 存成 Secret `ACX_OPENROUTER_API_KEY`。沒設定的話會退回使用主賽的 `OPENROUTER_API_KEY`（仍受 $25 上限限制）。
 
 ## 啟動
 

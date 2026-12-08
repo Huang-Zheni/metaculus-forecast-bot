@@ -36,7 +36,10 @@ permissions:
 
 env:
   METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
-  OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+  # Use a SEPARATE OpenRouter account's key (secret ACX_OPENROUTER_API_KEY) so ACX never
+  # spends the main tournament's credits. OpenRouter credits are per account, not per key.
+  # Falls back to the main key only if the ACX one is not set (capped by ACX_MAX_TOTAL_COST_USD).
+  OPENROUTER_API_KEY: ${{ secrets.ACX_OPENROUTER_API_KEY || secrets.OPENROUTER_API_KEY }}
   ASKNEWS_CLIENT_ID: ${{ secrets.ASKNEWS_CLIENT_ID }}
   ASKNEWS_SECRET: ${{ secrets.ASKNEWS_SECRET }}
   ASKNEWS_API_KEY: ${{ secrets.ASKNEWS_API_KEY }}
