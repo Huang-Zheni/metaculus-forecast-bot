@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+import dataclasses
 import logging
 import os
 import sys
@@ -48,6 +49,24 @@ def fetch_contest_questions(client: MetaculusClient, tournament: str) -> list[Me
     if len(qs) > MAX_PLAUSIBLE_QUESTIONS:
         raise RuntimeError(f"{tournament}: {len(qs)} open questions is implausible — refusing to forecast.")
     return qs
+
+
+def resolve_tournament(client: MetaculusClient, acx: AcxSettings) -> tuple[str, list[MetaculusQuestion]]:
+    """First candidate slug that exists and has questions; raises if every candidate errored."""
+    errors = []
+    for t in acx.tournament_candidates:
+        try:
+            qs = fetch_contest_questions(client, t)
+        except Exception as e:
+            errors.append(f"{t}: {str(e)[:120]}")
+            continue
+        if qs:
+            return t, qs
+    if errors and len(errors) == len(acx.tournament_candidates):
+        if all("does not exist" in e for e in errors):
+            return acx.tournament_candidates[0], []  # not created yet: normal before launch
+        raise RuntimeError("; ".join(errors))
+    return acx.tournament_candidates[0], []
 
 
 def coverage_of(questions: list[MetaculusQuestion]) -> Coverage:
@@ -105,7 +124,8 @@ def main(argv: list[str] | None = None) -> int:
         contest_qs: list[MetaculusQuestion] = []
     else:
         try:
-            contest_qs = fetch_contest_questions(client, acx.tournament)
+            slug, contest_qs = resolve_tournament(client, acx)
+            acx = dataclasses.replace(acx, tournament=slug)
         except Exception as e:
             logger.error(f"Could not fetch {acx.tournament}: {e}")
             contest_qs = []

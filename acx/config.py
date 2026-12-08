@@ -34,7 +34,9 @@ def _env_dt(name: str, default: str = "") -> datetime | None:
 
 @dataclass(frozen=True)
 class AcxSettings:
-    tournament: str = field(default_factory=lambda: _env("ACX_TOURNAMENT", "ACX2027"))
+    # Comma-separated candidates, tried in order; the first slug that exists is used.
+    # Official slug unknown until launch, so common spellings are tried.
+    tournament: str = field(default_factory=lambda: _env("ACX_TOURNAMENT", "ACX2027,acx2027,acx-2027,ACX-2027"))
     # Snapshot that decides contest rankings. ISO-8601 WITH offset, e.g.
     # 2027-01-17T23:59:00-08:00. Unknown until Metaculus announces it.
     snapshot_deadline: datetime | None = field(default_factory=lambda: _env_dt("ACX_SNAPSHOT_DEADLINE"))
@@ -72,6 +74,10 @@ class AcxSettings:
     alert_hours: float = field(default_factory=lambda: _env_float("ACX_ALERT_HOURS", 72))
     # When this close to the snapshot, post the final forecast list (once).
     final_report_hours: float = field(default_factory=lambda: _env_float("ACX_FINAL_REPORT_HOURS", 48))
+
+    @property
+    def tournament_candidates(self) -> list[str]:
+        return [t.strip() for t in self.tournament.split(",") if t.strip()]
 
     def hours_to_deadline(self, now: datetime | None = None) -> float | None:
         if self.snapshot_deadline is None:

@@ -261,3 +261,13 @@ def test_deadline_must_have_timezone(monkeypatch):
         AcxSettings()
     monkeypatch.setenv("ACX_SNAPSHOT_DEADLINE", "2027-01-17T23:59:00-08:00")
     assert AcxSettings().snapshot_deadline == datetime(2027, 1, 18, 7, 59, tzinfo=timezone.utc)
+
+
+def test_slug_candidates_first_existing_wins(tmp_path, monkeypatch):
+    qs = contest()
+    for q in qs:
+        q.tournament_slugs = ["acx-2027"]
+    client = ContestClient(qs)
+    code, _ = _run_main(tmp_path, monkeypatch, client)
+    assert code == 0 and len(client.forecasts) == 3
+    assert "tournament/acx-2027/" in (tmp_path / "logs" / "acx" / "report.md").read_text()
