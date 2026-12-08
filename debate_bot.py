@@ -110,11 +110,24 @@ class DebateBot(FallTemplateBot2026):
                 "critic": mk(settings.critic_model),
                 "parser": GeneralLlm(model=settings.parser_model, temperature=0.0, timeout=90, allowed_tries=3, max_tokens=4000),
                 "summarizer": GeneralLlm(model=settings.parser_model, temperature=0.0, max_tokens=2000),
-                "researcher": (
-                    mk(settings.research_model) if settings.research_model.lower() != "none" else "no_research"
-                ),
+                "researcher": self._make_researcher(settings),
             },
             **kwargs,
+        )
+
+    @staticmethod
+    def _make_researcher(settings: Settings) -> GeneralLlm | str:
+        if settings.research_model.lower() == "none":
+            return "no_research"
+        extra: dict[str, Any] = {}
+        if settings.research_native_search:
+            extra["extra_body"] = {
+                "plugins": [{"id": "web", "engine": "native"}],
+                "web_search_options": {"search_context_size": "high"},
+            }
+        return GeneralLlm(
+            model=settings.research_model, temperature=0.3, timeout=settings.llm_timeout_s,
+            allowed_tries=3, max_tokens=settings.max_output_tokens, **extra,
         )
 
     @classmethod

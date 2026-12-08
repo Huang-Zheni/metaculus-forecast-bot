@@ -67,6 +67,11 @@ class Settings:
     research_model: str = field(
         default_factory=lambda: _env("RESEARCH_MODEL", "openrouter/perplexity/sonar-pro")
     )
+    # Use the provider's built-in web search (OpenRouter web plugin, engine "native").
+    # Official FutureEval survey: OpenAI web search correlated positively with score.
+    research_native_search: bool = field(
+        default_factory=lambda: _env_bool("RESEARCH_NATIVE_SEARCH", False)
+    )
     llm_timeout_s: int = field(default_factory=lambda: _env_int("LLM_TIMEOUT_S", 180))
     # Cap on output tokens per call (incl. reasoning). Without a cap, OpenRouter
     # reserves credit for the model's max (65k tokens) on every call.
