@@ -44,9 +44,11 @@ class AcxSettings:
         default_factory=lambda: _env_dt("ACX_ACTIVE_UNTIL", "2027-03-01T00:00:00+00:00")
     )
 
-    # ---- long-horizon pipeline (more compute per question: few questions) ----
-    n_chains: int = field(default_factory=lambda: _env_int("ACX_N_CHAINS", 5))
-    debate_rounds: int = field(default_factory=lambda: _env_int("ACX_DEBATE_ROUNDS", 2))
+    # ---- long-horizon pipeline ----
+    # 4 chains = each of the 2 models forecasts twice (balanced ensemble). Set
+    # ACX_DEBATE_ROUNDS=2 to add the calibration-audit round (~+60% cost).
+    n_chains: int = field(default_factory=lambda: _env_int("ACX_N_CHAINS", 4))
+    debate_rounds: int = field(default_factory=lambda: _env_int("ACX_DEBATE_ROUNDS", 1))
     # Odd-numbered chains swap forecaster and critic models → a 2-model ensemble.
     alternate_roles: bool = field(default_factory=lambda: _env_bool("ACX_ALTERNATE_ROLES", True))
 
@@ -58,9 +60,9 @@ class AcxSettings:
     mc_min_option: float = field(default_factory=lambda: _env_float("ACX_MC_MIN_OPTION", 0.02))
 
     # ---- cost ----
-    max_run_cost_usd: float = field(default_factory=lambda: _env_float("ACX_MAX_RUN_COST_USD", 40.0))
+    max_run_cost_usd: float = field(default_factory=lambda: _env_float("ACX_MAX_RUN_COST_USD", 25.0))
     # Hard cap across ALL runs for the contest (tracked in state/acx_ledger.json).
-    max_total_cost_usd: float = field(default_factory=lambda: _env_float("ACX_MAX_TOTAL_COST_USD", 80.0))
+    max_total_cost_usd: float = field(default_factory=lambda: _env_float("ACX_MAX_TOTAL_COST_USD", 25.0))
     question_timeout_s: int = field(default_factory=lambda: _env_int("ACX_QUESTION_TIMEOUT_S", 2400))
     max_concurrent_questions: int = field(default_factory=lambda: _env_int("ACX_MAX_CONCURRENT_QUESTIONS", 2))
 

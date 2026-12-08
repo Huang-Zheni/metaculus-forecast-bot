@@ -113,7 +113,7 @@ def make_bot(tmp_path, client, **acx_kw):
 # ---------------------------------------------------------------- pipeline --
 def test_multi_round_debate_and_alternating_roles(tmp_path):
     qs = contest()[:1]
-    bot = make_bot(tmp_path, ContestClient(qs))
+    bot = make_bot(tmp_path, ContestClient(qs), n_chains=5, debate_rounds=2)
     res = asyncio.run(bot.forecast_questions(qs, return_exceptions=True))
     assert not isinstance(res[0], BaseException), res[0]
     chains = bot._traces["1"]["chains"]
@@ -140,6 +140,7 @@ def test_all_types_submit_and_ledger_has_chinese_summary(tmp_path):
     assert "基本比率" in led.questions["1"]["summary_zh"]
     assert led.questions["3"]["forecast_text"].startswith("中位數")
     report = build_report(AcxSettings(), led, run_acx.coverage_of(qs))
+    assert len(bot._traces["1"]["chains"]) == 4 and all(len(c["rounds"]) == 1 for c in bot._traces["1"]["chains"])
     assert "已提交 **3** 題" in report and "全部完成" in report
 
 
