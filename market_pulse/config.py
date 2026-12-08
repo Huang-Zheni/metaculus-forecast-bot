@@ -67,7 +67,7 @@ class MPSettings:
     # subsequent realised vol on average.
     implied_haircut: float = field(default_factory=lambda: _f("MP_IMPLIED_HAIRCUT", 0.85))
     # Per-path lognormal vol-of-vol (fattens tails for parameter uncertainty).
-    vol_of_vol: float = field(default_factory=lambda: _f("MP_VOL_OF_VOL", 0.15))
+    vol_of_vol: float = field(default_factory=lambda: _f("MP_VOL_OF_VOL", 0.25))
     # Global width multiplier per model kind ("spread", "level", "vixmax").
     width_spread: float = field(default_factory=lambda: _f("MP_WIDTH_SPREAD", 1.0))
     width_level: float = field(default_factory=lambda: _f("MP_WIDTH_LEVEL", 1.0))

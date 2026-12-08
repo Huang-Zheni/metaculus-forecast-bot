@@ -129,7 +129,7 @@ def tune(posts: list[dict], cfg: MPSettings, md_full: MarketData | None = None) 
     """Mean score per width multiplier and model kind (same downloads reused)."""
     from dataclasses import replace
     md_full = md_full or MarketData()
-    grid = {"spread": ("width_spread", [1.0, 1.25, 1.5, 1.75, 2.0, 2.5]),
+    grid = {"spread": ("width_spread", [0.9, 1.0, 1.1, 1.25, 1.4, 1.6]),
             "level": ("width_level", [0.8, 1.0, 1.25, 1.5]),
             "vixmax": ("width_vixmax", [0.8, 1.0, 1.25, 1.5])}
     lines = ["## Width tuning (mean score vs uniform; 80% coverage)", "", "| kind | width | n | score | 80% cover |", "|---|---|---|---|---|"]

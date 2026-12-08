@@ -125,7 +125,9 @@ def spread_model(md: MarketData, spec: GroupSpec, sub: SubSpec, cfg: MPSettings,
     ra, rb = pa[1:] / pa[:-1] - 1, pb[1:] / pb[:-1] - 1
     za, sig_a = ewma_standardise(ra, cfg.ewma_lambda)
     zb, sig_b = ewma_standardise(rb, cfg.ewma_lambda)
-    za, zb = za[60:], zb[60:]
+    # No drift over a 2-week horizon: demean the residuals (otherwise a strong
+    # historical trend, e.g. NVDA, leaks into the median).
+    za, zb = za[60:] - za[60:].mean(), zb[60:] - zb[60:].mean()
     lr_a, lr_b = float(np.std(ra[-252:])), float(np.std(rb[-252:]))
 
     def blend(sig_ewma: float, lr: float, ticker: str) -> tuple[float, dict]:
@@ -174,12 +176,20 @@ def spread_model(md: MarketData, spec: GroupSpec, sub: SubSpec, cfg: MPSettings,
     sim_days = trading_days_list(max(last, p0_date), p1_date)
     jumps = {}
     for t, s_lr, path in ((ta, lr_a, path_a), (tb, lr_b, path_b)):
-        for d in (earnings or {}).get(t.replace("=F", ""), []):
-            if d in sim_days:
-                k = sim_days.index(d)
-                if k < path.shape[1]:
-                    path[:, k] += rng.normal(0, EARNINGS_JUMP_MULT * s_lr, n)
+        if t.endswith("=F") or t.startswith("^") or path.shape[1] == 0:
+            continue
+        known = (earnings or {}).get(t)
+        if known is not None:  # dates known: jump exactly where it falls
+            for d in known:
+                if d in sim_days and sim_days.index(d) < path.shape[1]:
+                    path[:, sim_days.index(d)] += rng.normal(0, EARNINGS_JUMP_MULT * s_lr, n)
                     jumps[t] = str(d)
+        else:  # unknown: ~one release per 63 trading days → jump with that probability
+            p_in = min(1.0, path.shape[1] / 63)
+            hit = rng.random(n) < p_in
+            day = rng.integers(0, path.shape[1], n)
+            path[np.arange(n), day] += hit * rng.normal(0, EARNINGS_JUMP_MULT * s_lr, n)
+            jumps[t] = f"unknown date, p={p_in:.2f}"
     ret_a = (1 + real_a) * np.prod(1 + path_a, axis=1) - 1
     ret_b = (1 + real_b) * np.prod(1 + path_b, axis=1) - 1
     samples = 100 * (ret_a - ret_b)

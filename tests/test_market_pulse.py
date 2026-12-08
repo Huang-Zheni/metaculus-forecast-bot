@@ -184,9 +184,11 @@ def test_spread_locks_in_realised_move(cfg):
 def test_earnings_jump_widens(cfg):
     p = _post(46012)
     spec = build_spec(p)
-    base = np.std(spread_model(FakeMD(), spec, spec.subs[46228], cfg).samples)
-    jump = np.std(spread_model(FakeMD(), spec, spec.subs[46228], cfg, earnings={"NVDA": [date(2026, 12, 10)]}).samples)
-    assert jump > base * 1.05
+    none = np.std(spread_model(FakeMD(), spec, spec.subs[46228], cfg, earnings={"NVDA": [], "AAPL": []}).samples)
+    unknown = np.std(spread_model(FakeMD(), spec, spec.subs[46228], cfg).samples)
+    known = np.std(spread_model(FakeMD(), spec, spec.subs[46228], cfg,
+                                earnings={"NVDA": [date(2026, 12, 10)], "AAPL": []}).samples)
+    assert none < unknown < known
 
 
 def test_level_and_vixmax(cfg):
