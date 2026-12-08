@@ -56,7 +56,7 @@
      "decision": "first forecast",
      "p10_p50_p90": [
       -15.0,
-      1.7622777790663708,
+      1.762275137990831,
       15.0
      ],
      "info": {
@@ -144,7 +144,7 @@
      "decision": "first forecast",
      "p10_p50_p90": [
       18.439556725042994,
-      21.129418277456065,
+      21.12941827812233,
       26.664382884885978
      ],
      "info": {
@@ -177,28 +177,28 @@
    "subs": [],
    "llm": {
     "reason": "2 sub-question(s) never forecast",
-    "cost": 0.17,
+    "cost": 0.1941,
     "percentiles": {
      "46248": {
-      "0.05": 129.98000000000002,
-      "0.1": 129.987,
-      "0.25": 129.994,
+      "0.05": 129.9935,
+      "0.1": 129.99599999999998,
+      "0.25": 129.99849999999998,
       "0.5": 130.0,
-      "0.75": 130.006,
-      "0.9": 130.013,
-      "0.95": 130.01999999999998
+      "0.75": 130.00150000000002,
+      "0.9": 130.00400000000002,
+      "0.95": 130.0065
      },
      "46249": {
-      "0.05": 71.49799999999999,
-      "0.1": 71.4987,
-      "0.25": 71.4994,
+      "0.05": 71.49934999999999,
+      "0.1": 71.49959999999999,
+      "0.25": 71.49985,
       "0.5": 71.5,
-      "0.75": 71.5006,
-      "0.9": 71.5013,
-      "0.95": 71.50200000000001
+      "0.75": 71.50015,
+      "0.9": 71.50040000000001,
+      "0.95": 71.50065000000001
      }
     },
-    "reasoning": "The supplied NVIDIA Outlook already states both figures, so the forecasts center on the published guidance, not on analyst estimates or eventual Q4 results.\n\n- **46248 — Revenue:** The midpoint of $130.0 billion ±3% is **$130 billion** after rounding.\n- **46249 — GAAP gross margin:** The midpoint of 71.0%–72.0% is **71.5%**, already at the required precision.\n\nBoth figures come from the same Q4 FY2027 Outlook. The tightly spaced percentiles satisfy the strict ordering requirement while keeping each forecast within its resolution bin.\n\n{\"46248\":{\"0.05\":129.99,\"0.1\":129.994,\"0.25\":129.998,\"0.5\":130.0,\"0.75\":130.002,\"0.9\":130.006,\"0.95\":130.01},\"46249\":{\"0.05\":71.499,\"0.1\":71.4994,\"0.25\":71.4998,\"0.5\":71.5,\"0.75\":71.5002,\"0.9\":71.5006,\"0.95\":71.501}}"
+    "reasoning": "Based on the supplied NVIDIA earnings release, the resolution values are **$130 billion for revenue** and **71.5% for GAAP gross margin**. The ±3% revenue range is centered on $130.0 billion, and the midpoint of the 71.0%–72.0% GAAP range is 71.5%. Both already match the required rounding.\n\nBoth questions resolve from the same Outlook section, not from Q4 actuals. Analyst consensus and historical earnings surprises therefore don’t widen either distribution. The small percentile spreads represent residual source or interpretation risk and satisfy the strictly increasing requirement.\n\n{\n  \"46248\": {\"0.05\": 129.99, \"0.1\": 129.994, \"0.25\": 129.998, \"0.5\": 130.0, \"0.75\": 130.002, \"0.9\": 130.006, \"0.95\": 130.01},\n  \"46249\": {\"0.05\": 71.499, \"0.1\": 71.4994, \"0.25\": 71.4998, \"0.5\": 71.5, \"0.75\": 71.5002, \"0.9\": 71.5006, \"0.95\": 71.501}\n}"
    }
   }
  ]
