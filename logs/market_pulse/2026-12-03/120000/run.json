@@ -12,9 +12,9 @@
      "label": "Dec 7 - Dec 18",
      "decision": "first forecast",
      "p10_p50_p90": [
-      -11.416346920339903,
-      0.07162263128245595,
-      12.034202125102077
+      -11.577611372370388,
+      -0.22534066021276772,
+      11.547260455832808
      ],
      "info": {
       "model": "joint FHS",
@@ -56,7 +56,7 @@
      "decision": "first forecast",
      "p10_p50_p90": [
       -15.0,
-      1.7622750035300894,
+      -2.0333980437011383,
       15.0
      ],
      "info": {
@@ -88,9 +88,9 @@
      "label": "Dec 7 - Dec 18",
      "decision": "first forecast",
      "p10_p50_p90": [
-      4.824564628048599,
-      5.102359857328707,
-      5.383048616822113
+      4.826243088739352,
+      5.101686479939268,
+      5.382427360820202
      ],
      "info": {
       "model": "FHS on daily changes",
@@ -117,9 +117,9 @@
      "label": "Dec 7 - Dec 18 (wider range)",
      "decision": "first forecast",
      "p10_p50_p90": [
-      3.161426098414647,
-      3.5109223345859424,
-      4.000067718175984
+      3.1622998646561404,
+      3.5110343183461983,
+      3.9983932063909142
      ],
      "info": {
       "model": "FHS on daily changes",
@@ -144,7 +144,7 @@
      "decision": "first forecast",
      "p10_p50_p90": [
       18.439556725042994,
-      21.129418277456065,
+      21.12941827812233,
       26.664382884885978
      ],
      "info": {
@@ -177,28 +177,28 @@
    "subs": [],
    "llm": {
     "reason": "2 sub-question(s) never forecast",
-    "cost": 0.1908,
+    "cost": 0.213,
     "percentiles": {
      "46248": {
-      "0.05": 129.98000000000002,
-      "0.1": 129.9875,
-      "0.25": 129.994,
+      "0.05": 129.993,
+      "0.1": 129.996,
+      "0.25": 129.99849999999998,
       "0.5": 130.0,
-      "0.75": 130.006,
-      "0.9": 130.0125,
-      "0.95": 130.01999999999998
+      "0.75": 130.00150000000002,
+      "0.9": 130.004,
+      "0.95": 130.007
      },
      "46249": {
-      "0.05": 71.49799999999999,
-      "0.1": 71.49875,
-      "0.25": 71.4994,
+      "0.05": 71.4993,
+      "0.1": 71.4996,
+      "0.25": 71.49985,
       "0.5": 71.5,
-      "0.75": 71.5006,
-      "0.9": 71.50125,
-      "0.95": 71.50200000000001
+      "0.75": 71.50015,
+      "0.9": 71.5004,
+      "0.95": 71.5007
      }
     },
-    "reasoning": "Based on the supplied NVIDIA release, both values come from the same Q4 FY2027 Outlook, so there is no remaining operating uncertainty to forecast.\n\n- **Revenue (46248):** The midpoint of $126.1B–$133.9B is **$130B**, rounded to the nearest billion.\n- **GAAP gross margin (46249):** The midpoint of 71.0%–72.0% is **71.5%**, rounded to the nearest tenth of a percent.\n\nThe percentiles are narrowly spaced around the resolution values to satisfy the strictly increasing requirement.\n\n{\n  \"46248\": {\"0.05\": 129.99, \"0.1\": 129.995, \"0.25\": 129.998, \"0.5\": 130, \"0.75\": 130.002, \"0.9\": 130.005, \"0.95\": 130.01},\n  \"46249\": {\"0.05\": 71.499, \"0.1\": 71.4995, \"0.25\": 71.4998, \"0.5\": 71.5, \"0.75\": 71.5002, \"0.9\": 71.5005, \"0.95\": 71.501}\n}"
+    "reasoning": "- **Revenue (46248):** The supplied NVIDIA outlook gives $130.0 billion ±3%. The midpoint is $130.0 billion, which resolves to **$130 billion**.\n- **GAAP gross margin (46249):** The same outlook gives a range of 71.0%–72.0%. The midpoint is **71.5%**, already at the required precision.\n\nBoth questions resolve from the same published outlook, not from actual Q4 results. The percentile spreads are intentionally narrow and strictly increasing; all listed percentiles round to the published resolution values.\n\n{\"46248\":{\"0.05\":129.99,\"0.1\":129.995,\"0.25\":129.998,\"0.5\":130.0,\"0.75\":130.002,\"0.9\":130.005,\"0.95\":130.01},\"46249\":{\"0.05\":71.499,\"0.1\":71.4995,\"0.25\":71.4998,\"0.5\":71.5,\"0.75\":71.5002,\"0.9\":71.5005,\"0.95\":71.501}}"
    }
   }
  ]
