@@ -21,6 +21,7 @@ import numpy as np
 from market_pulse.cdf import Grid, log_score_at
 from market_pulse.config import MPSettings
 from market_pulse.data import MarketData
+from market_pulse.realized import as_resolution, realized_value
 from market_pulse.runner import model_cdf
 from market_pulse.scheduler import spot_time
 from market_pulse.spec import build_spec
@@ -36,6 +37,28 @@ def pit(cdf: list[float], grid: Grid, outcome) -> float:
     return float(np.interp(float(outcome), grid.points(), cdf))
 
 
+def verify_resolutions(cases: list[dict], md: MarketData | None = None) -> str:
+    """Compare our computed resolutions with official ones (conventions check)."""
+    md = md or MarketData()
+    lines = ["## Resolution-convention check (computed vs official)", "",
+             "| group | period | official | computed | diff |", "|---|---|---|---|---|"]
+    for c in cases:
+        post = {"id": c["post"], "title": c["title"], "group_of_questions": {"questions": [c["q"]]}}
+        spec = build_spec(post)
+        try:
+            v = realized_value(md, spec, spec.subs[c["q"]["id"]])
+        except Exception as e:  # noqa: BLE001
+            v = f"error {e!r}"[:80]
+        off = c["official"]
+        if isinstance(v, float) and not isinstance(off, str):
+            diff = f"{v - float(off):+.3f}"
+        else:
+            diff = "—"
+        vs = f"{v:.3f}" if isinstance(v, float) else str(v)
+        lines.append(f"| {c['title'][:45]} | {c['q']['label']} | {off} | {vs} | {diff} |")
+    return "\n".join(lines)
+
+
 def backtest(posts: list[dict], cfg: MPSettings, md_full: MarketData | None = None) -> tuple[list[dict], str]:
     md_full = md_full or MarketData()
     rows = []
@@ -45,8 +68,21 @@ def backtest(posts: list[dict], cfg: MPSettings, md_full: MarketData | None = No
             continue
         for q in (post.get("group_of_questions") or {}).get("questions") or []:
             res = q.get("resolution")
-            if res in (None, "", "annulled", "ambiguous"):
+            if res in ("annulled", "ambiguous"):
                 continue
+            source = "official"
+            if res in (None, ""):
+                # bot accounts don't see resolutions: compute from the data
+                if q.get("status") not in ("resolved", "closed"):
+                    continue
+                try:
+                    v = realized_value(md_full, spec, spec.subs[q["id"]])
+                except Exception as e:  # noqa: BLE001
+                    rows.append({"post": post["id"], "qid": q["id"], "label": q.get("label"), "kind": spec.kind, "error": f"realized: {e!r}"[:200]})
+                    continue
+                if v is None:
+                    continue
+                res, source = as_resolution(v, q), "computed"
             st = spot_time(q)
             if st is None:
                 continue
@@ -60,7 +96,7 @@ def backtest(posts: list[dict], cfg: MPSettings, md_full: MarketData | None = No
             u = pit(cdf, g, res)
             rows.append({
                 "post": post["id"], "qid": q["id"], "label": q.get("label"), "kind": spec.kind,
-                "group": post.get("title", "")[:70], "resolution": res,
+                "group": post.get("title", "")[:70], "resolution": res, "source": source,
                 "score": round(log_score_at(cdf, g, res), 2), "pit": round(u, 3),
                 "in50": 0.25 <= u <= 0.75, "in80": 0.1 <= u <= 0.9,
             })
@@ -75,7 +111,10 @@ def backtest(posts: list[dict], cfg: MPSettings, md_full: MarketData | None = No
                          f"{np.mean([r['pit'] for r in rs]):.2f} |")
         lines += ["", "| group | period | resolution | score | PIT |", "|---|---|---|---|---|"]
         for r in ok:
-            lines.append(f"| {r['group'][:50]} | {r['label']} | {r['resolution']} | {r['score']:+.1f} | {r['pit']:.2f} |")
+            res = r["resolution"] if isinstance(r["resolution"], str) else f"{r['resolution']:.3f}"
+            mark = "" if r["source"] == "official" else "*"
+            lines.append(f"| {r['group'][:50]} | {r['label']} | {res}{mark} | {r['score']:+.1f} | {r['pit']:.2f} |")
+        lines.append("\n\\* computed from market data (resolution not visible to the bot account)")
     errs = [r for r in rows if "error" in r]
     if errs:
         lines += ["", f"{len(errs)} sub-question(s) could not be modelled:"] + [f"- {r['qid']} {r['label']}: {r['error']}" for r in errs[:20]]

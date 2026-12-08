@@ -61,6 +61,8 @@ def main() -> int:
     ap.add_argument("--backtest", action="store_true")
     ap.add_argument("--tournament", help="comma-separated slugs (default: MP_TOURNAMENTS)")
     ap.add_argument("--fixture", help="JSON file with {'results': [posts]} instead of the API")
+    ap.add_argument("--verify-resolutions", action="store_true",
+                    help="compare computed vs official 26Q4 resolutions (tests/fixtures/market_pulse_official.json)")
     ap.add_argument("--now", help="pretend current time (ISO, UTC) — for dry runs/tests")
     args = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
@@ -71,6 +73,19 @@ def main() -> int:
         return 0
     slugs = [s.strip() for s in (args.tournament or cfg.tournaments).split(",") if s.strip()]
     now = datetime.fromisoformat(args.now.replace("Z", "+00:00")) if args.now else datetime.now(timezone.utc)
+
+    if args.verify_resolutions:
+        from market_pulse.backtest import verify_resolutions
+        cases = json.loads(Path("tests/fixtures/market_pulse_official.json").read_text())["cases"]
+        report = verify_resolutions(cases)
+        print(report)
+        out = Path("logs/market_pulse/verify") / now.strftime("%Y-%m-%d_%H%M%S")
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "verify.md").write_text(report)
+        if os.getenv("GITHUB_STEP_SUMMARY"):
+            with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+                f.write(report + "\n")
+        return 0
 
     api = None
     if args.fixture:

@@ -258,3 +258,20 @@ def test_spec_reads_subquestion_level_criteria():
     g["resolution_criteria"] = g["fine_print"] = ""
     spec = build_spec(p)
     assert spec.kind == "spread" and spec.tickers == ("NVDA", "AAPL") and spec.price_field == "adjclose"
+
+
+@pytest.mark.parametrize("pid,kind,tickers,fld,fred", [
+    (46007, "spread", ("CL=F", "ES=F"), "close", None),
+    (46012, "spread", ("NVDA", "AAPL"), "adjclose", None),
+    (46014, "level", (), "close", "DGS10"),
+    (46010, "level", (), "close", "BAMLH0A0HYM2"),
+    (46015, "vixmax", ("^VIX",), "close", None),
+    (46016, "other", (), "close", None),
+])
+def test_spec_from_title_only(pid, kind, tickers, fld, fred):
+    """Bot-account API view: no resolution criteria anywhere → classify from the title."""
+    import copy
+    p = copy.deepcopy(_post(pid))
+    p["group_of_questions"]["resolution_criteria"] = p["group_of_questions"]["fine_print"] = ""
+    s = build_spec(p)
+    assert (s.kind, s.tickers, s.price_field, s.fred_series) == (kind, tickers, fld, fred)

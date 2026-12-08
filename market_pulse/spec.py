@@ -28,6 +28,34 @@ IMPLIED_VOL_INDEX = {
 FRED_LIVE_PROXY = {"DGS10": "^TNX", "DGS30": "^TYX", "DGS5": "^FVX"}
 
 
+# Title fallback: the bot account's API view has EMPTY resolution criteria on
+# Market Pulse group posts (checked 2026-12-08 with the official SDK too), so the
+# templates must also be recognisable from the title alone. Order matters.
+TITLE_ASSETS = [
+    ("crude oil futures", "CL=F"), ("gold futures", "GC=F"), ("silver futures", "SI=F"),
+    ("nasdaq-100 futures", "NQ=F"), ("nasdaq 100 futures", "NQ=F"), ("russell 2000 futures", "RTY=F"),
+    ("s&p 500 futures", "ES=F"), ("bitcoin", "BTC-USD"),
+    ("nvidia", "NVDA"), ("apple", "AAPL"), ("microsoft", "MSFT"), ("amazon", "AMZN"),
+    ("alphabet", "GOOGL"), ("google", "GOOGL"), ("meta", "META"), ("tesla", "TSLA"),
+    ("broadcom", "AVGO"), ("amd", "AMD"),
+]
+TITLE_FRED = [
+    ("10y yield", "DGS10"), ("10-year", "DGS10"), ("2y yield", "DGS2"), ("2-year", "DGS2"),
+    ("30y yield", "DGS30"), ("high yield option-adjusted spread", "BAMLH0A0HYM2"),
+    ("high yield oas", "BAMLH0A0HYM2"), ("investment grade", "BAMLC0A0CM"),
+    ("corporate master option-adjusted spread", "BAMLC0A0CM"),
+]
+
+
+def _title_assets(tl: str) -> list[str]:
+    hits = []
+    for name, tick in TITLE_ASSETS:
+        i = tl.find(name)
+        if i >= 0 and tick not in [t for _, t in hits]:
+            hits.append((i, tick))
+    return [t for _, t in sorted(hits)]
+
+
 @dataclass
 class SubSpec:
     question_id: int
@@ -79,6 +107,7 @@ def group_text(post: dict, field_name: str) -> str:
 
 def build_spec(post: dict) -> GroupSpec:
     title = post.get("title") or ""
+    # sub-question titles look like "<group title> (Nov 9 - Nov 20)"
     g = post.get("group_of_questions") or {}
     rc = group_text(post, "resolution_criteria") + "\n" + group_text(post, "fine_print")
     tl = title.lower()
@@ -91,17 +120,27 @@ def build_spec(post: dict) -> GroupSpec:
             tickers.append(t)
     fred = _FRED.findall(rc)
 
-    if ("exceed" in tl or "outperform" in tl) and "return" in tl and len(tickers) >= 2:
+    is_spread = ("exceed" in tl or "outperform" in tl) and "return" in tl
+    if is_spread and len(tickers) < 2:
+        tickers = _title_assets(tl)
+    if is_spread and len(tickers) >= 2:
         spec.kind = "spread"
         spec.tickers = tuple(tickers[:2])
-        # Stocks resolve on Adj Close, futures on Close (wording in the RC).
-        spec.price_field = "adjclose" if re.search(r"adj\.?\s*close price of a company", rc, re.I) else "close"
+        # Stocks resolve on Adj Close, futures on Close (RC wording; title fallback:
+        # "stock price returns" → stocks).
+        if rc.strip():
+            spec.price_field = "adjclose" if re.search(r"adj\.?\s*close price of a company", rc, re.I) else "close"
+        else:
+            spec.price_field = "adjclose" if all(not t.endswith("=F") for t in spec.tickers) else "close"
     elif "vix" in tl and ("maximum" in tl or "max " in tl or "highest" in tl):
         spec.kind = "vixmax"
         spec.tickers = ("^VIX",)
-    elif fred and ("ending value" in tl or "end-of-period" in tl or "value of" in tl):
-        spec.kind = "level"
-        spec.fred_series = fred[0].upper()
+    elif "ending value" in tl or "end-of-period" in tl or "closing value" in tl:
+        if not fred:
+            fred = [sid for name, sid in TITLE_FRED if name in tl][:1]
+        if fred:
+            spec.kind = "level"
+            spec.fred_series = fred[0].upper()
 
     for q in g.get("questions") or []:
         ref = _parse_dt(q.get("open_time")) or _parse_dt(q.get("scheduled_close_time"))
