@@ -1,0 +1,132 @@
+[
+  {
+    "q": "What will net outlays by the US government be in millions of dollars i",
+    "current_perplexity": {
+      "chars": 1454,
+      "cost": 0.01109,
+      "err": null
+    },
+    "openai_native": {
+      "chars": 2850,
+      "cost": 0.225356,
+      "err": null
+    }
+  },
+  {
+    "q": "Which party's nominee will win the 2028 US presidential election?",
+    "current_perplexity": {
+      "chars": 2743,
+      "cost": 0.01311,
+      "err": null
+    },
+    "openai_native": {
+      "chars": 2981,
+      "cost": 0.0782565,
+      "err": null
+    }
+  },
+  {
+    "q": "What will the average new forecasters per day be on this question befo",
+    "current_perplexity": {
+      "chars": 1623,
+      "cost": 0.00809,
+      "err": null
+    },
+    "openai_native": {
+      "chars": 1300,
+      "cost": 0.183621,
+      "err": null
+    }
+  },
+  {
+    "q": "Will any of Belgium, France, Italy, Luxembourg, Netherlands, and/or Ge",
+    "current_perplexity": {
+      "chars": 2631,
+      "cost": 0.01234,
+      "err": null
+    },
+    "openai_native": {
+      "chars": 2143,
+      "cost": 0.0561075,
+      "err": null
+    }
+  },
+  {
+    "q": "Will the sitting U.S. president’s net worth reach ≥4x its value before",
+    "current_perplexity": {
+      "chars": 2004,
+      "cost": 0.01262,
+      "err": null
+    },
+    "openai_native": {
+      "chars": 2475,
+      "cost": 0.1224315,
+      "err": null
+    }
+  },
+  {
+    "q": "Will the sitting U.S. president’s net worth reach ≥4x its value before",
+    "current_perplexity": {
+      "chars": 1753,
+      "cost": 0.01252,
+      "err": null
+    },
+    "openai_native": {
+      "chars": 1732,
+      "cost": 0.1059555,
+      "err": null
+    }
+  },
+  {
+    "q": "When will martial law be lifted in at least 3/4 of Ukraine?",
+    "current_perplexity": {
+      "chars": 2353,
+      "cost": 0.0118,
+      "err": null
+    },
+    "openai_native": {
+      "chars": 2053,
+      "cost": 0.099332,
+      "err": null
+    }
+  },
+  {
+    "q": "What will be Donald Trump's net approval on December 31, 2026?",
+    "current_perplexity": {
+      "chars": 1186,
+      "cost": 0.00966,
+      "err": null
+    },
+    "openai_native": {
+      "chars": 1458,
+      "cost": 0.1090325,
+      "err": null
+    }
+  },
+  {
+    "q": "What will the average interest rate on the US federal government's tot",
+    "current_perplexity": {
+      "chars": 1906,
+      "cost": 0.01244,
+      "err": null
+    },
+    "openai_native": {
+      "chars": 2288,
+      "cost": 0.151979,
+      "err": null
+    }
+  },
+  {
+    "q": "How many of these 15 top US executive branch officials will be out bef",
+    "current_perplexity": {
+      "chars": 3249,
+      "cost": 0.01383,
+      "err": null
+    },
+    "openai_native": {
+      "chars": 3274,
+      "cost": 0.160764,
+      "err": null
+    }
+  }
+]

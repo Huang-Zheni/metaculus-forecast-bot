@@ -1,0 +1,23 @@
+{
+  "question": "What will the average new forecasters per day be on this question before this question closes?",
+  "url": "https://www.metaculus.com/questions/45517",
+  "resolution_criteria": "This question resolves to the number of forecasters listed in the Metaculus UI on the close date for this question divided by the number of days this question is open. The question will round to the nearest hundredth.",
+  "results": [
+    {
+      "source": "current_perplexity",
+      "seconds": 2.9,
+      "cost": 0.00809,
+      "chars": 1623,
+      "error": null,
+      "text": "The current information is **insufficient to determine the answer**. The result requires:\n\n\\[\n\\text{average new forecasters per day}\n=\n\\frac{\\text{forecasters shown in the Metaculus UI on the close date}}{\\text{number of days the question is open}}\n\\]\n\nThe available search results provide only general Metaculus information and do not identify this specific question’s **open date, close date, or final forecaster count**. Therefore, its eventual value cannot be reliably assessed from the current information.\n\n**Sources:**\n- [1](https://www.metaculus.com/faq/)\n- [2](https://www.metaculus.com/notebooks/14951/more-is-probably-more-forecasting-accuracy-and-number-of-forecasters-on-metaculus/)\n- [3](https://www.metaculus.com/notebooks/45373/spring-2026-futureeval-analysis/)\n- [4](https://www.metaculus.com/notebooks/34747/the-state-of-metaculus/)\n- [5](https://www.metaculus.com/notebooks/15359/predictive-performance-on-metaculus-vs-manifold-markets/)\n- [6](https://www.metaculus.com/help/scores-faq/)\n- [7](https://www.metaculus.com/)\n- [8](https://www.metaculus.com/question-writing/)\n- [9](https://www.metaculus.com/questions/?order_by=close_time&status=open)\n- [10](https://www.metaculus.com/notebooks/16786/analysing-individual-contributions-to-the-metaculus-community-prediction/)\n- [11](https://www.metaculus.com/help/medals-faq/)\n- [12](https://www.metaculus.com/about/)\n- [13](https://www.metaculus.com/cup/)\n- [14](https://www.metaculus.com/notebooks/15760/wisdom-of-the-crowd-vs-the-best-of-the-best-of-the-best/)\n- [15](https://www.metaculus.com/notebooks/38198/metaculus-and-markets-whats-the-difference/)"
+    },
+    {
+      "source": "openai_native",
+      "seconds": 31.5,
+      "cost": 0.183621,
+      "chars": 1300,
+      "error": null,
+      "text": "**No numeric resolution is posted for Metaculus question #45517.** This is a numeric question, so Yes/No does not apply. ([metaculus.com](https://www.metaculus.com/questions/45517/average-forecasters-for-fall-futureeval/))\n\n- **Latest verified count:** The question page lists **553 forecasters**, up from **513** in the snapshot five days earlier. The page’s **0.347** is labeled “Current estimate”; it is not the observed rate or the resolution. ([metaculus.com](https://www.metaculus.com/questions/45517/average-forecasters-for-fall-futureeval/))\n- **What determines the result:** Divide the forecaster count displayed at close by the number of days this specific question was open, then round to the nearest hundredth. I could verify the current count, but not the question’s opening and closing timestamps, so I can’t calculate a verified rate. ([metaculus.com](https://www.metaculus.com/questions/45517/average-forecasters-for-fall-futureeval/))\n- **Don’t confuse it with #45516:** The similarly titled **[PRACTICE]** question was annulled. That result does not apply to #45517. ([metaculus.com](https://www.metaculus.com/questions/45516/))\n\n**Sources:**\n- [1](https://www.metaculus.com/questions/45517/average-forecasters-for-fall-futureeval/)\n- [2](https://www.metaculus.com/questions/45516/)"
+    }
+  ]
+}

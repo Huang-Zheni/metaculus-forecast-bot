@@ -1,0 +1,23 @@
+{
+  "question": "What will be Donald Trump's net approval on December 31, 2026?",
+  "url": "https://www.metaculus.com/questions/43323",
+  "resolution_criteria": "This question will resolve as Donald Trump's net approval rating on December 31, 2026, according to data from the [Silver Bulletin](https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin).",
+  "results": [
+    {
+      "source": "current_perplexity",
+      "seconds": 4.7,
+      "cost": 0.00966,
+      "chars": 1186,
+      "error": null,
+      "text": "As of the latest available Silver Bulletin update, **Donald Trump’s net approval is −25 percentage points**: **36% approve** and **61% disapprove**.[1](https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin)\n\n- Silver Bulletin’s page was updated **December 4, 2026**; the search result indicates the data page was still current as of December 7.[1](https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin)\n- The recent trend was negative: approval had briefly rebounded to **38%** before falling back to 36%.[1](https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin)\n- The question resolves using the Silver Bulletin figure published for **December 31, 2026**, or—if that date is unavailable—the latest available December figure. Therefore, the current information does **not yet determine** the final outcome; it only provides a provisional baseline of **−25**.\n- Silver Bulletin also reports Trump’s approval on trade at approximately **−29.8 net**, but that is a separate issue-specific measure and should not be used for the overall approval question.[1](https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin)"
+    },
+    {
+      "source": "openai_native",
+      "seconds": 20.9,
+      "cost": 0.1090325,
+      "chars": 1458,
+      "error": null,
+      "text": "**Unresolved as of December 8, 2026.** The latest Silver Bulletin update I could verify was December 7. USA TODAY reported the tracker at **36.6% approval and 60.1% disapproval**, or **−23.5 percentage points net**. Silver Bulletin said approval was slipping after briefly recovering to 38%, with no sustained rebound after the November midterms and few new polls over the holidays. ([natesilver.net](https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin))\n\n**Recent polling:** Reuters/Ipsos (December 2–7) found **32% job approval** among U.S. adults, unchanged for a fifth straight survey, even as approval of Trump’s handling of the economy rose from 25% to 27%. Morning Consult’s December 6 tracker was less negative among registered voters: **41% approve, 57% disapprove (−16 points)**. Neither poll determines the outcome. ([investing.com](https://www.investing.com/news/politics-news/trump-approval-holds-steady-rating-on-economy-edges-higher-reutersipsos-poll-finds-5071715))\n\n**Resolution:** Use Silver Bulletin’s December 31 net approval if published; otherwise use its latest available December reading. If Silver Bulletin ceases publishing Trump’s approval rating, the question is annulled.\n\n**Sources:**\n- [1](https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin)\n- [2](https://www.investing.com/news/politics-news/trump-approval-holds-steady-rating-on-economy-edges-higher-reutersipsos-poll-finds-5071715)"
+    }
+  ]
+}

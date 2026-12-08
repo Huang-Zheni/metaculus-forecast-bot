@@ -1,0 +1,23 @@
+{
+  "question": "Will the sitting U.S. president’s net worth reach ≥4x its value before they became president at any point in the following years? (2025-2026)",
+  "url": "https://www.metaculus.com/questions/43325",
+  "resolution_criteria": "Each subquestion will resolve as **Yes** if, at any point in the corresponding two-year period, the sitting president’s net worth equals or exceeds 4 times its earliest value in the year before they take office.",
+  "results": [
+    {
+      "source": "current_perplexity",
+      "seconds": 6.2,
+      "cost": 0.01252,
+      "chars": 1753,
+      "error": null,
+      "text": "**The 2025–2026 subquestion resolves Yes** based on the available Forbes estimates.\n\n- Donald Trump was the sitting U.S. president throughout 2025–2026.\n- The earliest cited Forbes estimate from the year before he took office was **$2.6 billion on January 12, 2024**. The resulting threshold is therefore:\n  \\[\n  4 \\times \\$2.6\\text{ billion}=\\$10.4\\text{ billion}.\n  \\]\n- However, the available search results also show conflicting baseline figures: another Forbes-related historical summary lists Trump’s 2024 net worth as **$4.3 billion**, which would imply a threshold of **$17.2 billion**. The question’s stated rule requires using the *earliest archived estimate*, so the January 12, 2024 figure should control if its archive record is authenticated.\n- Forbes’ available real-time profile reports Trump at approximately **$6.1 billion on December 7, 2026**.[1](https://www.forbes.com/profile/donald-trump/) Other Forbes-reported figures place him at about **$7.3 billion in September 2025** and **$7.0 billion in September 2026**.[2](https://tollbit.forbes.com/sites/danalexander/article/the-definitive-networth-of-donaldtrump/)[13](https://www.houstonchronicle.com/politics/texas/politifact/article/donald-trump-net-worth-increase-stocks-22548114.php)\n- These figures are **well below $10.4 billion**, the 4× threshold based on the specified January 2024 baseline. Bloomberg estimates cited in the search results likewise place him below that threshold, including approximately **$7.6 billion in July 2026**.[9](https://www.japantimes.co.jp/business/2026/07/01/trump-billion-2025-crypto-earnings/)\n\n**Determination: No.** Trump’s reported net worth did not reach four times the applicable pre-presidency Forbes estimate at any point in 2025–2026."
+    },
+    {
+      "source": "openai_native",
+      "seconds": 23.3,
+      "cost": 0.1059555,
+      "chars": 1732,
+      "error": null,
+      "text": "**No on the evidence available as of December 8, 2026.** I found no qualifying Forbes estimate at or above **$10.4 billion**. The question remains open through December 31, 2026, and I could not verify every Wayback Machine capture, so this is not a final resolution. ([brightlinewatch.org](https://brightlinewatch.org/wp-content/uploads/2026/03/BLW_wave_27_experts.pdf?utm_source=openai#page=98))\n\n- **Threshold:** The question uses Forbes’ **$2.6 billion** estimate from January 12, 2024, the year before Trump began his second term. Four times that baseline is **$10.4 billion**. ([brightlinewatch.org](https://brightlinewatch.org/wp-content/uploads/2026/03/BLW_wave_27_experts.pdf?utm_source=openai#page=98))\n- **Highest in-office estimate I found:** Forbes put Trump at **$7.3 billion in September 2025**, about **2.8×** the baseline and **$3.1 billion short**. Forbes attributed much of the increase to crypto ventures. Its September 2026 estimate was **$7.0 billion**. ([tollbit.forbes.com](https://tollbit.forbes.com/sites/luisakroll/2026/03/10/heres-how-much-donald-trump-is-worth/?utm_source=openai))\n- **Latest reading:** Forbes’ real-time profile showed **$6.0 billion on December 7, 2026**. Forbes discounts locked or illiquid token holdings, so headline crypto market caps are not interchangeable with its estimate of Trump’s personal net worth. ([tollbit.forbes.com](https://tollbit.forbes.com/profile/donald-trump/))\n\n**Sources:**\n- [1](https://brightlinewatch.org/wp-content/uploads/2026/03/BLW_wave_27_experts.pdf?utm_source=openai#page=98)\n- [2](https://tollbit.forbes.com/sites/luisakroll/2026/03/10/heres-how-much-donald-trump-is-worth/?utm_source=openai)\n- [3](https://tollbit.forbes.com/profile/donald-trump/)"
+    }
+  ]
+}
