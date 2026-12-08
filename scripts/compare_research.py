@@ -30,8 +30,8 @@ from config import Settings  # noqa: E402
 from debate_bot import DebateBot  # noqa: E402
 
 CANDIDATES = {
-    "current_perplexity": dict(RESEARCH_MODEL="openrouter/perplexity/sonar-pro", RESEARCH_NATIVE_SEARCH="false"),
-    "openai_native": dict(RESEARCH_MODEL="openrouter/openai/gpt-6.2-sol", RESEARCH_NATIVE_SEARCH="true"),
+    "luna_native_high": dict(RESEARCH_MODEL="openrouter/openai/gpt-6-luna", RESEARCH_NATIVE_SEARCH="true", SEARCH_CONTEXT="high"),
+    "sol_native_medium": dict(RESEARCH_MODEL="openrouter/openai/gpt-6.2-sol", RESEARCH_NATIVE_SEARCH="true", SEARCH_CONTEXT="medium"),
 }
 
 
