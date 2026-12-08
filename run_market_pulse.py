@@ -47,7 +47,11 @@ def _write_fetch_debug(api, posts: list[dict], now: datetime) -> None:
                              "kind": k, "n_sub": len(g.get("questions") or []),
                              "group_rc_len": len(g.get("resolution_criteria") or ""),
                              "sub_status": sorted({q.get("status") for q in g.get("questions") or []} - {None}),
-                             "keys": sorted(g.keys())[:20]})
+                             "keys": sorted(g.keys())[:20],
+                             "sub0": {k: (v if isinstance(v, (int, float, bool)) or v is None else
+                                          (v[:120] if isinstance(v, str) else type(v).__name__))
+                                      for k, v in ((g.get("questions") or [{}])[0]).items()
+                                      if k not in ("aggregations", "my_forecasts")}})
     d = Path("logs/market_pulse/fetch") / now.strftime("%Y-%m-%d_%H%M%S")
     d.mkdir(parents=True, exist_ok=True)
     (d / "fetch.json").write_text(json.dumps(out, indent=1, default=str))
