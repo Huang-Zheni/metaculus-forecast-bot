@@ -53,6 +53,7 @@ from validation import (
     calibrate_multiple_choice,
     check_numeric_units_sane,
     regex_last_probability,
+    regex_option_probabilities,
     validate_binary,
     validate_multiple_choice,
     validate_numeric_cdf,
@@ -130,6 +131,10 @@ class DebateBot(FallTemplateBot2026):
             allowed_tries=settings.llm_allowed_tries, max_tokens=settings.max_output_tokens, **extra,
         )
 
+    @staticmethod
+    def _get_research_prompt(question: MetaculusQuestion, researcher: Any = None) -> str:
+        return prompts.research_prompt(question)
+
     @classmethod
     def _llm_config_defaults(cls) -> dict[str, str | GeneralLlm | None]:
         defaults = super()._llm_config_defaults()
@@ -159,8 +164,7 @@ class DebateBot(FallTemplateBot2026):
             if not isinstance(researcher, GeneralLlm):
                 return
             try:
-                prompt = self._get_research_prompt(question, researcher)
-                sources["Web search"] = await researcher.invoke(prompt)
+                sources["Web search"] = await researcher.invoke(prompts.research_prompt(question))
             except Exception as e:
                 logger.warning(f"LLM web research failed for {question.page_url}: {e}")
                 trace.setdefault("research_errors", []).append(f"LLM search: {e!r}")
@@ -249,6 +253,15 @@ class DebateBot(FallTemplateBot2026):
         rec["parsed"] = probs
         if set(probs) != set(question.options):
             raise ForecastValidationError(f"Parsed options {list(probs)} != {question.options}")
+        # Cross-check the LLM parser against the literal "Option: NN%" lines.
+        text_probs = regex_option_probabilities(final_text, question.options)
+        if text_probs is not None:
+            total = sum(probs.values()) or 1
+            for o in question.options:
+                if abs(probs[o] / total - text_probs[o]) > 0.02:
+                    raise ForecastValidationError(
+                        f"Parser says {o!r}={probs[o]:.3f} but text says {text_probs[o]:.3f}"
+                    )
         return ReasonedPrediction(prediction_value=parsed, reasoning=self._comment_reasoning(rec))
 
     # ------------------------------------------------------------- numeric --

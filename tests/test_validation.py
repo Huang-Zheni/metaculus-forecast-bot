@@ -142,3 +142,12 @@ def test_fetch_all_pages_paginates():
             return qs, bool(qs)
 
     assert len(run_bot.fetch_all_pages(C(), "t")) == 130
+
+
+def test_regex_option_probabilities():
+    from validation import regex_option_probabilities
+
+    text = "blah\nAlpha: 10%\n**Beta**: 30%\n- Gamma 2: 60%\n"
+    got = regex_option_probabilities(text, ["Alpha", "Beta", "Gamma 2"])
+    assert got == pytest.approx({"Alpha": 0.1, "Beta": 0.3, "Gamma 2": 0.6})
+    assert regex_option_probabilities("Alpha: 10%", ["Alpha", "Beta"]) is None

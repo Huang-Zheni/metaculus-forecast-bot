@@ -99,6 +99,24 @@ def regex_last_probability(text: str) -> float | None:
 # ------------------------------------------------------- multiple choice ----
 
 
+def regex_option_probabilities(text: str, options: Sequence[str]) -> dict[str, float] | None:
+    """
+    Read the final "<option>: NN%" lines. Returns normalised probabilities, or None if
+    any option's line can't be found (then the cross-check is simply skipped).
+    """
+    out: dict[str, float] = {}
+    for o in options:
+        pat = re.compile(r"^[\s*\-•]*" + re.escape(o) + r"\**\s*:\s*\**\s*([0-9]+(?:\.[0-9]+)?)\s*%", re.I | re.M)
+        found = pat.findall(text or "")
+        if not found:
+            return None
+        out[o] = float(found[-1])
+    total = sum(out.values())
+    if total <= 0:
+        return None
+    return {o: v / total for o, v in out.items()}
+
+
 def calibrate_multiple_choice(
     probs: dict[str, float], options: Sequence[str], min_option: float = 0.01
 ) -> tuple[dict[str, float], list[str]]:

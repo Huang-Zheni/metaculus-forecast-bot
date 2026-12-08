@@ -61,7 +61,9 @@ class Settings:
     )
     parser_model: str = field(
         default_factory=lambda: _env(
-            "PARSER_MODEL", "openrouter/anthropic/claude-haiku-5.5"
+            # Parse failures are the #1 error source reported by top bot makers,
+            # so the parser uses a strong model (parsing calls are short and cheap).
+            "PARSER_MODEL", "openrouter/anthropic/claude-sonnet-5.5"
         )
     )
     # LLM-based web research in addition to AskNews. "none" disables it.

@@ -123,7 +123,8 @@ def _type_guidance(question: MetaculusQuestion) -> str:
             (c) Base rate / reference class, and the status-quo outcome if nothing changes.
             (d) The most plausible path to YES and to NO.
             (e) Evidence from the research that moves you away from the base rate, and how much.
-            Calibration rules: the world usually changes slowly, so weight the status quo.
+            For political questions, weight what actors have actually done over what they say.
+        Calibration rules: the world usually changes slowly, so weight the status quo.
             Many Metaculus questions resolve NO. Do NOT go below 5% or above 95% unless the
             evidence is decisive (e.g. the outcome is already essentially determined).
             """
@@ -142,6 +143,33 @@ def _type_guidance(question: MetaculusQuestion) -> str:
         trend continues; expert/market expectations; a surprising low scenario; a surprising
         high scenario. Check the UNITS carefully (e.g. "millions" vs raw numbers).
         Good forecasters set wide 10-90 ranges to account for unknown unknowns.
+        """
+    )
+
+
+def research_prompt(question: MetaculusQuestion) -> str:
+    """
+    Research brief for a search-enabled model. Top bots read the resolution source
+    itself, so we ask explicitly for its latest value and date.
+    """
+    return clean_indents(
+        f"""
+        You are a research assistant to a superforecaster. Search the web and write a concise,
+        factual briefing for the question below. Do not give a probability or forecast.
+
+        {question_block(question)}
+
+        Your briefing must include, with dates and source links:
+        1. THE RESOLUTION SOURCE: if the resolution criteria name a source (website, dataset,
+           index, agency, official list), look it up directly and report its most recent value
+           or status and the date of that value. Say clearly if you could not access it.
+        2. Whether the question appears already resolved or determined, and why.
+        3. The most relevant recent news (latest first) and any scheduled events before the
+           resolution date (votes, releases, deadlines, meetings).
+        4. Useful base rates, historical frequencies or official forecasts/projections
+           (e.g. government, central bank, or consensus estimates) for this kind of outcome.
+        5. Relevant prediction-market or expert expectations, if any exist.
+        Keep it under 500 words. Prefer primary sources.
         """
     )
 

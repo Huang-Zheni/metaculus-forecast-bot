@@ -290,3 +290,20 @@ def test_low_account_balance_alerts_even_if_key_limit_is_high(tmp_path, monkeypa
     monkeypatch.setattr(debate_bot.DebateBot, "__init__", lambda self, **kw: orig_init(self, metaculus_client=fake, **kw))
     monkeypatch.setattr("sys.argv", ["run_bot.py", "--mode", "test"])
     assert run_bot.main() == 1
+
+
+def test_mc_parser_disagreement_blocks_submission(tmp_path, monkeypatch):
+    ANSWERS["Which option wins?"] = "Alpha: 60%\nBeta: 40%\nGamma: 0%"
+
+    async def lying_parser(text, output_type, **kw):
+        return PredictedOptionList(predicted_options=[
+            PredictedOption(option_name="Alpha", probability=0.2),
+            PredictedOption(option_name="Beta", probability=0.4),
+            PredictedOption(option_name="Gamma", probability=0.4),
+        ])
+
+    monkeypatch.setattr(debate_bot, "structure_output", lying_parser)
+    client = FakeClient()
+    results = run(make_bot(tmp_path, client), [mc_q()])
+    assert isinstance(results[0], BaseException)
+    assert client.forecasts == []
