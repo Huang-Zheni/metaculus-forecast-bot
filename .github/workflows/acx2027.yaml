@@ -1,0 +1,132 @@
+name: ACX 2027 contest
+
+# Watches the ACX × Metaculus 2027 contest and forecasts every question as soon as it
+# opens, then keeps checking coverage until the snapshot deadline.
+#   - Like "Forecast loop": one run lasts ~5.5 h and starts the next run of itself
+#     before ending (cron has been unreliable for this repo; cron is kept as a backup).
+#   - Inside a run: every 60 min (every 20 min within ACX_ALERT_HOURS of the
+#     snapshot) run `python -m acx.run_acx`. Before the contest opens this is a
+#     cheap no-op: one API call, no LLM spend.
+#   - Stops chaining after ACX_ACTIVE_UNTIL (default 2027-03-01).
+# Start it once with "Run workflow". Stop: BOT_PAUSED=true and cancel the running job.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "run = forecast + check; check = coverage/report only (no LLM spend)"
+        type: choice
+        options: [run, check]
+        default: run
+      dry_run:
+        description: "One pass without submitting (for testing); does not chain"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 */6 * * *"   # backup only; the concurrency group prevents overlap
+
+concurrency:
+  group: acx-2027
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # save logs/state to the bot-logs branch
+  actions: write    # start the next run of this workflow
+  issues: write     # notification comments on the "ACX 2027 預測清單" issue
+
+env:
+  METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+  OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+  ASKNEWS_CLIENT_ID: ${{ secrets.ASKNEWS_CLIENT_ID }}
+  ASKNEWS_SECRET: ${{ secrets.ASKNEWS_SECRET }}
+  ASKNEWS_API_KEY: ${{ secrets.ASKNEWS_API_KEY }}
+  GITHUB_TOKEN: ${{ github.token }}
+  # Shared model settings (same variables as the main bot)
+  FORECASTER_MODEL: ${{ vars.FORECASTER_MODEL }}
+  CRITIC_MODEL: ${{ vars.CRITIC_MODEL }}
+  PARSER_MODEL: ${{ vars.PARSER_MODEL }}
+  RESEARCH_MODEL: ${{ vars.RESEARCH_MODEL }}
+  # ACX-only settings (Settings → Secrets and variables → Actions → Variables)
+  ACX_TOURNAMENT: ${{ vars.ACX_TOURNAMENT }}
+  ACX_SNAPSHOT_DEADLINE: ${{ vars.ACX_SNAPSHOT_DEADLINE }}
+  ACX_ACTIVE_UNTIL: ${{ vars.ACX_ACTIVE_UNTIL }}
+  ACX_N_CHAINS: ${{ vars.ACX_N_CHAINS }}
+  ACX_DEBATE_ROUNDS: ${{ vars.ACX_DEBATE_ROUNDS }}
+  ACX_MAX_RUN_COST_USD: ${{ vars.ACX_MAX_RUN_COST_USD }}
+  ACX_MAX_TOTAL_COST_USD: ${{ vars.ACX_MAX_TOTAL_COST_USD }}
+
+jobs:
+  acx:
+    if: vars.BOT_PAUSED != 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+          enable-cache: true
+      - name: Install dependencies
+        run: uv sync --locked
+
+      - name: Single pass (manual dry run or check)
+        if: inputs.dry_run || inputs.mode == 'check'
+        run: |
+          .github/scripts/acx_restore_state.sh
+          ARGS="--mode ${{ inputs.mode || 'run' }}"
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          uv run python -m acx.run_acx $ARGS
+
+      - name: Loop until the next hand-over (~5.5 h)
+        id: loop
+        if: ${{ !inputs.dry_run && inputs.mode != 'check' }}
+        run: |
+          end=$(( $(date +%s) + 330*60 ))
+          problems=0
+          while [ "$(date +%s)" -lt "$end" ]; do
+            .github/scripts/acx_restore_state.sh
+            if ! timeout 120m uv run python -m acx.run_acx; then
+              problems=$((problems+1))
+              echo "::warning::ACX run reported a problem that needs attention (see the issue / summary)"
+            fi
+            .github/scripts/save_logs.sh || true
+            # Poll every 60 min; every 20 min close to the snapshot.
+            step=3600
+            if [ -n "${ACX_SNAPSHOT_DEADLINE:-}" ]; then
+              left=$(( $(date -d "$ACX_SNAPSHOT_DEADLINE" +%s) - $(date +%s) ))
+              hours=${ACX_ALERT_HOURS:-72}
+              if [ "$left" -gt 0 ] && [ "$left" -lt $(( hours*3600 )) ]; then step=1200; fi
+            fi
+            now=$(date +%s); sleep $(( step - now % step + 60 ))
+          done
+          echo "problems=$problems" >> "$GITHUB_OUTPUT"
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: acx-logs-${{ github.run_id }}
+          path: logs/acx/
+          if-no-files-found: ignore
+          retention-days: 90
+
+      - name: Start the next run (unless paused or the contest window is over)
+        if: always() && !inputs.dry_run && inputs.mode != 'check' && vars.BOT_PAUSED != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          until="${ACX_ACTIVE_UNTIL:-2027-03-01T00:00:00+00:00}"
+          if [ "$(date +%s)" -ge "$(date -d "$until" +%s)" ]; then
+            echo "ACX window over ($until); not chaining."; exit 0
+          fi
+          gh workflow run acx2027.yaml --ref "${{ github.ref_name }}"
+          echo "Next ACX run started."
+
+      - name: Mark the run red if a pass needed attention
+        if: steps.loop.outputs.problems != '' && steps.loop.outputs.problems != '0'
+        run: |
+          echo "::error::${{ steps.loop.outputs.problems }} ACX pass(es) reported a problem — see the summary and the '預測清單' issue."
+          exit 1
