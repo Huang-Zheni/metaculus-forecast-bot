@@ -51,7 +51,7 @@ class MetaculusAPI:
             self.fetch_log.append(entry)
             if r.status_code in (400, 404):  # unknown / not-yet-created tournament
                 entry["body"] = r.text[:300]
-                return posts
+                break
             r.raise_for_status()
             js = r.json()
             batch = js.get("results", [])
@@ -70,7 +70,23 @@ class MetaculusAPI:
             offset += len(batch)
             if offset > 1000:
                 break
-        return posts
+        return [self.post_detail(p) for p in posts]
+
+    def post_detail(self, post: dict) -> dict:
+        """
+        The list endpoint omits descriptions/resolution criteria and resolutions of
+        group sub-questions; the detail endpoint has them. Falls back to the list entry.
+        """
+        if not post.get("group_of_questions"):
+            return post
+        r = self._req("GET", f"{BASE}/posts/{post['id']}/", params={"with_cp": "true"})
+        self.fetch_log.append({"detail": post["id"], "http": r.status_code})
+        if r.status_code != 200:
+            return post
+        try:
+            return r.json()
+        except ValueError:
+            return post
 
     def post_forecasts(self, forecasts: list[dict]) -> None:
         """forecasts: [{"question": id, "continuous_cdf": [...]}, ...] — one atomic request."""
