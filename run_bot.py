@@ -42,6 +42,10 @@ def _real(name: str) -> bool:
     return bool(v) and v not in {"REPLACE_ME", "1234567890"}
 
 
+def _fmt_usd(v) -> str:
+    return f"${v:.2f}" if isinstance(v, (int, float)) else "unknown"
+
+
 def check_env(settings: Settings) -> list[str]:
     problems = []
     if not _real("METACULUS_TOKEN"):
@@ -70,20 +74,29 @@ def register_fallback_prices(settings: Settings) -> None:
 
 
 def openrouter_usage() -> dict | None:
-    """Ground-truth spend on the OpenRouter key (USD)."""
+    """
+    Ground-truth spend (USD). `usage`/`limit_remaining` are for this API key;
+    `account_balance` is what is actually left on the account (credits bought minus
+    everything spent) — the number that makes calls fail when it hits zero.
+    """
     if not _real("OPENROUTER_API_KEY"):
         return None
+    headers = {"Authorization": f"Bearer {os.environ['OPENROUTER_API_KEY']}"}
+    data: dict = {}
     try:
-        r = requests.get(
-            "https://openrouter.ai/api/v1/key",
-            headers={"Authorization": f"Bearer {os.environ['OPENROUTER_API_KEY']}"},
-            timeout=15,
-        )
+        r = requests.get("https://openrouter.ai/api/v1/key", headers=headers, timeout=15)
         r.raise_for_status()
-        return r.json().get("data", {})
+        data = r.json().get("data", {}) or {}
     except Exception as e:
-        logger.warning(f"Could not read OpenRouter usage: {e}")
-        return None
+        logger.warning(f"Could not read OpenRouter key usage: {e}")
+    try:
+        r = requests.get("https://openrouter.ai/api/v1/credits", headers=headers, timeout=15)
+        r.raise_for_status()
+        c = r.json().get("data", {}) or {}
+        data["account_balance"] = float(c.get("total_credits", 0)) - float(c.get("total_usage", 0))
+    except Exception as e:
+        logger.warning(f"Could not read OpenRouter account balance: {e}")
+    return data or None
 
 
 MAX_OPEN_PER_TOURNAMENT = 150  # MiniBench ~60/round; seasonal opens questions gradually
@@ -269,11 +282,14 @@ def main() -> int:
     if usage_before and usage_after:
         spent = (usage_after.get("usage") or 0) - (usage_before.get("usage") or 0)
         lines.append(
-            f"OpenRouter actual spend this run: **${spent:.3f}** · remaining credit: "
-            f"{usage_after.get('limit_remaining', 'unlimited')}"
+            f"OpenRouter actual spend this run: **${spent:.3f}** · account balance: "
+            f"{_fmt_usd(usage_after.get('account_balance'))} · key limit left: "
+            f"{_fmt_usd(usage_after.get('limit_remaining'))}"
         )
     low_credit = False
-    remaining = (usage_after or {}).get("limit_remaining")
+    u = usage_after or {}
+    balances = [v for v in (u.get("account_balance"), u.get("limit_remaining")) if isinstance(v, (int, float))]
+    remaining = min(balances) if balances else None
     if isinstance(remaining, (int, float)) and remaining < LOW_CREDIT_USD:
         low_credit = True
         lines.append(

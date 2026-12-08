@@ -277,3 +277,16 @@ def test_low_credit_fails_run_so_github_alerts(tmp_path, monkeypatch):
     monkeypatch.setattr(debate_bot.DebateBot, "__init__", lambda self, **kw: orig_init(self, metaculus_client=fake, **kw))
     monkeypatch.setattr("sys.argv", ["run_bot.py", "--mode", "test"])
     assert run_bot.main() == 1
+
+
+def test_low_account_balance_alerts_even_if_key_limit_is_high(tmp_path, monkeypatch):
+    import run_bot
+
+    fake = FakeClient()
+    fake.get_all_open_questions_from_tournament = lambda t: []
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(run_bot, "openrouter_usage", lambda: {"usage": 10, "limit_remaining": 9.9, "account_balance": 0.05})
+    orig_init = debate_bot.DebateBot.__init__
+    monkeypatch.setattr(debate_bot.DebateBot, "__init__", lambda self, **kw: orig_init(self, metaculus_client=fake, **kw))
+    monkeypatch.setattr("sys.argv", ["run_bot.py", "--mode", "test"])
+    assert run_bot.main() == 1
