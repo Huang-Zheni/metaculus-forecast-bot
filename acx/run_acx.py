@@ -53,19 +53,21 @@ def fetch_contest_questions(client: MetaculusClient, tournament: str) -> list[Me
 
 def resolve_tournament(client: MetaculusClient, acx: AcxSettings) -> tuple[str, list[MetaculusQuestion]]:
     """First candidate slug that exists and has questions; raises if every candidate errored."""
-    errors = []
+    errors, missing = [], 0
     for t in acx.tournament_candidates:
         try:
             qs = fetch_contest_questions(client, t)
         except Exception as e:
-            errors.append(f"{t}: {str(e)[:120]}")
+            if "does not exist" in str(e):
+                missing += 1
+            else:
+                errors.append(f"{t}: {str(e)[:200]}")
             continue
         if qs:
             return t, qs
-    if errors and len(errors) == len(acx.tournament_candidates):
-        if all("does not exist" in e for e in errors):
-            return acx.tournament_candidates[0], []  # not created yet: normal before launch
-        raise RuntimeError("; ".join(errors))
+    if errors and missing + len(errors) == len(acx.tournament_candidates):
+        raise RuntimeError("; ".join(errors))  # real API problem, not "not created yet"
+    logger.info(f"None of {acx.tournament_candidates} exists or has open questions yet.")
     return acx.tournament_candidates[0], []
 
 
