@@ -43,9 +43,17 @@
 - **Metaculus 上**：每題的私人留言就是完整推理。
 - **出問題時**：只有「同一題連續失敗」或「所有賽事都抓不到題」才會讓 run 變紅（GitHub 會寄信通知你），偶發錯誤會自動重試、不會吵你。
 
+## 自動執行的方式
+
+GitHub 的內建排程（cron）對這個 repo 一直沒有觸發，所以改用 **Forecast loop** workflow：
+它每次執行約 5.5 小時，期間每 20 分鐘跑一次機器人，結束前自動啟動下一次，接力不中斷。
+原本的 Forecast (scheduled) 保留給手動測試用（也保留排程，哪天 GitHub 恢復也不衝突）。
+
 ## 怎麼暫停
 
-- **立即暫停**：repo → Settings → Secrets and variables → Actions → *Variables* → 新增 `BOT_PAUSED` = `true`。恢復時改成 `false` 或刪掉。
+- **暫停**：repo → Settings → Secrets and variables → Actions → *Variables* → `BOT_PAUSED` 改成 `true`；
+  再到 Actions → *Forecast loop* → 點正在跑的那次 → **Cancel workflow**（立即停止）。
+- **恢復**：`BOT_PAUSED` 改回 `false`，到 *Forecast loop* 按一次 **Run workflow**。
 - 或者 Actions → *Forecast (scheduled)* → `…` → Disable workflow。
 
 ## 可調參數（GitHub *Variables*，不用改程式）

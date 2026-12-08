@@ -1,0 +1,82 @@
+name: Forecast loop (self-chaining backup for cron)
+
+# GitHub's cron schedule has not been firing for this repo, so this workflow
+# keeps the bot running without it:
+#   - one run loops for ~5.5 hours, running the bot every 20 minutes;
+#   - before it ends it starts the next run of itself (workflow_dispatch
+#     events created with GITHUB_TOKEN are allowed to start new runs).
+# Start it once with "Run workflow".
+# To stop: set repository variable BOT_PAUSED=true (no further runs will be
+# chained), AND cancel the currently running job for an immediate stop.
+
+on:
+  workflow_dispatch:
+
+# Own group, so a (late-reviving) cron run can never cancel the chain.
+concurrency:
+  group: forecast-loop
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # save logs/state to the bot-logs branch
+  actions: write    # start the next run of this workflow
+
+jobs:
+  loop:
+    if: vars.BOT_PAUSED != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+          enable-cache: true
+      - name: Install dependencies
+        run: uv sync --locked
+
+      - name: Run the bot every 20 minutes for ~5.5 hours
+        env:
+          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          ASKNEWS_CLIENT_ID: ${{ secrets.ASKNEWS_CLIENT_ID }}
+          ASKNEWS_SECRET: ${{ secrets.ASKNEWS_SECRET }}
+          ASKNEWS_API_KEY: ${{ secrets.ASKNEWS_API_KEY }}
+          SEASONAL_TOURNAMENT: ${{ vars.SEASONAL_TOURNAMENT }}
+          FORECASTER_MODEL: ${{ vars.FORECASTER_MODEL }}
+          CRITIC_MODEL: ${{ vars.CRITIC_MODEL }}
+          PARSER_MODEL: ${{ vars.PARSER_MODEL }}
+          RESEARCH_MODEL: ${{ vars.RESEARCH_MODEL }}
+          N_CHAINS: ${{ vars.N_CHAINS }}
+          MAX_RUN_COST_USD: ${{ vars.MAX_RUN_COST_USD }}
+        run: |
+          end=$(( $(date +%s) + 330*60 ))
+          while [ "$(date +%s)" -lt "$end" ]; do
+            .github/scripts/restore_state.sh
+            timeout 50m uv run python run_bot.py --mode tournament || echo "::warning::bot run reported a problem (see summary)"
+            .github/scripts/save_logs.sh || true
+            # Sleep until the next 20-minute mark.
+            now=$(date +%s); sleep $(( 1200 - now % 1200 + 60 ))
+          done
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: forecast-loop-logs-${{ github.run_id }}
+          path: logs/
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Start the next run (unless paused)
+        # vars.* is read when the job starts; BOT_PAUSED set later takes effect at
+        # the next hand-over, which is why stopping also means cancelling the run.
+        if: always() && vars.BOT_PAUSED != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run forecast_loop.yaml --ref main
+          echo "Next loop run started."
