@@ -1,0 +1,273 @@
+{
+  "question_id": 43322,
+  "post_id": 43321,
+  "url": "https://www.metaculus.com/questions/43321",
+  "type": "DiscreteQuestion",
+  "title": "How many of these 15 top US executive branch officials will be out before 2027?",
+  "background": "Donald Trump's first term was characterized by a historic amount of turnover. According to the [Brookings Institution](https://www.brookings.edu/articles/tracking-turnover-in-the-trump-administration/), the occupants of senior level positions got fired, quit, or otherwise left their positions in the following numbers:\r\n\r\n| President        | N      | Year 1  | Year 2  | Year 3  | Year 4 | Total turnover |\r\n| ---------------- | ------ | ------- | ------- | ------- | ------ | -------------- |\r\n| Ronald Reagan    | 60     | 17%     | 40%     | 13%     | 8%     | 78%            |\r\n| George H.W. Bush | 57     | 7%      | 18%     | 32%     | 9%     | 66%            |\r\n| Bill Clinton     | 70     | 11%     | 27%     | 20%     | 16%    | 74%            |\r\n| George W. Bush   | 63     | 6%      | 27%     | 25%     | 5%     | 63%            |\r\n| Barack Obama     | 53     | 9%      | 15%     | 43%     | 4%     | 71%            |\r\n| **Donald Trump** | **65** | **35%** | **31%** | **17%** | **9%** | **92%**        |\r\n\r\nAdditionally, several roles under Trump had what Brookings calls \"serial turnover,\" such as four National Security Advisors in the four years, four White House Chiefs of Staff and four Press Secretaries.\r\n\r\nAt the time of this question's writing, none of the listed roles had turned over. However, there have been calls for many to resign or be fired:\r\n\r\n* In December 2025 there were [calls](https://thehill.com/homenews/senate/5634559-republicans-hegseth-leadership-pentagon/) for Pete Hegseth to resign over the killing of four crew members of an alleged drug smuggling boat.&#x20;\r\n* Calls for Pam Bondi to resign, which [gained](https://www.newsweek.com/petition-pam-bondi-signatures-resign-2098711) [steam](https://www.cnn.com/2025/07/07/politics/bondi-epstein-files-client-list-suicide-memo) over her handling of files related to convicted child molester Jeffrey Epstein. Dan Bongino [nearly resigned](https://www.nbcnews.com/politics/justice-department/dan-bongino-weighs-resigning-fbi-heated-confrontation-pam-bondi-epstei-rcna218388) over the controversy in July.\r\n* Scrutiny over Kash Patel's handling of FBI resources, [such as](https://www.ms.now/news/kash-patel-girlfriend-fbi-detail-wilkins-ride-home) having FBI agents drive one of his girlfriend's inebriated friends home after a night of drinking.",
+  "resolution_criteria": "This question resolves as the number of the following 15 officials who leave their position, formally announce they will leave their position, or whose agency announces that they have left or will leave their position, before January 1, 2027:\r\n\r\n| Role                                                           | Incumbent             |\r\n| -------------------------------------------------------------- | --------------------- |\r\n| Secretary of State and National Security Advisor               | Marco Rubio           |\r\n| Secretary of the Treasury                                      | Scott Bessent         |\r\n| Secretary of Defense                                           | Pete Hegseth          |\r\n| Attorney General                                               | Pam Bondi             |\r\n| Secretary of Health & Human Services                           | Robert F. Kennedy Jr. |\r\n| Secretary of Commerce                                          | Howard Lutnick        |\r\n| Secretary of Homeland Security                                 | Kristi Noem           |\r\n| Director of National Intelligence                              | Tulsi Gabbard         |\r\n| Director of the Central Intelligence Agency                    | John Ratcliffe        |\r\n| OMB Director                                                   | Russell Vought        |\r\n| White House Chief of Staff                                     | Susie Wiles           |\r\n| DOJ (FBI) Director                                             | Kash Patel            |\r\n| Border Czar                                                    | Tom Homan             |\r\n| Senior Counselor for Trade/Manufacturing                       | Peter Navarro         |\r\n| Deputy Chief of Staff for Policy and Homeland Security Advisor | Stephen Miller        |",
+  "fine_print": "Any person in more than one listed role at the opening of this question must leave both roles in order to count.",
+  "close_time": "2027-01-01T00:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-01T18:00:00+00:00",
+  "tournaments": [
+    "bot-testing-area"
+  ],
+  "run_started_utc": "2026-12-08T06:12:58.189184+00:00",
+  "bounds": {
+    "lower": "-0.5",
+    "upper": "15.5",
+    "open_lower": false,
+    "open_upper": false,
+    "unit": "Officials"
+  },
+  "previous_failures": 2,
+  "mode": "simple",
+  "research_sources": {
+    "Web search": "## Current status as of December 8, 2026\n\n**Four are clear qualifying departures; Stephen Miller makes the count potentially five.** If the question were judged today, I’d treat the status as **4 certain, 5 if Miller’s transition is counted as leaving both of his listed roles**.\n\n### Clear departures\n- **Kristi Noem — Homeland Security Secretary:** Trump announced her firing in March; she left the post by March 31. ([spectrumlocalnews.com](https://spectrumlocalnews.com/hi/hawaii/politics/2026/10/22/noem-bondi-gabbard-chavez-deremer-where-are-they-now))\n- **Pam Bondi — Attorney General:** Trump fired her on April 2, 2026. ([thedailybeast.com](https://www.thedailybeast.com/pam-bondi-returns-after-embarrassing-abrupt-exit))\n- **Tulsi Gabbard — Director of National Intelligence:** She announced her resignation, effective June 30, 2026, and left the role in June. ([washingtonpost.com](https://www.washingtonpost.com/national-security/2026/05/22/tulsi-gabbard-resigns-director-national-intelligence/?utm_source=openai))\n- **Susie Wiles — White House Chief of Staff:** She confirmed November 6 was her last day in the role; Stephen Miller succeeded her. ([abcnews.com](https://abcnews.com/Politics/trump-chief-staff-susie-wiles-miller-replace/story?id=137921244&trk=article-ssr-frontend-pulse_little-text-block))\n\n### Miller: likely fifth, but worth checking against the exact wording\nMiller became chief of staff on November 9. Recent coverage describes him as having **previously served** as deputy chief of staff for policy and homeland security adviser, which suggests he left both offices in the listed role. But the White House’s public announcement focused on his new chief-of-staff appointment, and I found no explicit announcement spelling out his departure from each former title. Given the rule that he must leave both, this is the main counting ambiguity. ([cms.hhs.com](https://cms.hhs.com/wp-content/uploads/2026/11/Hart-Health-Strategies-Inc.-Trump-Administration-Personnel-002-1.pdf?utm_source=openai#page=1))\n\n### Remaining officials and near-term developments\nI found no qualifying departure announcement for the other ten named officials. **Pete Hegseth is the most salient watch:** Trump has asked allies about possible replacements, but Hegseth’s spokesman said he intends to remain through the end of Trump’s term. That is evidence of discussion, not a departure announcement. ([washingtonpost.com](https://www.washingtonpost.com/national-security/2026/12/02/trump-has-asked-allies-about-who-could-replace-hegseth-pentagon/?commentID=))\n\n**Bottom line:** the clean count is **4 confirmed**, or **5 including Miller**. This is a current-status tally, not a forecast of what may happen during the remaining weeks of 2026.\n\n**Sources:**\n- [1](https://spectrumlocalnews.com/hi/hawaii/politics/2026/10/22/noem-bondi-gabbard-chavez-deremer-where-are-they-now)\n- [2](https://www.thedailybeast.com/pam-bondi-returns-after-embarrassing-abrupt-exit)\n- [3](https://www.washingtonpost.com/national-security/2026/05/22/tulsi-gabbard-resigns-director-national-intelligence/?utm_source=openai)\n- [4](https://abcnews.com/Politics/trump-chief-staff-susie-wiles-miller-replace/story?id=137921244&trk=article-ssr-frontend-pulse_little-text-block)\n- [5](https://cms.hhs.com/wp-content/uploads/2026/11/Hart-Health-Strategies-Inc.-Trump-Administration-Personnel-002-1.pdf?utm_source=openai#page=1)\n- [6](https://www.washingtonpost.com/national-security/2026/12/02/trump-has-asked-allies-about-who-could-replace-hegseth-pentagon/?commentID=)"
+  },
+  "chains": [
+    {
+      "mode": "simple",
+      "draft": "**Forecast: 5 officials is the most likely outcome.** I put roughly 12% on 4, 60% on 5, 22% on 6, and 6% on 7 or more, with a negligible chance of fewer than 4.\n\n- **Time remaining:** About 24 days, ending January 1 at 00:00 UTC. A qualifying announcement before the cutoff counts even if the official leaves later.\n- **If nothing changes:** The supplied reporting establishes four departures. I lean toward counting Stephen Miller as the fifth because reporting describes both former roles in the past tense. His promotion alone does not establish that he left both, but an explicit announcement is not required if he actually did.\n- **If the trend continues:** The 2026 pace points to roughly one-third of an additional departure in the remaining window, making zero more likely than one. The Brookings figures cover a broader set of roles and are less informative this close to the deadline.\n- **Expert and market signals:** No direct market forecast or expert consensus is supplied. Reporting about possible replacements makes Hegseth the clearest candidate for a late departure, but it does not establish that a decision has been made.\n- **Surprising low or high:** Four is plausible if Miller retained either role and no one else qualifies. Seven or more would most likely require a cluster of late announcements, not just a Hegseth departure.\n\nThe fractional percentiles interpolate across whole-official outcomes to satisfy the strictly increasing format.\n\nPercentile 10: 4.33\nPercentile 20: 4.63\nPercentile 40: 4.97\nPercentile 60: 5.30\nPercentile 80: 5.86\nPercentile 90: 6.32",
+      "final_text": "**Forecast: 5 officials is the most likely outcome.** I put roughly 12% on 4, 60% on 5, 22% on 6, and 6% on 7 or more, with a negligible chance of fewer than 4.\n\n- **Time remaining:** About 24 days, ending January 1 at 00:00 UTC. A qualifying announcement before the cutoff counts even if the official leaves later.\n- **If nothing changes:** The supplied reporting establishes four departures. I lean toward counting Stephen Miller as the fifth because reporting describes both former roles in the past tense. His promotion alone does not establish that he left both, but an explicit announcement is not required if he actually did.\n- **If the trend continues:** The 2026 pace points to roughly one-third of an additional departure in the remaining window, making zero more likely than one. The Brookings figures cover a broader set of roles and are less informative this close to the deadline.\n- **Expert and market signals:** No direct market forecast or expert consensus is supplied. Reporting about possible replacements makes Hegseth the clearest candidate for a late departure, but it does not establish that a decision has been made.\n- **Surprising low or high:** Four is plausible if Miller retained either role and no one else qualifies. Seven or more would most likely require a cluster of late announcements, not just a Hegseth departure.\n\nThe fractional percentiles interpolate across whole-official outcomes to satisfy the strictly increasing format.\n\nPercentile 10: 4.33\nPercentile 20: 4.63\nPercentile 40: 4.97\nPercentile 60: 5.30\nPercentile 80: 5.86\nPercentile 90: 6.32",
+      "parsed": [
+        [
+          0.1,
+          4.33
+        ],
+        [
+          0.2,
+          4.63
+        ],
+        [
+          0.4,
+          4.97
+        ],
+        [
+          0.6,
+          5.3
+        ],
+        [
+          0.8,
+          5.86
+        ],
+        [
+          0.9,
+          6.32
+        ]
+      ]
+    },
+    {
+      "mode": "simple",
+      "draft": "**Five officials is my forecast.** Based on the supplied reporting, I assign about 14% to four, 63% to five, 19% to six, and 4% to seven or more, with a negligible chance of fewer than four.\n\n- **Time remaining:** About 24 days, until January 1 at 00:00 UTC. A formal departure announcement counts even if the official stays into 2027.\n- **If nothing changes:** Four departures are clear. Five is more likely because reporting describes both of Stephen Miller’s listed jobs as former roles. His promotion alone, however, does not establish that he left both.\n- **If the trend continues:** Extrapolating four or five departures over roughly a year suggests about 0.3 more in the remaining window. That favors no additional departure, with one quite plausible.\n- **Expert and market signals:** The supplied research includes no market odds or expert consensus for this exact roster. Reported discussions about replacing Pete Hegseth make him the clearest candidate for another departure, but those discussions do not themselves qualify.\n- **Surprising low and high:** Four is plausible if Miller retained either role and nobody else qualifies; fewer would require the supplied tally to be wrong. Seven or more most plausibly requires Miller to count and at least two additional officials to qualify, as could happen in a year-end reshuffle.\n\nThe outcome is a whole-number count of officials. The percentiles below interpolate within one-official bins to meet the strictly increasing format.\n\nPercentile 10: 4.21\nPercentile 20: 4.60\nPercentile 40: 4.91\nPercentile 60: 5.23\nPercentile 80: 5.66\nPercentile 90: 6.18",
+      "final_text": "**Five officials is my forecast.** Based on the supplied reporting, I assign about 14% to four, 63% to five, 19% to six, and 4% to seven or more, with a negligible chance of fewer than four.\n\n- **Time remaining:** About 24 days, until January 1 at 00:00 UTC. A formal departure announcement counts even if the official stays into 2027.\n- **If nothing changes:** Four departures are clear. Five is more likely because reporting describes both of Stephen Miller’s listed jobs as former roles. His promotion alone, however, does not establish that he left both.\n- **If the trend continues:** Extrapolating four or five departures over roughly a year suggests about 0.3 more in the remaining window. That favors no additional departure, with one quite plausible.\n- **Expert and market signals:** The supplied research includes no market odds or expert consensus for this exact roster. Reported discussions about replacing Pete Hegseth make him the clearest candidate for another departure, but those discussions do not themselves qualify.\n- **Surprising low and high:** Four is plausible if Miller retained either role and nobody else qualifies; fewer would require the supplied tally to be wrong. Seven or more most plausibly requires Miller to count and at least two additional officials to qualify, as could happen in a year-end reshuffle.\n\nThe outcome is a whole-number count of officials. The percentiles below interpolate within one-official bins to meet the strictly increasing format.\n\nPercentile 10: 4.21\nPercentile 20: 4.60\nPercentile 40: 4.91\nPercentile 60: 5.23\nPercentile 80: 5.66\nPercentile 90: 6.18",
+      "parsed": [
+        [
+          0.1,
+          4.21
+        ],
+        [
+          0.2,
+          4.6
+        ],
+        [
+          0.4,
+          4.91
+        ],
+        [
+          0.6,
+          5.23
+        ],
+        [
+          0.8,
+          5.66
+        ],
+        [
+          0.9,
+          6.18
+        ]
+      ]
+    },
+    {
+      "mode": "simple",
+      "draft": "My modal forecast is **5 officials**, with an expected count of about **5.1**.\n\n- **Time remaining:** Roughly 23 days. An official departure announcement before January 1 at 00:00 UTC counts even if the departure takes effect in 2027.\n- **If nothing changes:** The supplied reporting supports four clear departures: Noem, Bondi, Gabbard, and Wiles. I give Miller about an 85% chance of counting. Reporting describes both of his listed positions as former roles; the key question is whether he actually left both, not whether the White House issued a separate announcement for each.\n- **If the trend continues:** Four to five departures over 2026 imply roughly 0.3 more over the remaining window at the same pace. I estimate about a 23% chance of at least one additional qualifying departure. Hegseth is the clearest candidate, but discussions about replacements do not themselves count.\n- **Expert and market expectations:** The supplied research contains no direct market price or expert consensus on the final count. Trump’s first-term turnover is useful context, but the current tally and short remaining window carry more weight.\n- **Surprise scenarios:** The low outcome is **4** if Miller does not qualify and no one else leaves. A late reshuffle could bring the count to **7 or more**, especially if Miller qualifies and multiple departures are announced together.\n\nI put roughly 12% on 4, 68% on 5, 17% on 6, and 3% on 7 or more. The fractional percentiles interpolate across integer outcome bins; the resolved count is a whole number.\n\nPercentile 10: 4.37\nPercentile 20: 4.62\nPercentile 40: 4.92\nPercentile 60: 5.21\nPercentile 80: 5.50\nPercentile 90: 6.07",
+      "final_text": "My modal forecast is **5 officials**, with an expected count of about **5.1**.\n\n- **Time remaining:** Roughly 23 days. An official departure announcement before January 1 at 00:00 UTC counts even if the departure takes effect in 2027.\n- **If nothing changes:** The supplied reporting supports four clear departures: Noem, Bondi, Gabbard, and Wiles. I give Miller about an 85% chance of counting. Reporting describes both of his listed positions as former roles; the key question is whether he actually left both, not whether the White House issued a separate announcement for each.\n- **If the trend continues:** Four to five departures over 2026 imply roughly 0.3 more over the remaining window at the same pace. I estimate about a 23% chance of at least one additional qualifying departure. Hegseth is the clearest candidate, but discussions about replacements do not themselves count.\n- **Expert and market expectations:** The supplied research contains no direct market price or expert consensus on the final count. Trump’s first-term turnover is useful context, but the current tally and short remaining window carry more weight.\n- **Surprise scenarios:** The low outcome is **4** if Miller does not qualify and no one else leaves. A late reshuffle could bring the count to **7 or more**, especially if Miller qualifies and multiple departures are announced together.\n\nI put roughly 12% on 4, 68% on 5, 17% on 6, and 3% on 7 or more. The fractional percentiles interpolate across integer outcome bins; the resolved count is a whole number.\n\nPercentile 10: 4.37\nPercentile 20: 4.62\nPercentile 40: 4.92\nPercentile 60: 5.21\nPercentile 80: 5.50\nPercentile 90: 6.07",
+      "parsed": [
+        [
+          0.1,
+          4.37
+        ],
+        [
+          0.2,
+          4.62
+        ],
+        [
+          0.4,
+          4.92
+        ],
+        [
+          0.6,
+          5.21
+        ],
+        [
+          0.8,
+          5.5
+        ],
+        [
+          0.9,
+          6.07
+        ]
+      ]
+    }
+  ],
+  "calibration_notes": [],
+  "aggregation": {
+    "declared_percentiles": [
+      [
+        0.0,
+        -0.5
+      ],
+      [
+        0.0211218944,
+        0.5
+      ],
+      [
+        0.0422437888,
+        1.5
+      ],
+      [
+        0.0633656832,
+        2.5
+      ],
+      [
+        0.0844875776,
+        3.5
+      ],
+      [
+        0.158225,
+        4.5
+      ],
+      [
+        0.7220755814,
+        5.5
+      ],
+      [
+        0.8987741416,
+        6.5
+      ],
+      [
+        0.9100214592,
+        7.5
+      ],
+      [
+        0.9212687768,
+        8.5
+      ],
+      [
+        0.9325160944,
+        9.5
+      ],
+      [
+        0.943763412,
+        10.5
+      ],
+      [
+        0.9550107296,
+        11.5
+      ],
+      [
+        0.9662580472,
+        12.5
+      ],
+      [
+        0.9775053648,
+        13.5
+      ],
+      [
+        0.9887526824,
+        14.5
+      ],
+      [
+        1.0,
+        15.5
+      ]
+    ]
+  },
+  "final_prediction": {
+    "declared_percentiles": [
+      [
+        0.0,
+        -0.5
+      ],
+      [
+        0.0211218944,
+        0.5
+      ],
+      [
+        0.0422437888,
+        1.5
+      ],
+      [
+        0.0633656832,
+        2.5
+      ],
+      [
+        0.0844875776,
+        3.5
+      ],
+      [
+        0.158225,
+        4.5
+      ],
+      [
+        0.7220755814,
+        5.5
+      ],
+      [
+        0.8987741416,
+        6.5
+      ],
+      [
+        0.9100214592,
+        7.5
+      ],
+      [
+        0.9212687768,
+        8.5
+      ],
+      [
+        0.9325160944,
+        9.5
+      ],
+      [
+        0.943763412,
+        10.5
+      ],
+      [
+        0.9550107296,
+        11.5
+      ],
+      [
+        0.9662580472,
+        12.5
+      ],
+      [
+        0.9775053648,
+        13.5
+      ],
+      [
+        0.9887526824,
+        14.5
+      ],
+      [
+        1.0,
+        15.5
+      ]
+    ]
+  },
+  "comment": "\n# SUMMARY\n*Question*: How many of these 15 top US executive branch officials will be out before 2027?\n*Final Prediction*: Probability distribution:\n- 10.00% chance of value below 3.710374\n- 20.00% chance of value below 4.574089\n- 40.00% chance of value below 4.928793\n- 60.00% chance of value below 5.283497\n- 80.00% chance of value below 5.941002\n- 90.00% chance of value below 6.608991\n\n*Total Cost*: $0.1826 (estimated)\n*Time Spent*: 0.81 minutes\n*LLMs*: `{'default': {'original_model': 'openrouter/openai/gpt-6.2-sol', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/openai/gpt-6.2-sol', 'temperature': 0.3, 'timeout': 180}, 'critic': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.3, 'timeout': 180}, 'parser': {'original_model': 'openrouter/anthropic/claude-haiku-5.5', 'allowed_tries': 6, 'max_tokens': 4000, 'model': 'openrouter/anthropic/claude-haiku-5.5', 'temperature': 0.0, 'timeout': 90}, 'summarizer': {'original_model': 'openrouter/anthropic/claude-haiku-5.5', 'allowed_tries': 2, 'max_tokens': 2000, 'model': 'openrouter/anthropic/claude-haiku-5.5', 'temperature': 0.0, 'timeout': 60}, 'researcher': {'original_model': 'openrouter/openai/gpt-6-luna', 'allowed_tries': 6, 'max_tokens': 8000, 'extra_body': {'plugins': [{'id': 'web', 'engine': 'native'}], 'web_search_options': {'search_context_size': 'high'}}, 'model': 'openrouter/openai/gpt-6-luna', 'temperature': 0.3, 'timeout': 180}}`\n*Bot Name*: DebateBot\n\n\n## Report 1 Summary\n### Forecasts\n*Forecaster 1*: Probability distribution:\n- 10.00% chance of value below 4.21\n- 20.00% chance of value below 4.6\n- 40.00% chance of value below 4.91\n- 60.00% chance of value below 5.23\n- 80.00% chance of value below 5.66\n- 90.00% chance of value below 6.18\n\n*Forecaster 2*: Probability distribution:\n- 10.00% chance of value below 4.37\n- 20.00% chance of value below 4.62\n- 40.00% chance of value below 4.92\n- 60.00% chance of value below 5.21\n- 80.00% chance of value below 5.5\n- 90.00% chance of value below 6.07\n\n*Forecaster 3*: Probability distribution:\n- 10.00% chance of value below 4.33\n- 20.00% chance of value below 4.63\n- 40.00% chance of value below 4.97\n- 60.00% chance of value below 5.3\n- 80.00% chance of value below 5.86\n- 90.00% chance of value below 6.32\n\n\n\n### Research Summary\nSummarize research was disabled for this run\n\n\n# RESEARCH\n## Report 1 Research\n### Web search\n### Current status as of December 8, 2026\n\n**Four are clear qualifying departures; Stephen Miller makes the count potentially five.** If the question were judged today, I’d treat the status as **4 certain, 5 if Miller’s transition is counted as leaving both of his listed roles**.\n\n#### Clear departures\n- **Kristi Noem — Homeland Security Secretary:** Trump announced her firing in March; she left the post by March 31. ([spectrumlocalnews.com](https://spectrumlocalnews.com/hi/hawaii/politics/2026/10/22/noem-bondi-gabbard-chavez-deremer-where-are-they-now))\n- **Pam Bondi — Attorney General:** Trump fired her on April 2, 2026. ([thedailybeast.com](https://www.thedailybeast.com/pam-bondi-returns-after-embarrassing-abrupt-exit))\n- **Tulsi Gabbard — Director of National Intelligence:** She announced her resignation, effective June 30, 2026, and left the role in June. ([washingtonpost.com](https://www.washingtonpost.com/national-security/2026/05/22/tulsi-gabbard-resigns-director-national-intelligence/?utm_source=openai))\n- **Susie Wiles — White House Chief of Staff:** She confirmed November 6 was her last day in the role; Stephen Miller succeeded her. ([abcnews.com](https://abcnews.com/Politics/trump-chief-staff-susie-wiles-miller-replace/story?id=137921244&trk=article-ssr-frontend-pulse_little-text-block))\n\n#### Miller: likely fifth, but worth checking against the exact wording\nMiller became chief of staff on November 9. Recent coverage describes him as having **previously served** as deputy chief of staff for policy and homeland security adviser, which suggests he left both offices in the listed role. But the White House’s public announcement focused on his new chief-of-staff appointment, and I found no explicit announcement spelling out his departure from each former title. Given the rule that he must leave both, this is the main counting ambiguity. ([cms.hhs.com](https://cms.hhs.com/wp-content/uploads/2026/11/Hart-Health-Strategies-Inc.-Trump-Administration-Personnel-002-1.pdf?utm_source=openai#page=1))\n\n#### Remaining officials and near-term developments\nI found no qualifying departure announcement for the other ten named officials. **Pete Hegseth is the most salient watch:** Trump has asked allies about possible replacements, but Hegseth’s spokesman said he intends to remain through the end of Trump’s term. That is evidence of discussion, not a departure announcement. ([washingtonpost.com](https://www.washingtonpost.com/national-security/2026/12/02/trump-has-asked-allies-about-who-could-replace-hegseth-pentagon/?commentID=))\n\n**Bottom line:** the clean count is **4 confirmed**, or **5 including Miller**. This is a current-status tally, not a forecast of what may happen during the remaining weeks of 2026.\n\n**Sources:**\n- [1](https://spectrumlocalnews.com/hi/hawaii/politics/2026/10/22/noem-bondi-gabbard-chavez-deremer-where-are-they-now)\n- [2](https://www.thedailybeast.com/pam-bondi-returns-after-embarrassing-abrupt-exit)\n- [3](https://www.washingtonpost.com/national-security/2026/05/22/tulsi-gabbard-resigns-director-national-intelligence/?utm_source=openai)\n- [4](https://abcnews.com/Politics/trump-chief-staff-susie-wiles-miller-replace/story?id=137921244&trk=article-ssr-frontend-pulse_little-text-block)\n- [5](https://cms.hhs.com/wp-content/uploads/2026/11/Hart-Health-Strategies-Inc.-Trump-Administration-Personnel-002-1.pdf?utm_source=openai#page=1)\n- [6](https://www.washingtonpost.com/national-security/2026/12/02/trump-has-asked-allies-about-who-could-replace-hegseth-pentagon/?commentID=)\n\n# FORECASTS\n\n## R1: Forecaster 1 Reasoning\n**Five officials is my forecast.** Based on the supplied reporting, I assign about 14% to four, 63% to five, 19% to six, and 4% to seven or more, with a negligible chance of fewer than four.\n\n- **Time remaining:** About 24 days, until January 1 at 00:00 UTC. A formal departure announcement counts even if the official stays into 2027.\n- **If nothing changes:** Four departures are clear. Five is more likely because reporting describes both of Stephen Miller’s listed jobs as former roles. His promotion alone, however, does not establish that he left both.\n- **If the trend continues:** Extrapolating four or five departures over roughly a year suggests about 0.3 more in the remaining window. That favors no additional departure, with one quite plausible.\n- **Expert and market signals:** The supplied research includes no market odds or expert consensus for this exact roster. Reported discussions about replacing Pete Hegseth make him the clearest candidate for another departure, but those discussions do not themselves qualify.\n- **Surprising low and high:** Four is plausible if Miller retained either role and nobody else qualifies; fewer would require the supplied tally to be wrong. Seven or more most plausibly requires Miller to count and at least two additional officials to qualify, as could happen in a year-end reshuffle.\n\nThe outcome is a whole-number count of officials. The percentiles below interpolate within one-official bins to meet the strictly increasing format.\n\nPercentile 10: 4.21\nPercentile 20: 4.60\nPercentile 40: 4.91\nPercentile 60: 5.23\nPercentile 80: 5.66\nPercentile 90: 6.18\n\n\n## R1: Forecaster 2 Reasoning\nMy modal forecast is **5 officials**, with an expected count of about **5.1**.\n\n- **Time remaining:** Roughly 23 days. An official departure announcement before January 1 at 00:00 UTC counts even if the departure takes effect in 2027.\n- **If nothing changes:** The supplied reporting supports four clear departures: Noem, Bondi, Gabbard, and Wiles. I give Miller about an 85% chance of counting. Reporting describes both of his listed positions as former roles; the key question is whether he actually left both, not whether the White House issued a separate announcement for each.\n- **If the trend continues:** Four to five departures over 2026 imply roughly 0.3 more over the remaining window at the same pace. I estimate about a 23% chance of at least one additional qualifying departure. Hegseth is the clearest candidate, but discussions about replacements do not themselves count.\n- **Expert and market expectations:** The supplied research contains no direct market price or expert consensus on the final count. Trump’s first-term turnover is useful context, but the current tally and short remaining window carry more weight.\n- **Surprise scenarios:** The low outcome is **4** if Miller does not qualify and no one else leaves. A late reshuffle could bring the count to **7 or more**, especially if Miller qualifies and multiple departures are announced together.\n\nI put roughly 12% on 4, 68% on 5, 17% on 6, and 3% on 7 or more. The fractional percentiles interpolate across integer outcome bins; the resolved count is a whole number.\n\nPercentile 10: 4.37\nPercentile 20: 4.62\nPercentile 40: 4.92\nPercentile 60: 5.21\nPercentile 80: 5.50\nPercentile 90: 6.07\n\n\n## R1: Forecaster 3 Reasoning\n**Forecast: 5 officials is the most likely outcome.** I put roughly 12% on 4, 60% on 5, 22% on 6, and 6% on 7 or more, with a negligible chance of fewer than 4.\n\n- **Time remaining:** About 24 days, ending January 1 at 00:00 UTC. A qualifying announcement before the cutoff counts even if the official leaves later.\n- **If nothing changes:** The supplied reporting establishes four departures. I lean toward counting Stephen Miller as the fifth because reporting describes both former roles in the past tense. His promotion alone does not establish that he left both, but an explicit announcement is not required if he actually did.\n- **If the trend continues:** The 2026 pace points to roughly one-third of an additional departure in the remaining window, making zero more likely than one. The Brookings figures cover a broader set of roles and are less informative this close to the deadline.\n- **Expert and market signals:** No direct market forecast or expert consensus is supplied. Reporting about possible replacements makes Hegseth the clearest candidate for a late departure, but it does not establish that a decision has been made.\n- **Surprising low or high:** Four is plausible if Miller retained either role and no one else qualifies. Seven or more would most likely require a cluster of late announcements, not just a Hegseth departure.\n\nThe fractional percentiles interpolate across whole-official outcomes to satisfy the strictly increasing format.\n\nPercentile 10: 4.33\nPercentile 20: 4.63\nPercentile 40: 4.97\nPercentile 60: 5.30\nPercentile 80: 5.86\nPercentile 90: 6.32\n\n\n\n# METHOD\n3 independent chains of forecaster (openrouter/openai/gpt-6.2-sol) → critic (openrouter/anthropic/claude-sonnet-5.5) → revision; final = median across chains, then calibration guard-rails.\n\nCalibration applied to the final forecast:\n- No adjustment needed.\n- Fallback mode: critic step skipped after repeated pipeline failures.",
+  "submitted": false,
+  "dry_run": true,
+  "cost_usd": 0.18264,
+  "seconds": 104.6
+}
