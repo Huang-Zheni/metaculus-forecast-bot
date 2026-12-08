@@ -123,7 +123,7 @@ class DebateBot(FallTemplateBot2026):
         if settings.research_native_search:
             extra["extra_body"] = {
                 "plugins": [{"id": "web", "engine": "native"}],
-                "web_search_options": {"search_context_size": "high"},
+                "web_search_options": {"search_context_size": settings.search_context_size},
             }
         return GeneralLlm(
             model=settings.research_model, temperature=0.3, timeout=settings.llm_timeout_s,

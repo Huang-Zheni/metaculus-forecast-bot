@@ -60,11 +60,12 @@ GitHub 的內建排程（cron）對這個 repo 一直沒有觸發，所以改用
 
 | 變數 | 預設 | 說明 |
 |---|---|---|
-| `SEASONAL_TOURNAMENT` | `fall-futureeval-2026,spring-futureeval-2027` | 季賽 slug，逗號分隔。**春季賽 slug 是依命名規則猜的**，官方公告後請確認並改成正確值 |
+| `SEASONAL_TOURNAMENT` | `fall-futureeval-2026,spring-futureeval-2027,spring-aib-2027` | 季賽 slug，逗號分隔。**春季賽 slug 是依命名規則猜的**，官方公告後請確認並改成正確值 |
 | `FORECASTER_MODEL` | `openrouter/openai/gpt-6.2-sol` | 預測者 |
 | `CRITIC_MODEL` | `openrouter/anthropic/claude-sonnet-5.5` | 批評者 |
 | `PARSER_MODEL` | `openrouter/anthropic/claude-haiku-5.5` | 解析答案用 |
-| `RESEARCH_MODEL` | `openrouter/perplexity/sonar-pro` | LLM 網路搜尋；`none` 關閉 |
+| `RESEARCH_MODEL` | `openrouter/openai/gpt-6-luna` | 搜尋用模型（搭配 OpenAI 內建網路搜尋）；`none` 關閉 |
+| `RESEARCH_NATIVE_SEARCH` | `true` | 使用 OpenAI 內建網路搜尋 |
 | `N_CHAINS` | `3` | 每題幾條辯論鏈（成本大約等比例） |
 | `MAX_RUN_COST_USD` | `15` | 單次執行費用上限 |
 

@@ -38,7 +38,8 @@ class Settings:
     # SEASONAL_TOURNAMENT (e.g. "spring-futureeval-2027") — no code change needed.
     seasonal_tournament: str = field(
         default_factory=lambda: _env(
-            "SEASONAL_TOURNAMENT", "fall-futureeval-2026,spring-futureeval-2027"
+            "SEASONAL_TOURNAMENT",
+            "fall-futureeval-2026,spring-futureeval-2027,spring-aib-2027",
         )
     )
     # "minibench" always points at the currently active MiniBench round.
@@ -65,13 +66,17 @@ class Settings:
     )
     # LLM-based web research in addition to AskNews. "none" disables it.
     research_model: str = field(
-        default_factory=lambda: _env("RESEARCH_MODEL", "openrouter/perplexity/sonar-pro")
+        default_factory=lambda: _env("RESEARCH_MODEL", "openrouter/openai/gpt-6-luna")
     )
     # Use the provider's built-in web search (OpenRouter web plugin, engine "native").
     # Official FutureEval survey: OpenAI web search correlated positively with score.
+    # 2026-12-08 comparison on 10 practice questions: gpt-6-luna + native search
+    # (~$0.044/question) found the same key facts as gpt-6.2-sol (~$0.12) and more
+    # concrete benchmarks than Perplexity sonar-pro (~$0.012).
     research_native_search: bool = field(
-        default_factory=lambda: _env_bool("RESEARCH_NATIVE_SEARCH", False)
+        default_factory=lambda: _env_bool("RESEARCH_NATIVE_SEARCH", True)
     )
+    search_context_size: str = field(default_factory=lambda: _env("SEARCH_CONTEXT", "high"))
     llm_timeout_s: int = field(default_factory=lambda: _env_int("LLM_TIMEOUT_S", 180))
     # Cap on output tokens per call (incl. reasoning). Without a cap, OpenRouter
     # reserves credit for the model's max (65k tokens) on every call.
