@@ -1,0 +1,327 @@
+{
+ "fetch": [
+  {
+   "slug": "market-pulse-27q1",
+   "offset": 0,
+   "http": 400,
+   "body": "{\"tournaments\":[\"Tournament with slug `market-pulse-27q1` does not exist\"]}"
+  },
+  {
+   "slug": "market-pulse-26q4",
+   "offset": 0,
+   "http": 200,
+   "raw": 9,
+   "kept": 9
+  },
+  {
+   "slug": "market-pulse-26q4",
+   "offset": 9,
+   "http": 200,
+   "raw": 0,
+   "kept": 9
+  },
+  {
+   "detail": 46015,
+   "http": 200
+  },
+  {
+   "detail": 46014,
+   "http": 200
+  },
+  {
+   "detail": 46013,
+   "http": 200
+  },
+  {
+   "detail": 46012,
+   "http": 200
+  },
+  {
+   "detail": 46011,
+   "http": 200
+  },
+  {
+   "detail": 46010,
+   "http": 200
+  },
+  {
+   "detail": 46008,
+   "http": 200
+  },
+  {
+   "detail": 46007,
+   "http": 200
+  }
+ ],
+ "posts": [
+  {
+   "id": 46015,
+   "title": "What will be the maximum intraday value of the VIX over these biweekly periods i",
+   "status": "open",
+   "kind": "vixmax",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "closed",
+    "resolved",
+    "upcoming"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": 46014,
+   "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of",
+   "status": "open",
+   "kind": "other",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "closed",
+    "resolved",
+    "upcoming"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": 46013,
+   "title": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly ",
+   "status": "open",
+   "kind": "other",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "closed",
+    "resolved",
+    "upcoming"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": 46012,
+   "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly peri",
+   "status": "open",
+   "kind": "other",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "closed",
+    "resolved",
+    "upcoming"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": 46011,
+   "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in t",
+   "status": "open",
+   "kind": "other",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "closed",
+    "resolved",
+    "upcoming"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": 46010,
+   "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spre",
+   "status": "open",
+   "kind": "other",
+   "n_sub": 7,
+   "group_rc_len": 0,
+   "sub_status": [
+    "closed",
+    "resolved",
+    "upcoming"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": 46009,
+   "title": "The Market Pulse Challenge 26Q4 is Live!",
+   "status": "approved",
+   "kind": "other",
+   "n_sub": 0,
+   "group_rc_len": 0,
+   "sub_status": [],
+   "keys": [],
+   "sub0_rc_len": 0,
+   "resolutions": []
+  },
+  {
+   "id": 46008,
+   "title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these b",
+   "status": "open",
+   "kind": "other",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "closed",
+    "resolved",
+    "upcoming"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": 46007,
+   "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in th",
+   "status": "open",
+   "kind": "other",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "closed",
+    "resolved",
+    "upcoming"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ ]
+}

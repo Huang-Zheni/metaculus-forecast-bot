@@ -56,7 +56,7 @@
      "decision": "first forecast",
      "p10_p50_p90": [
       -15.0,
-      1.7622768206652961,
+      1.7622775571820206,
       15.0
      ],
      "info": {
@@ -144,7 +144,7 @@
      "decision": "first forecast",
      "p10_p50_p90": [
       18.439556725042994,
-      21.12941827812233,
+      21.129418277456065,
       26.664382884885978
      ],
      "info": {
@@ -177,28 +177,28 @@
    "subs": [],
    "llm": {
     "reason": "2 sub-question(s) never forecast",
-    "cost": 0.2402,
+    "cost": 0.1501,
     "percentiles": {
      "46248": {
-      "0.05": 129.97500000000002,
-      "0.1": 129.98250000000002,
-      "0.25": 129.994,
+      "0.05": 129.9885,
+      "0.1": 129.994,
+      "0.25": 129.997,
       "0.5": 130.0,
-      "0.75": 130.006,
-      "0.9": 130.01749999999998,
-      "0.95": 130.02499999999998
+      "0.75": 130.003,
+      "0.9": 130.006,
+      "0.95": 130.0115
      },
      "46249": {
       "0.05": 71.4975,
-      "0.1": 71.49825,
-      "0.25": 71.4994,
+      "0.1": 71.4985,
+      "0.25": 71.49924999999999,
       "0.5": 71.5,
-      "0.75": 71.5006,
-      "0.9": 71.50175,
+      "0.75": 71.50075000000001,
+      "0.9": 71.5015,
       "0.95": 71.5025
      }
     },
-    "reasoning": "The supplied NVIDIA earnings release fixes both outcomes. Its Q4 FY2027 revenue outlook of $130.0 billion ±3% has a midpoint of **$130 billion** after rounding. Its GAAP gross margin outlook of 71.0%–72.0% has a midpoint of **71.5%**.\n\nBoth forecasts use the same Outlook section. The guidance ranges describe uncertainty about Q4 results, not about the published midpoints that resolve these questions. The percentiles are therefore tightly spaced around those midpoints.\n\n{\n  \"46248\": {\"0.05\": 129.99, \"0.1\": 129.995, \"0.25\": 129.998, \"0.5\": 130.0, \"0.75\": 130.002, \"0.9\": 130.005, \"0.95\": 130.01},\n  \"46249\": {\"0.05\": 71.499, \"0.1\": 71.4995, \"0.25\": 71.4998, \"0.5\": 71.5, \"0.75\": 71.5002, \"0.9\": 71.5005, \"0.95\": 71.501}\n}"
+    "reasoning": "**Revenue (46248):** The supplied release reports Q4 FY2027 guidance of $130.0 billion ±3%. The midpoint is $130.0 billion, which resolves to **$130 billion**. The ±3% describes the guidance range, not uncertainty about its midpoint.\n\n**GAAP gross margin (46249):** The midpoint of the reported 71.0%–72.0% range is **71.5%**, already at the required precision.\n\nBoth figures come from the same Outlook section. Neither depends on actual Q4 results or historical earnings surprises. The narrow percentile spreads reflect the strict-increase requirement, not meaningful uncertainty about the published midpoints.\n\n{\n  \"46248\": {\"0.05\": 129.997, \"0.1\": 129.998, \"0.25\": 129.999, \"0.5\": 130.0, \"0.75\": 130.001, \"0.9\": 130.002, \"0.95\": 130.003},\n  \"46249\": {\"0.05\": 71.497, \"0.1\": 71.498, \"0.25\": 71.499, \"0.5\": 71.5, \"0.75\": 71.501, \"0.9\": 71.502, \"0.95\": 71.503}\n}"
    }
   }
  ]
