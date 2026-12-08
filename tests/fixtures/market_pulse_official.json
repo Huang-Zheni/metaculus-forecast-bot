@@ -1,0 +1,295 @@
+{
+ "_note": "Official Market Pulse 26Q4 resolutions as shown on metaculus.com (2026-12-08). Used to check that realized.py reproduces them.",
+ "cases": [
+  {
+   "post": 46007,
+   "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "official": 14.98,
+   "q": {
+    "id": 46200,
+    "label": "Oct 12 - Oct 23",
+    "open_time": "2026-10-07T17:00:00Z"
+   }
+  },
+  {
+   "post": 46007,
+   "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "official": -8.68,
+   "q": {
+    "id": 46201,
+    "label": "Oct 26 - Nov 6",
+    "open_time": "2026-10-19T17:00:00Z"
+   }
+  },
+  {
+   "post": 46007,
+   "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "official": -1.23,
+   "q": {
+    "id": 46202,
+    "label": "Nov 9 - Nov 20",
+    "open_time": "2026-11-02T17:00:00Z"
+   }
+  },
+  {
+   "post": 46007,
+   "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "official": -6.32,
+   "q": {
+    "id": 46203,
+    "label": "Nov 23 - Dec 4",
+    "open_time": "2026-11-16T17:00:00Z"
+   }
+  },
+  {
+   "post": 46008,
+   "title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "official": -2.398,
+   "q": {
+    "id": 46206,
+    "label": "Oct 12 - Oct 23",
+    "open_time": "2026-10-07T17:00:00Z"
+   }
+  },
+  {
+   "post": 46008,
+   "title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "official": 5.037,
+   "q": {
+    "id": 46207,
+    "label": "Oct 26 - Nov 6",
+    "open_time": "2026-10-19T17:00:00Z"
+   }
+  },
+  {
+   "post": 46008,
+   "title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "official": -7.421,
+   "q": {
+    "id": 46208,
+    "label": "Nov 9 - Nov 20",
+    "open_time": "2026-11-02T17:00:00Z"
+   }
+  },
+  {
+   "post": 46008,
+   "title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "official": 2.285,
+   "q": {
+    "id": 46209,
+    "label": "Nov 23 - Dec 4",
+    "open_time": "2026-11-16T17:00:00Z"
+   }
+  },
+  {
+   "post": 46011,
+   "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "official": -3.856,
+   "q": {
+    "id": 46218,
+    "label": "Oct 12 - Oct 23",
+    "open_time": "2026-10-07T17:00:00Z"
+   }
+  },
+  {
+   "post": 46011,
+   "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "official": -3.615,
+   "q": {
+    "id": 46219,
+    "label": "Oct 26 - Nov 6",
+    "open_time": "2026-10-19T17:00:00Z"
+   }
+  },
+  {
+   "post": 46011,
+   "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "official": -0.923,
+   "q": {
+    "id": 46220,
+    "label": "Nov 9 - Nov 20",
+    "open_time": "2026-11-02T17:00:00Z"
+   }
+  },
+  {
+   "post": 46011,
+   "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "official": 1.873,
+   "q": {
+    "id": 46221,
+    "label": "Nov 23 - Dec 4",
+    "open_time": "2026-11-16T17:00:00Z"
+   }
+  },
+  {
+   "post": 46012,
+   "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026?",
+   "official": -11.28,
+   "q": {
+    "id": 46224,
+    "label": "Oct 12 - Oct 23",
+    "open_time": "2026-10-07T17:00:00Z"
+   }
+  },
+  {
+   "post": 46012,
+   "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026?",
+   "official": -9.99,
+   "q": {
+    "id": 46225,
+    "label": "Oct 26 - Nov 6",
+    "open_time": "2026-10-19T17:00:00Z"
+   }
+  },
+  {
+   "post": 46012,
+   "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026?",
+   "official": 9.79,
+   "q": {
+    "id": 46227,
+    "label": "Nov 23 - Dec 4",
+    "open_time": "2026-11-16T17:00:00Z"
+   }
+  },
+  {
+   "post": 46013,
+   "title": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly periods of Q4 2026?",
+   "official": -6.02,
+   "q": {
+    "id": 46230,
+    "label": "Oct 12 - Oct 23",
+    "open_time": "2026-10-07T17:00:00Z"
+   }
+  },
+  {
+   "post": 46013,
+   "title": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly periods of Q4 2026?",
+   "official": -12.69,
+   "q": {
+    "id": 46231,
+    "label": "Oct 26 - Nov 6",
+    "open_time": "2026-10-19T17:00:00Z"
+   }
+  },
+  {
+   "post": 46014,
+   "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of Q4 2026?",
+   "official": 5.0,
+   "q": {
+    "id": 46236,
+    "label": "Oct 12 - Oct 23",
+    "open_time": "2026-10-07T17:00:00Z"
+   }
+  },
+  {
+   "post": 46014,
+   "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of Q4 2026?",
+   "official": 4.86,
+   "q": {
+    "id": 46237,
+    "label": "Oct 26 - Nov 6",
+    "open_time": "2026-10-19T17:00:00Z"
+   }
+  },
+  {
+   "post": 46014,
+   "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of Q4 2026?",
+   "official": 4.92,
+   "q": {
+    "id": 46238,
+    "label": "Nov 9 - Nov 20",
+    "open_time": "2026-11-02T17:00:00Z"
+   }
+  },
+  {
+   "post": 46014,
+   "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of Q4 2026?",
+   "official": 5.01,
+   "q": {
+    "id": 46239,
+    "label": "Nov 23 - Dec 4",
+    "open_time": "2026-11-16T17:00:00Z"
+   }
+  },
+  {
+   "post": 46010,
+   "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026?",
+   "official": 3.38,
+   "q": {
+    "id": 46212,
+    "label": "Oct 12 - Oct 23",
+    "open_time": "2026-10-07T17:00:00Z"
+   }
+  },
+  {
+   "post": 46010,
+   "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026?",
+   "official": 3.42,
+   "q": {
+    "id": 46213,
+    "label": "Oct 26 - Nov 6",
+    "open_time": "2026-10-19T17:00:00Z"
+   }
+  },
+  {
+   "post": 46010,
+   "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026?",
+   "official": 3.76,
+   "q": {
+    "id": 46709,
+    "label": "Nov 9-20 (wider range)",
+    "open_time": "2026-11-02T17:00:00Z"
+   }
+  },
+  {
+   "post": 46010,
+   "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026?",
+   "official": 3.55,
+   "q": {
+    "id": 46215,
+    "label": "Nov 23 - Dec 4",
+    "open_time": "2026-11-16T17:00:00Z"
+   }
+  },
+  {
+   "post": 46015,
+   "title": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026?",
+   "official": 22.31,
+   "q": {
+    "id": 46242,
+    "label": "Oct 12 - Oct 23",
+    "open_time": "2026-10-07T17:00:00Z"
+   }
+  },
+  {
+   "post": 46015,
+   "title": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026?",
+   "official": 28.36,
+   "q": {
+    "id": 46243,
+    "label": "Oct 26 - Nov 6",
+    "open_time": "2026-10-19T17:00:00Z"
+   }
+  },
+  {
+   "post": 46015,
+   "title": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026?",
+   "official": 40.03,
+   "q": {
+    "id": 46244,
+    "label": "Nov 9 - Nov 20",
+    "open_time": "2026-11-02T17:00:00Z"
+   }
+  },
+  {
+   "post": 46015,
+   "title": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026?",
+   "official": 35.08,
+   "q": {
+    "id": 46245,
+    "label": "Nov 23 - Dec 4",
+    "open_time": "2026-11-16T17:00:00Z"
+   }
+  }
+ ]
+}

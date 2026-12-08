@@ -1,0 +1,120 @@
+name: Market Pulse
+
+# Separate from the main forecast workflows (own concurrency group, own state
+# file state/market_pulse.json, own logs under logs/market_pulse/ on bot-logs).
+#
+#   push to feature/market-pulse → offline tests + backtest on resolved 26Q3/26Q4
+#                                  questions + dry runs (NOTHING is submitted)
+#   Run workflow, mode=loop      → live: every 30 min for ~5.5 h, then hands over to
+#                                  the next run (unless variable MP_ENABLED=false).
+#   Run workflow, mode=once / dry_run / backtest → single run for testing.
+# Stop: set variable MP_ENABLED=false and cancel the running loop.
+
+on:
+  push:
+    branches: [feature/market-pulse]
+    paths: ["market_pulse/**", "run_market_pulse.py", "tests/test_market_pulse.py",
+            "tests/fixtures/market_pulse_*.json", ".github/workflows/market_pulse.yaml"]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "loop (live, self-chaining) | once (live, one run) | dry_run | backtest"
+        default: dry_run
+        type: choice
+        options: [dry_run, backtest, once, loop]
+      tournaments:
+        description: "slugs, comma-separated (empty = MP_TOURNAMENTS variable / default)"
+        required: false
+        default: ""
+
+concurrency:
+  group: market-pulse-${{ github.event_name == 'push' && 'check' || 'live' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # save logs/state to bot-logs
+  actions: write    # chain the next loop run
+
+env:
+  METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+  OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+  FORECASTER_MODEL: ${{ vars.FORECASTER_MODEL }}
+  RESEARCH_MODEL: ${{ vars.RESEARCH_MODEL }}
+  MP_TOURNAMENTS: ${{ inputs.tournaments || vars.MP_TOURNAMENTS }}
+  MP_LLM_ENABLED: ${{ vars.MP_LLM_ENABLED }}
+  MP_MAX_RUN_COST_USD: ${{ vars.MP_MAX_RUN_COST_USD }}
+  MP_EARNINGS_DATES: ${{ vars.MP_EARNINGS_DATES }}
+  MP_CP_BLEND: ${{ vars.MP_CP_BLEND }}
+
+jobs:
+  check:
+    if: github.event_name == 'push' || inputs.mode == 'dry_run' || inputs.mode == 'backtest'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      MP_STATE_PATH: /tmp/mp_state.json   # checks never touch the live state
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: astral-sh/setup-uv@v10.3.0
+        with: { version: "0.13.1", enable-cache: true }
+      - run: uv sync --locked
+      - name: Offline tests
+        run: uv run pytest -q tests
+      - name: Check resolution conventions against official 26Q4 results
+        if: github.event_name == 'push' || inputs.mode == 'backtest'
+        run: uv run python run_market_pulse.py --verify-resolutions
+      - name: Backtest on resolved questions (real market data)
+        if: github.event_name == 'push' || inputs.mode == 'backtest'
+        run: uv run python run_market_pulse.py --backtest --tune --tournament "${{ inputs.tournaments || 'market-pulse-26q4,market-pulse-26q3,market-pulse-26q2' }}"
+      - name: Dry run — replay 26Q4 groups as of Thu 2026-12-03 (real data up to then)
+        if: github.event_name == 'push'
+        env: { MP_MAX_RUN_COST_USD: "0.5" }
+        run: uv run python run_market_pulse.py --dry-run --fixture tests/fixtures/market_pulse_26q4.json --now 2026-12-03T12:00:00Z
+      - name: Dry run — replay Sunday evening before spot (final-window update)
+        if: github.event_name == 'push'
+        env: { MP_LLM_ENABLED: "false" }
+        run: uv run python run_market_pulse.py --dry-run --fixture tests/fixtures/market_pulse_26q4.json --now 2026-12-06T23:30:00Z
+      - name: Dry run — live tournaments now
+        if: github.event_name == 'push' || inputs.mode == 'dry_run'
+        run: uv run python run_market_pulse.py --dry-run --tournament "${{ inputs.tournaments || 'auto' }}"
+      - name: Save logs to bot-logs
+        if: always()
+        run: .github/scripts/save_logs.sh || true
+
+  live:
+    if: github.event_name == 'workflow_dispatch' && (inputs.mode == 'loop' || inputs.mode == 'once') && vars.MP_ENABLED != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: astral-sh/setup-uv@v10.3.0
+        with: { version: "0.13.1", enable-cache: true }
+      - run: uv sync --locked
+      - name: Run Market Pulse (every 30 min for ~5.5 h in loop mode)
+        run: |
+          restore() {
+            mkdir -p state
+            if git fetch -q --depth 1 origin bot-logs 2>/dev/null; then
+              git show FETCH_HEAD:state/market_pulse.json > state/market_pulse.json 2>/dev/null || rm -f state/market_pulse.json
+            fi
+          }
+          end=$(( $(date +%s) + 330*60 ))
+          while :; do
+            restore
+            timeout 25m uv run python run_market_pulse.py || echo "::warning::Market Pulse run reported a problem (see summary)"
+            .github/scripts/save_logs.sh || true
+            [ "${{ inputs.mode }}" = "loop" ] || break
+            now=$(date +%s)
+            [ "$now" -lt "$end" ] || break
+            # next :05 / :35 mark
+            sleep $(( (1800 - (now - 300) % 1800) ))
+          done
+      - name: Start the next loop run
+        if: always() && inputs.mode == 'loop' && vars.MP_ENABLED != 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run market_pulse.yaml --ref "${{ github.ref_name }}" -f mode=loop -f tournaments="${{ inputs.tournaments }}"
