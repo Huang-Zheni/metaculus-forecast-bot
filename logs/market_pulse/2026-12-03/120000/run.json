@@ -56,7 +56,7 @@
      "decision": "first forecast",
      "p10_p50_p90": [
       -15.0,
-      1.7622757716450053,
+      1.762277306482076,
       15.0
      ],
      "info": {
@@ -177,28 +177,28 @@
    "subs": [],
    "llm": {
     "reason": "2 sub-question(s) never forecast",
-    "cost": 0.2152,
+    "cost": 0.106,
     "percentiles": {
      "46248": {
-      "0.05": 129.95999999999998,
-      "0.1": 129.975,
-      "0.25": 129.99,
+      "0.05": 129.97500000000002,
+      "0.1": 129.98250000000002,
+      "0.25": 129.994,
       "0.5": 130.0,
-      "0.75": 130.01,
-      "0.9": 130.025,
-      "0.95": 130.04000000000002
+      "0.75": 130.006,
+      "0.9": 130.01749999999998,
+      "0.95": 130.02499999999998
      },
      "46249": {
-      "0.05": 71.49600000000001,
-      "0.1": 71.4975,
-      "0.25": 71.499,
+      "0.05": 71.4975,
+      "0.1": 71.49825,
+      "0.25": 71.4994,
       "0.5": 71.5,
-      "0.75": 71.501,
-      "0.9": 71.5025,
-      "0.95": 71.50399999999999
+      "0.75": 71.5006,
+      "0.9": 71.50175,
+      "0.95": 71.5025
      }
     },
-    "reasoning": "**Revenue (46248): $130 billion.** The reported Outlook gives $130.0 billion ±3%. The resolution uses the midpoint, not the endpoints, so it rounds to $130 billion.\n\n**GAAP gross margin (46249): 71.5%.** The reported Outlook range is 71.0%–72.0%, whose midpoint is 71.5% to the nearest tenth of a percent.\n\nBoth values come from the same published Outlook for Q4 FY2027. The narrow percentile spreads reflect residual source or interpretation risk, not uncertainty about NVIDIA’s actual Q4 results.\n\n{\n  \"46248\": {\"0.05\": 129.95, \"0.1\": 129.97, \"0.25\": 129.99, \"0.5\": 130.0, \"0.75\": 130.01, \"0.9\": 130.03, \"0.95\": 130.05},\n  \"46249\": {\"0.05\": 71.495, \"0.1\": 71.497, \"0.25\": 71.499, \"0.5\": 71.5, \"0.75\": 71.501, \"0.9\": 71.503, \"0.95\": 71.505}\n}"
+    "reasoning": "- **46248 — Revenue:** The reported Q4 FY2027 outlook is $130.0 billion ±3%. Its midpoint rounds to **$130 billion**. The ±3% describes NVIDIA’s guidance range, not uncertainty about the midpoint.\n- **46249 — GAAP gross margin:** The reported guidance range is 71.0%–72.0%, giving a midpoint of **71.5%** to the nearest tenth of a percent.\n\nBoth values come from the same Outlook section, so neither depends on future Q4 results. The small spreads below approximate point masses while keeping the percentiles strictly increasing.\n\n{\n  \"46248\": {\"0.05\": 129.96, \"0.1\": 129.97, \"0.25\": 129.99, \"0.5\": 130.0, \"0.75\": 130.01, \"0.9\": 130.03, \"0.95\": 130.04},\n  \"46249\": {\"0.05\": 71.496, \"0.1\": 71.497, \"0.25\": 71.499, \"0.5\": 71.5, \"0.75\": 71.501, \"0.9\": 71.503, \"0.95\": 71.504}\n}"
    }
   }
  ]
