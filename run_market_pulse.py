@@ -49,7 +49,11 @@ def _write_fetch_debug(api, posts: list[dict], now: datetime) -> None:
                              "sub_status": sorted({q.get("status") for q in g.get("questions") or []} - {None}),
                              "keys": sorted(g.keys())[:20],
                              "sub0_rc_len": len(((g.get("questions") or [{}])[0]).get("resolution_criteria") or ""),
-                             "resolutions": [q.get("resolution") for q in g.get("questions") or []]})
+                             "resolutions": [q.get("resolution") for q in g.get("questions") or []],
+                             # can the bot account see the Community Prediction? (needed for MP_CP_BLEND_*)
+                             "cp_visible": [bool((((q.get("aggregations") or {}).get("recency_weighted") or {})
+                                                  .get("latest") or {}).get("forecast_values"))
+                                            for q in g.get("questions") or []]})
     d = Path("logs/market_pulse/fetch") / now.strftime("%Y-%m-%d_%H%M%S")
     d.mkdir(parents=True, exist_ok=True)
     (d / "fetch.json").write_text(json.dumps(out, indent=1, default=str))

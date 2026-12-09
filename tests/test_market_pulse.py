@@ -298,3 +298,22 @@ def test_cp_rebuild_and_blend_scores():
     # median of the rebuilt CP sits where the quartile says (−25 + 0.481·50 ≈ −0.95)
     assert abs(mcdf.cdf_quantiles(c, g, (0.5,))[0] - (-0.95)) < 0.3
     assert cp_cdf([0.0, 0.0, 0.279], g) is not None  # degenerate quartiles at a bound
+
+
+def test_cp_blend_only_for_spreads(cfg):
+    from market_pulse.runner import model_cdf
+    import copy
+    spec = build_spec(_post(46007))
+    q = copy.deepcopy(_q(_post(46007), 46204))
+    g = mcdf.Grid.from_question(q)
+    shifted = mcdf.to_metaculus_cdf(mcdf.kde_cdf(np.random.default_rng(3).normal(15, 1, 4000), g.points()), g)
+    pure, _, sig0 = model_cdf(FakeMD(), spec, q, cfg, {})
+    q["aggregations"] = {"recency_weighted": {"latest": {"forecast_values": shifted}}}
+    mixed, info, sig1 = model_cdf(FakeMD(), spec, q, cfg, {})
+    assert info["cp_blend"] == 0.3 and sig1 != sig0  # new CP → counts as changed input
+    assert mcdf.cdf_quantiles(mixed, g, (0.5,))[0] > mcdf.cdf_quantiles(pure, g, (0.5,))[0]
+    lspec = build_spec(_post(46014))
+    lq = copy.deepcopy(_q(_post(46014), 46240))
+    lq["aggregations"] = q["aggregations"]
+    _, linfo, _ = model_cdf(FakeMD(), lspec, lq, cfg, {})
+    assert "cp_blend" not in linfo

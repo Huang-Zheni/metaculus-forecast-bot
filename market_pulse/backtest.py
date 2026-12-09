@@ -119,7 +119,7 @@ def _backtest_one(post: dict, spec, q: dict, cfg: MPSettings, md_full: MarketDat
         return {"post": post["id"], "qid": q["id"], "label": q.get("label"), "kind": spec.kind, "error": msg[:200]}
 
     res = q.get("resolution")
-    if res in ("annulled", "ambiguous"):
+    if res in ("annulled", "ambiguous") or "annulled" in str(q.get("label", "")).lower():
         return None
     source = "official"
     if res in (None, ""):
@@ -138,7 +138,9 @@ def _backtest_one(post: dict, spec, q: dict, cfg: MPSettings, md_full: MarketDat
         return None
     md = md_full.at(st - timedelta(minutes=30))
     try:
-        cdf, info, _ = model_cdf(md, spec, q, cfg, earnings={})
+        # pure model: drop any aggregations (no look-ahead CP); CP blends are scored separately below
+        q_model = {k: v for k, v in q.items() if k != "aggregations"}
+        cdf, info, _ = model_cdf(md, spec, q_model, cfg, earnings={})
     except Exception as e:  # noqa: BLE001
         return err(repr(e))
     g = Grid.from_question(q)

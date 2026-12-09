@@ -51,12 +51,14 @@ def model_cdf(md: MarketData, spec, q: dict, cfg: MPSettings, earnings) -> tuple
     out = run_model(md, spec, sub, cfg, earnings)
     grid = Grid.from_question(q)
     raw = kde_cdf(out.samples, grid.points(), out.weights, log_space=out.log_space)
-    if cfg.cp_blend > 0:
-        cp = _cp_cdf(q)
-        if cp and len(cp) == grid.size:
-            raw = (1 - cfg.cp_blend) * raw + cfg.cp_blend * np.asarray(cp)
-            out.info["cp_blend"] = cfg.cp_blend
-    return to_metaculus_cdf(raw, grid), out.info, out.signature
+    w = cfg.cp_blend_for(spec.kind)
+    cp = _cp_cdf(q) if w > 0 else None
+    sig = out.signature
+    if cp and len(cp) == grid.size:
+        raw = (1 - w) * raw + w * np.asarray(cp, float)
+        out.info["cp_blend"] = w
+        sig += f"|cp:{np.round(np.interp([0.25, 0.5, 0.75], cp, grid.points()), 3).tolist()}"
+    return to_metaculus_cdf(raw, grid), out.info, sig
 
 
 def llm_cdf(q: dict, pct: dict[float, float]) -> list[float]:
