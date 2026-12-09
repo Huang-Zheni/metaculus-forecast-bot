@@ -287,3 +287,14 @@ def test_active_tournament_fallback(monkeypatch):
     api = MetaculusAPI(token="x")
     monkeypatch.setattr(api, "_req", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("offline")))
     assert api.active_tournaments(datetime(2026, 12, 8, tzinfo=timezone.utc)) == ["market-pulse-26q4", "market-pulse-27q1"]
+
+
+def test_cp_rebuild_and_blend_scores():
+    from market_pulse.backtest import cp_cdf
+    q = _q(_post(46007), 46203)
+    g = mcdf.Grid.from_question(q)
+    c = cp_cdf([0.363, 0.481, 0.599], g)
+    validate_numeric_cdf(c, g.size, True, True)
+    # median of the rebuilt CP sits where the quartile says (−25 + 0.481·50 ≈ −0.95)
+    assert abs(mcdf.cdf_quantiles(c, g, (0.5,))[0] - (-0.95)) < 0.3
+    assert cp_cdf([0.0, 0.0, 0.279], g) is not None  # degenerate quartiles at a bound

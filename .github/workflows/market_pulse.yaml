@@ -13,7 +13,7 @@ name: Market Pulse
 
 on:
   push:
-    branches: [feature/market-pulse]
+    branches: [feature/market-pulse, feature/mp-optimize]
     paths: ["market_pulse/**", "run_market_pulse.py", "tests/test_market_pulse.py",
             "tests/fixtures/market_pulse_*.json", ".github/workflows/market_pulse.yaml"]
   workflow_dispatch:
@@ -68,7 +68,7 @@ jobs:
         run: uv run python run_market_pulse.py --verify-resolutions
       - name: Backtest on resolved questions (real market data)
         if: github.event_name == 'push' || inputs.mode == 'backtest'
-        run: uv run python run_market_pulse.py --backtest --tune --tournament "${{ inputs.tournaments || 'market-pulse-26q4,market-pulse-26q3,market-pulse-26q2' }}"
+        run: uv run python run_market_pulse.py --backtest --tune --tournament "${{ inputs.tournaments || 'market-pulse-25q2,market-pulse-25q3,market-pulse-25q4,market-pulse-26q1,market-pulse-26q2,market-pulse-26q3,market-pulse-26q4' }}"
       - name: Dry run — replay 26Q4 groups as of Thu 2026-12-03 (real data up to then)
         if: github.event_name == 'push'
         env: { MP_MAX_RUN_COST_USD: "0.5" }
