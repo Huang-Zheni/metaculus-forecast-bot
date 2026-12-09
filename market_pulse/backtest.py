@@ -103,49 +103,66 @@ def backtest(posts: list[dict], cfg: MPSettings, md_full: MarketData | None = No
         if not spec.is_market:
             continue
         for q in (post.get("group_of_questions") or {}).get("questions") or []:
-            res = q.get("resolution")
-            if res in ("annulled", "ambiguous"):
+            if q.get("type") not in ("numeric", "discrete") or not q.get("scaling"):
                 continue
-            source = "official"
-            if res in (None, ""):
-                # bot accounts don't see resolutions: compute from the data
-                if q.get("status") not in ("resolved", "closed"):
-                    continue
-                try:
-                    v = realized_value(md_full, spec, spec.subs[q["id"]])
-                except Exception as e:  # noqa: BLE001
-                    rows.append({"post": post["id"], "qid": q["id"], "label": q.get("label"), "kind": spec.kind, "error": f"realized: {e!r}"[:200]})
-                    continue
-                if v is None:
-                    continue
-                res, source = as_resolution(v, q), "computed"
-            st = spot_time(q)
-            if st is None:
-                continue
-            md = md_full.at(st - timedelta(minutes=30))
             try:
-                cdf, info, _ = model_cdf(md, spec, q, cfg, earnings={})
-            except Exception as e:  # noqa: BLE001
-                rows.append({"post": post["id"], "qid": q["id"], "label": q.get("label"), "kind": spec.kind, "error": repr(e)[:200]})
-                continue
-            g = Grid.from_question(q)
-            u = pit(cdf, g, res)
-            q10, q50, q90 = cdf_quantiles(cdf, g)
-            extra = {}
-            cpq = cps.get(str(q["id"]))
-            ccdf = cp_cdf(cpq, g) if cpq else None
-            if ccdf:
-                extra["cp_score"] = round(log_score_at(ccdf, g, res), 2)
-                for w in BLENDS:
-                    mix = [(1 - w) * a + w * b for a, b in zip(cdf, ccdf)]
-                    extra[f"blend{w}"] = round(log_score_at(mix, g, res), 2)
-            rows.append({**extra, "tourn": tournament_of(post),
-                "post": post["id"], "qid": q["id"], "label": q.get("label"), "kind": spec.kind,
-                "p10": round(q10, 3), "p50": round(q50, 3), "p90": round(q90, 3), "info": info,
-                "group": post.get("title", "")[:70], "resolution": res, "source": source,
-                "score": round(log_score_at(cdf, g, res), 2), "pit": round(u, 3),
-                "in50": 0.25 <= u <= 0.75, "in80": 0.1 <= u <= 0.9,
-            })
+                row = _backtest_one(post, spec, q, cfg, md_full, cps)
+            except Exception as e:  # noqa: BLE001 — one odd sub-question must not kill the backtest
+                row = {"post": post["id"], "qid": q["id"], "label": q.get("label"), "kind": spec.kind, "error": f"unexpected: {e!r}"[:200]}
+            if row:
+                rows.append(row)
+    return rows, _report(rows)
+
+
+def _backtest_one(post: dict, spec, q: dict, cfg: MPSettings, md_full: MarketData, cps: dict) -> dict | None:
+    def err(msg: str) -> dict:
+        return {"post": post["id"], "qid": q["id"], "label": q.get("label"), "kind": spec.kind, "error": msg[:200]}
+
+    res = q.get("resolution")
+    if res in ("annulled", "ambiguous"):
+        return None
+    source = "official"
+    if res in (None, ""):
+        # bot accounts don't see resolutions: compute from the data
+        if q.get("status") not in ("resolved", "closed"):
+            return None
+        try:
+            v = realized_value(md_full, spec, spec.subs[q["id"]])
+        except Exception as e:  # noqa: BLE001
+            return err(f"realized: {e!r}")
+        if v is None:
+            return None
+        res, source = as_resolution(v, q), "computed"
+    st = spot_time(q)
+    if st is None:
+        return None
+    md = md_full.at(st - timedelta(minutes=30))
+    try:
+        cdf, info, _ = model_cdf(md, spec, q, cfg, earnings={})
+    except Exception as e:  # noqa: BLE001
+        return err(repr(e))
+    g = Grid.from_question(q)
+    u = pit(cdf, g, res)
+    q10, q50, q90 = cdf_quantiles(cdf, g)
+    extra = {}
+    cpq = cps.get(str(q["id"]))
+    ccdf = cp_cdf(cpq, g) if cpq else None
+    if ccdf:
+        extra["cp_score"] = round(log_score_at(ccdf, g, res), 2)
+        for w in BLENDS:
+            mix = [(1 - w) * a + w * b for a, b in zip(cdf, ccdf)]
+            extra[f"blend{w}"] = round(log_score_at(mix, g, res), 2)
+    return {
+        **extra, "tourn": tournament_of(post),
+        "post": post["id"], "qid": q["id"], "label": q.get("label"), "kind": spec.kind,
+        "p10": round(q10, 3), "p50": round(q50, 3), "p90": round(q90, 3), "info": info,
+        "group": post.get("title", "")[:70], "resolution": res, "source": source,
+        "score": round(log_score_at(cdf, g, res), 2), "pit": round(u, 3),
+        "in50": 0.25 <= u <= 0.75, "in80": 0.1 <= u <= 0.9,
+    }
+
+
+def _report(rows: list[dict]) -> str:
     ok = [r for r in rows if "score" in r]
     lines = ["## Market Pulse backtest (forecast as of spot time − 30 min)", ""]
     if ok:
@@ -184,7 +201,7 @@ def backtest(posts: list[dict], cfg: MPSettings, md_full: MarketData | None = No
         lines += ["", f"{len(errs)} sub-question(s) could not be modelled:"] + [f"- {r['qid']} {r['label']}: {r['error']}" for r in errs[:20]]
     if not rows:
         lines.append("No resolved market sub-questions found.")
-    return rows, "\n".join(lines)
+    return "\n".join(lines)
 
 
 def tune(posts: list[dict], cfg: MPSettings, md_full: MarketData | None = None) -> str:
