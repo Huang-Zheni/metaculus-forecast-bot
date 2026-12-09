@@ -12,9 +12,9 @@
      "label": "Dec 7 - Dec 18",
      "decision": "first forecast",
      "p10_p50_p90": [
-      -14.966006996365522,
-      -0.38041170704674143,
-      14.998973969989214
+      -12.7113004700866,
+      -0.27257327175064394,
+      12.698835287362911
      ],
      "info": {
       "model": "joint FHS",
@@ -56,7 +56,7 @@
      "decision": "first forecast",
      "p10_p50_p90": [
       -15.0,
-      -3.2280365909853095,
+      -2.4015819404153125,
       15.0
      ],
      "info": {
@@ -144,7 +144,7 @@
      "decision": "first forecast",
      "p10_p50_p90": [
       18.439556725042994,
-      21.12941827812233,
+      21.129418277456065,
       26.664382884885978
      ],
      "info": {
@@ -177,28 +177,28 @@
    "subs": [],
    "llm": {
     "reason": "2 sub-question(s) never forecast",
-    "cost": 0.1274,
+    "cost": 0.1704,
     "percentiles": {
      "46248": {
-      "0.05": 129.99484999999999,
-      "0.1": 129.9974,
-      "0.25": 129.99894999999998,
+      "0.05": 129.99,
+      "0.1": 129.99450000000002,
+      "0.25": 129.998,
       "0.5": 130.0,
-      "0.75": 130.00105000000002,
-      "0.9": 130.0026,
-      "0.95": 130.00515000000001
+      "0.75": 130.002,
+      "0.9": 130.00549999999998,
+      "0.95": 130.01
      },
      "46249": {
-      "0.05": 71.49934999999999,
-      "0.1": 71.49965,
-      "0.25": 71.49985,
+      "0.05": 71.49449999999999,
+      "0.1": 71.49674999999999,
+      "0.25": 71.49844999999999,
       "0.5": 71.5,
-      "0.75": 71.50015,
-      "0.9": 71.50035,
-      "0.95": 71.50065000000001
+      "0.75": 71.50155000000001,
+      "0.9": 71.50325000000001,
+      "0.95": 71.50550000000001
      }
     },
-    "reasoning": "- **46248 — Revenue:** NVIDIA’s published Q4 FY2027 outlook of $130.0B ±3% has a midpoint of $130.0B, which resolves to **$130B**.\n- **46249 — GAAP gross margin:** The published 71.0%–72.0% range has a midpoint of **71.5%**.\n\nBoth values come from the same Outlook section and refer to guidance, not eventual Q4 results. The small percentile offsets keep the values strictly increasing while concentrating each distribution on its rounded resolution value.\n\n{\"46248\":{\"0.05\":129.99,\"0.1\":129.995,\"0.25\":129.998,\"0.5\":130.0,\"0.75\":130.002,\"0.9\":130.005,\"0.95\":130.01},\"46249\":{\"0.05\":71.499,\"0.1\":71.4995,\"0.25\":71.4998,\"0.5\":71.5,\"0.75\":71.5002,\"0.9\":71.5005,\"0.95\":71.501}}"
+    "reasoning": "**Revenue (46248): $130 billion.** NVIDIA’s published Q4 FY2027 outlook is $130.0 billion ±3%, so the midpoint rounds to $130 billion. The ±3% describes the guidance range, not uncertainty about its midpoint.\n\n**GAAP gross margin (46249): 71.5%.** The published GAAP range is 71.0%–72.0%, whose midpoint is 71.5% to the nearest tenth of a percent.\n\nBoth values come from the same Outlook section and refer to the same quarter. Historical earnings surprises do not affect either resolution because the questions ask about published guidance, not actual results. The small percentile offsets keep the forecasts strictly increasing while concentrating them within the respective rounding bins.\n\n{\n  \"46248\": {\"0.05\": 129.99, \"0.1\": 129.994, \"0.25\": 129.997, \"0.5\": 130.0, \"0.75\": 130.003, \"0.9\": 130.006, \"0.95\": 130.01},\n  \"46249\": {\"0.05\": 71.49, \"0.1\": 71.494, \"0.25\": 71.497, \"0.5\": 71.5, \"0.75\": 71.503, \"0.9\": 71.506, \"0.95\": 71.51}\n}"
    }
   }
  ]

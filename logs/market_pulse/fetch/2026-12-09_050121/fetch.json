@@ -1,0 +1,3555 @@
+{
+ "fetch": [
+  {
+   "slug": "market-pulse-25q2",
+   "offset": 0,
+   "http": 200,
+   "raw": 12,
+   "kept": 12
+  },
+  {
+   "slug": "market-pulse-25q2",
+   "offset": 12,
+   "http": 200,
+   "raw": 0,
+   "kept": 12
+  },
+  {
+   "detail": 36873,
+   "http": 200
+  },
+  {
+   "detail": 36332,
+   "http": 200
+  },
+  {
+   "detail": 36304,
+   "http": 200
+  },
+  {
+   "detail": 36302,
+   "http": 200
+  },
+  {
+   "detail": 36293,
+   "http": 200
+  },
+  {
+   "detail": 36292,
+   "http": 200
+  },
+  {
+   "detail": 36283,
+   "http": 200
+  },
+  {
+   "detail": 36280,
+   "http": 200
+  },
+  {
+   "detail": 36209,
+   "http": 200
+  },
+  {
+   "detail": 36208,
+   "http": 200
+  },
+  {
+   "slug": "market-pulse-25q3",
+   "offset": 0,
+   "http": 200,
+   "raw": 14,
+   "kept": 14
+  },
+  {
+   "slug": "market-pulse-25q3",
+   "offset": 14,
+   "http": 200,
+   "raw": 0,
+   "kept": 14
+  },
+  {
+   "detail": 38799,
+   "http": 200
+  },
+  {
+   "detail": 38798,
+   "http": 200
+  },
+  {
+   "detail": 38724,
+   "http": 200
+  },
+  {
+   "detail": 38723,
+   "http": 200
+  },
+  {
+   "detail": 38707,
+   "http": 200
+  },
+  {
+   "detail": 38706,
+   "http": 200
+  },
+  {
+   "detail": 38705,
+   "http": 200
+  },
+  {
+   "detail": 38704,
+   "http": 200
+  },
+  {
+   "detail": 38699,
+   "http": 200
+  },
+  {
+   "detail": 38684,
+   "http": 200
+  },
+  {
+   "detail": 38683,
+   "http": 200
+  },
+  {
+   "detail": 38681,
+   "http": 200
+  },
+  {
+   "slug": "market-pulse-25q4",
+   "offset": 0,
+   "http": 200,
+   "raw": 14,
+   "kept": 14
+  },
+  {
+   "slug": "market-pulse-25q4",
+   "offset": 14,
+   "http": 200,
+   "raw": 0,
+   "kept": 14
+  },
+  {
+   "detail": 40566,
+   "http": 200
+  },
+  {
+   "detail": 40230,
+   "http": 200
+  },
+  {
+   "detail": 40229,
+   "http": 200
+  },
+  {
+   "detail": 40228,
+   "http": 200
+  },
+  {
+   "detail": 40046,
+   "http": 200
+  },
+  {
+   "detail": 40045,
+   "http": 200
+  },
+  {
+   "detail": 40044,
+   "http": 200
+  },
+  {
+   "detail": 40043,
+   "http": 200
+  },
+  {
+   "detail": 40042,
+   "http": 200
+  },
+  {
+   "detail": 40041,
+   "http": 200
+  },
+  {
+   "detail": 40040,
+   "http": 200
+  },
+  {
+   "detail": 40038,
+   "http": 200
+  },
+  {
+   "slug": "market-pulse-26q1",
+   "offset": 0,
+   "http": 200,
+   "raw": 14,
+   "kept": 14
+  },
+  {
+   "slug": "market-pulse-26q1",
+   "offset": 14,
+   "http": 200,
+   "raw": 0,
+   "kept": 14
+  },
+  {
+   "detail": 41694,
+   "http": 200
+  },
+  {
+   "detail": 41345,
+   "http": 200
+  },
+  {
+   "detail": 41335,
+   "http": 200
+  },
+  {
+   "detail": 41334,
+   "http": 200
+  },
+  {
+   "detail": 41222,
+   "http": 200
+  },
+  {
+   "detail": 41221,
+   "http": 200
+  },
+  {
+   "detail": 41220,
+   "http": 200
+  },
+  {
+   "detail": 41219,
+   "http": 200
+  },
+  {
+   "detail": 41218,
+   "http": 200
+  },
+  {
+   "detail": 41217,
+   "http": 200
+  },
+  {
+   "detail": 41216,
+   "http": 200
+  },
+  {
+   "detail": 41215,
+   "http": 200
+  },
+  {
+   "slug": "market-pulse-26q2",
+   "offset": 0,
+   "http": 200,
+   "raw": 12,
+   "kept": 12
+  },
+  {
+   "slug": "market-pulse-26q2",
+   "offset": 12,
+   "http": 200,
+   "raw": 0,
+   "kept": 12
+  },
+  {
+   "detail": 43438,
+   "http": 200
+  },
+  {
+   "detail": 43034,
+   "http": 200
+  },
+  {
+   "detail": 43033,
+   "http": 200
+  },
+  {
+   "detail": 43032,
+   "http": 200
+  },
+  {
+   "detail": 43031,
+   "http": 200
+  },
+  {
+   "detail": 43030,
+   "http": 200
+  },
+  {
+   "detail": 43029,
+   "http": 200
+  },
+  {
+   "detail": 43024,
+   "http": 200
+  },
+  {
+   "detail": 43023,
+   "http": 200
+  },
+  {
+   "detail": 43022,
+   "http": 200
+  },
+  {
+   "detail": 43021,
+   "http": 200
+  },
+  {
+   "slug": "market-pulse-26q3",
+   "offset": 0,
+   "http": 200,
+   "raw": 12,
+   "kept": 12
+  },
+  {
+   "slug": "market-pulse-26q3",
+   "offset": 12,
+   "http": 200,
+   "raw": 0,
+   "kept": 12
+  },
+  {
+   "detail": 45176,
+   "http": 200
+  },
+  {
+   "detail": 44667,
+   "http": 200
+  },
+  {
+   "detail": 44637,
+   "http": 200
+  },
+  {
+   "detail": 44536,
+   "http": 200
+  },
+  {
+   "detail": 44535,
+   "http": 200
+  },
+  {
+   "detail": 44534,
+   "http": 200
+  },
+  {
+   "detail": 44531,
+   "http": 200
+  },
+  {
+   "detail": 44530,
+   "http": 200
+  },
+  {
+   "detail": 44528,
+   "http": 200
+  },
+  {
+   "detail": 44527,
+   "http": 200
+  },
+  {
+   "detail": 44521,
+   "http": 200
+  },
+  {
+   "slug": "market-pulse-26q4",
+   "offset": 0,
+   "http": 200,
+   "raw": 12,
+   "kept": 12
+  },
+  {
+   "slug": "market-pulse-26q4",
+   "offset": 12,
+   "http": 200,
+   "raw": 0,
+   "kept": 12
+  },
+  {
+   "detail": 46016,
+   "http": 200
+  },
+  {
+   "detail": 46015,
+   "http": 200
+  },
+  {
+   "detail": 46014,
+   "http": 200
+  },
+  {
+   "detail": 46013,
+   "http": 200
+  },
+  {
+   "detail": 46012,
+   "http": 200
+  },
+  {
+   "detail": 46011,
+   "http": 200
+  },
+  {
+   "detail": 46010,
+   "http": 200
+  },
+  {
+   "detail": 46008,
+   "http": 200
+  },
+  {
+   "detail": 46007,
+   "http": 200
+  },
+  {
+   "detail": 46006,
+   "http": 200
+  },
+  {
+   "detail": 45995,
+   "http": 200
+  }
+ ],
+ "posts": [
+  {
+   "id": 38782,
+   "title": "\ud83d\udcc8Market Pulse Q2 Winners: Evidence of Edge",
+   "status": "approved",
+   "kind": "other",
+   "n_sub": 0,
+   "group_rc_len": 0,
+   "sub_status": [],
+   "keys": [],
+   "sub0_rc_len": 0,
+   "resolutions": [],
+   "cp_visible": []
+  },
+  {
+   "id": 36873,
+   "title": "What will the first reported earnings per share after March 2025 be for the foll",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 4,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 36429,
+   "title": "Join the Market Pulse Challenge: $7,500 in Prizes",
+   "status": "approved",
+   "kind": "other",
+   "n_sub": 0,
+   "group_rc_len": 0,
+   "sub_status": [],
+   "keys": [],
+   "sub0_rc_len": 0,
+   "resolutions": [],
+   "cp_visible": []
+  },
+  {
+   "id": 36332,
+   "title": "Which company will have higher percentage return over the following months in Q2",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 8,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 36304,
+   "title": "Will Crude Oil Futures outperform S&P 500 Futures in total price return over the",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 5,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 36302,
+   "title": "Will Nasdaq-100 Futures outperform S&P 500 Futures in total price return over th",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 5,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 36293,
+   "title": "Will the following companies be added to the S&P 500 before June 30, 2025?",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 4,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 36292,
+   "title": "What will be the maximum intraday value of the VIX over the following weeks in Q",
+   "status": "resolved",
+   "kind": "vixmax",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 36283,
+   "title": "What will the first reported revenues after March 2025 be for the following comp",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 4,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 36280,
+   "title": "What will be the value of the CNN Fear & Greed Index for the following dates in ",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 36209,
+   "title": "Will Gold Futures outperform S&P 500 Futures in total price return over the foll",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 5,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 36208,
+   "title": "What will the first reported earnings per share after March 2025 be for the foll",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 4,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 40419,
+   "title": "\ud83c\udfc6 Market Pulse Challenge 25Q3 Winners and Recap",
+   "status": "approved",
+   "kind": "other",
+   "n_sub": 0,
+   "group_rc_len": 0,
+   "sub_status": [],
+   "keys": [],
+   "sub0_rc_len": 0,
+   "resolutions": [],
+   "cp_visible": []
+  },
+  {
+   "id": 38800,
+   "title": "Market Pulse 25Q3 Opens: Will Q2\u2019s Edge Hold?",
+   "status": "approved",
+   "kind": "other",
+   "n_sub": 0,
+   "group_rc_len": 0,
+   "sub_status": [],
+   "keys": [],
+   "sub0_rc_len": 0,
+   "resolutions": [],
+   "cp_visible": []
+  },
+  {
+   "id": 38799,
+   "title": "What will the first reported revenues after June 2025 be for the following compa",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 7,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 38798,
+   "title": "What will the first reported earnings per share after June 2025 be for the follo",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 7,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 38724,
+   "title": "What will be NVIDIA's forward guidance in their Q2 FY2026 earnings release?",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 3,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 38723,
+   "title": "What will be the ending value of the UST 10Y Yield for the following biweekly pe",
+   "status": "resolved",
+   "kind": "level",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 38707,
+   "title": "How much will Gold Futures total price returns exceed S&P 500 Futures's in the f",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 38706,
+   "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures's in",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 38705,
+   "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures's in ",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 38704,
+   "title": "How much will Nvidia's stock price returns exceed Microsoft's in the following b",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 38699,
+   "title": "How much will Nvidia's stock price returns exceed Apple's in the following biwee",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 38684,
+   "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spre",
+   "status": "resolved",
+   "kind": "level",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 38683,
+   "title": "What will be the maximum intraday value of the VIX over the following biweekly p",
+   "status": "resolved",
+   "kind": "vixmax",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 38681,
+   "title": "Will the following companies be added to the S&P 500 before October 2025?",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 3,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 41505,
+   "title": "\ud83c\udfc6 Market Pulse Challenge 25Q4 Winners and Recap",
+   "status": "approved",
+   "kind": "other",
+   "n_sub": 0,
+   "group_rc_len": 0,
+   "sub_status": [],
+   "keys": [],
+   "sub0_rc_len": 0,
+   "resolutions": [],
+   "cp_visible": []
+  },
+  {
+   "id": 40566,
+   "title": "What will be NVIDIA's forward guidance in their Q3 FY2026 earnings release?",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 3,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 40230,
+   "title": "What will the first reported earnings per share after September 2025 be for the ",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 8,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 40229,
+   "title": "What will the first reported revenues after September 2025 be for the following ",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 8,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 40228,
+   "title": "Will the following companies be added to the S&P 500 before 2026?",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 4,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 40046,
+   "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of",
+   "status": "resolved",
+   "kind": "level",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 40045,
+   "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spre",
+   "status": "resolved",
+   "kind": "level",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 40044,
+   "title": "What will be the maximum intraday value of the VIX over these biweekly periods i",
+   "status": "resolved",
+   "kind": "vixmax",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 40043,
+   "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures's in ",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 40042,
+   "title": "How much will Gold Futures total price returns exceed S&P 500 Futures's in these",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 40041,
+   "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures's in",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 40040,
+   "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly peri",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 40038,
+   "title": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly ",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 40037,
+   "title": "Market Pulse 25Q4 Opens",
+   "status": "approved",
+   "kind": "other",
+   "n_sub": 0,
+   "group_rc_len": 0,
+   "sub_status": [],
+   "keys": [],
+   "sub0_rc_len": 0,
+   "resolutions": [],
+   "cp_visible": []
+  },
+  {
+   "id": 43506,
+   "title": "Market Pulse Challenge 26Q1: Winners and Some Surprising Results",
+   "status": "approved",
+   "kind": "other",
+   "n_sub": 0,
+   "group_rc_len": 0,
+   "sub_status": [],
+   "keys": [],
+   "sub0_rc_len": 0,
+   "resolutions": [],
+   "cp_visible": []
+  },
+  {
+   "id": 41694,
+   "title": "What will be NVIDIA's forward guidance in their Q4 FY2026 earnings release?",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 3,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 41345,
+   "title": "Will the following companies be added to the S&P 500 before April 1, 2026?",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 4,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 41335,
+   "title": "What will the first reported revenues after December 2025 be for the following c",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 7,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 41334,
+   "title": "What will the first reported earnings per share after December 2025 be for the f",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 7,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 41231,
+   "title": "Market Pulse 26Q1 Opening Bell: Building Consistent Signal",
+   "status": "approved",
+   "kind": "other",
+   "n_sub": 0,
+   "group_rc_len": 0,
+   "sub_status": [],
+   "keys": [],
+   "sub0_rc_len": 0,
+   "resolutions": [],
+   "cp_visible": []
+  },
+  {
+   "id": 41222,
+   "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spre",
+   "status": "resolved",
+   "kind": "level",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 41221,
+   "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of",
+   "status": "resolved",
+   "kind": "level",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 41220,
+   "title": "What will be the maximum intraday value of the VIX over these biweekly periods i",
+   "status": "resolved",
+   "kind": "vixmax",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 41219,
+   "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in t",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 41218,
+   "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures's in ",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 41217,
+   "title": "How much will Gold Futures total price returns exceed S&P 500 Futures's in these",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 41216,
+   "title": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly ",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 41215,
+   "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly peri",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 43438,
+   "title": "What will be NVIDIA's forward guidance in their Q1 FY2027 earnings release?",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 3,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 43036,
+   "title": "Market Pulse Challenge 26Q2: Can You Beat the Market and the Crowd?",
+   "status": "approved",
+   "kind": "other",
+   "n_sub": 0,
+   "group_rc_len": 0,
+   "sub_status": [],
+   "keys": [],
+   "sub0_rc_len": 0,
+   "resolutions": [],
+   "cp_visible": []
+  },
+  {
+   "id": 43034,
+   "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of",
+   "status": "resolved",
+   "kind": "level",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 43033,
+   "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spre",
+   "status": "resolved",
+   "kind": "level",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 43032,
+   "title": "What will be the maximum intraday value of the VIX over these biweekly periods i",
+   "status": "resolved",
+   "kind": "vixmax",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 43031,
+   "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in t",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 43030,
+   "title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these b",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 43029,
+   "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly peri",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 43024,
+   "title": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly ",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 43023,
+   "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in th",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 43022,
+   "title": "What will the first reported earnings per share after March 2026 be for the foll",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 7,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 43021,
+   "title": "What will the first reported revenues after March 2026 be for the following comp",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 7,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 45176,
+   "title": "What will be NVIDIA's forward guidance in its Q2 FY2027 earnings release?",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 3,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 44667,
+   "title": "What will the first reported revenues after June 2026 be for the following compa",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 9,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 44637,
+   "title": "What will the first reported earnings per share after June 2026 be for the follo",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 8,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 44536,
+   "title": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly ",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 44535,
+   "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly peri",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 44534,
+   "title": "What will be the maximum intraday value of the VIX over these biweekly periods i",
+   "status": "resolved",
+   "kind": "vixmax",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 44533,
+   "title": "The Market Pulse Challenge 26Q3 is Live!",
+   "status": "approved",
+   "kind": "other",
+   "n_sub": 0,
+   "group_rc_len": 0,
+   "sub_status": [],
+   "keys": [],
+   "sub0_rc_len": 0,
+   "resolutions": [],
+   "cp_visible": []
+  },
+  {
+   "id": 44531,
+   "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of",
+   "status": "resolved",
+   "kind": "level",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 44530,
+   "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spre",
+   "status": "resolved",
+   "kind": "level",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 44528,
+   "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in t",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 44527,
+   "title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these b",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 44521,
+   "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in th",
+   "status": "resolved",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 46016,
+   "title": "What will be NVIDIA's forward guidance in its Q3 FY2027 earnings release?",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 3,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 46015,
+   "title": "What will be the maximum intraday value of the VIX over these biweekly periods i",
+   "status": "open",
+   "kind": "vixmax",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "closed",
+    "resolved",
+    "upcoming"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 46014,
+   "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of",
+   "status": "open",
+   "kind": "level",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "closed",
+    "resolved",
+    "upcoming"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 46013,
+   "title": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly ",
+   "status": "open",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "closed",
+    "resolved",
+    "upcoming"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 46012,
+   "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly peri",
+   "status": "open",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "closed",
+    "resolved",
+    "upcoming"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 46011,
+   "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in t",
+   "status": "open",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "closed",
+    "resolved",
+    "upcoming"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 46010,
+   "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spre",
+   "status": "open",
+   "kind": "level",
+   "n_sub": 7,
+   "group_rc_len": 0,
+   "sub_status": [
+    "closed",
+    "resolved",
+    "upcoming"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 46009,
+   "title": "The Market Pulse Challenge 26Q4 is Live!",
+   "status": "approved",
+   "kind": "other",
+   "n_sub": 0,
+   "group_rc_len": 0,
+   "sub_status": [],
+   "keys": [],
+   "sub0_rc_len": 0,
+   "resolutions": [],
+   "cp_visible": []
+  },
+  {
+   "id": 46008,
+   "title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these b",
+   "status": "open",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "closed",
+    "resolved",
+    "upcoming"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 46007,
+   "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in th",
+   "status": "open",
+   "kind": "spread",
+   "n_sub": 6,
+   "group_rc_len": 0,
+   "sub_status": [
+    "closed",
+    "resolved",
+    "upcoming"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 46006,
+   "title": "What will the first reported revenues after September 2026 be for the following ",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 9,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": 45995,
+   "title": "What will the first reported earnings per share after September 2026 be for the ",
+   "status": "resolved",
+   "kind": "other",
+   "n_sub": 8,
+   "group_rc_len": 0,
+   "sub_status": [
+    "resolved"
+   ],
+   "keys": [
+    "description",
+    "fine_print",
+    "graph_type",
+    "group_variable",
+    "id",
+    "questions",
+    "resolution_criteria",
+    "subquestions_order"
+   ],
+   "sub0_rc_len": 0,
+   "resolutions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "cp_visible": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  }
+ ]
+}
