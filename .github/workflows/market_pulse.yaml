@@ -9,13 +9,9 @@ name: Market Pulse
 #                                  the next run (unless variable MP_ENABLED=false).
 #   Run workflow, mode=once / dry_run / backtest → single run for testing.
 # Stop: set variable MP_ENABLED=false and cancel the running loop.
+# A dead loop (lost runner) is restarted by loop_watchdog.yaml.
 
 on:
-  # Watchdog: if the self-chaining loop died (a lost runner skips the "start the
-  # next run" step), restart it. Cron fires irregularly on this repo, but even a
-  # few firings a day bound the gap.
-  schedule:
-    - cron: "23 * * * *"
   push:
     branches: [feature/market-pulse]
     paths: ["market_pulse/**", "run_market_pulse.py", "tests/test_market_pulse.py",
@@ -33,7 +29,7 @@ on:
         default: ""
 
 concurrency:
-  group: market-pulse-${{ github.event_name == 'push' && 'check' || github.event_name == 'schedule' && 'watchdog' || 'live' }}
+  group: market-pulse-${{ github.event_name == 'push' && 'check' || 'live' }}
   cancel-in-progress: false
 
 permissions:
@@ -87,24 +83,6 @@ jobs:
       - name: Save logs to bot-logs
         if: always()
         run: .github/scripts/save_logs.sh || true
-
-  watchdog:
-    if: github.event_name == 'schedule' && vars.MP_ENABLED != 'false'
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - name: Restart the live loop if none is running
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-        run: |
-          active=$(gh run list --workflow market_pulse.yaml --event workflow_dispatch --limit 20 \
-                   --json status --jq '[.[] | select(.status=="in_progress" or .status=="queued" or .status=="waiting" or .status=="pending")] | length')
-          echo "active live runs: $active"
-          if [ "$active" = "0" ]; then
-            echo "::warning::Market Pulse loop was not running — restarting it"
-            gh workflow run market_pulse.yaml --ref main -f mode=loop
-          fi
 
   live:
     if: github.event_name == 'workflow_dispatch' && (inputs.mode == 'loop' || inputs.mode == 'once') && vars.MP_ENABLED != 'false'

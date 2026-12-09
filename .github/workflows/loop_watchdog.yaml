@@ -1,0 +1,62 @@
+name: Loop watchdog
+
+# Restarts the self-chaining loops when a run ends without having started its
+# successor — e.g. when GitHub loses the runner mid-job (happened to both loops
+# on 2026-12-08), the "start the next run" step never executes.
+#
+#  - workflow_run: fires as soon as any run of a loop workflow completes
+#    (success, failure, cancelled). Reliable, does not depend on cron.
+#  - schedule: backup, in case a run hangs instead of completing.
+#
+# A loop is restarted only if it has no run in progress / queued, and only if it
+# is not paused (BOT_PAUSED=true for the main loop, MP_ENABLED=false for Market Pulse).
+# This workflow does not change either loop; it only starts them.
+
+on:
+  workflow_run:
+    workflows: ["Forecast loop (self-chaining backup for cron)", "Market Pulse"]
+    types: [completed]
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: loop-watchdog
+  cancel-in-progress: false
+
+permissions:
+  actions: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Give a normal hand-over time to queue its successor
+        if: github.event_name == 'workflow_run'
+        run: sleep 60
+
+      - name: Main forecast loop
+        if: vars.BOT_PAUSED != 'true'
+        run: |
+          active=$(gh run list --workflow forecast_loop.yaml --limit 20 --json status \
+                   --jq '[.[] | select(.status=="in_progress" or .status=="queued" or .status=="waiting" or .status=="pending" or .status=="requested")] | length')
+          echo "forecast_loop active runs: $active"
+          if [ "$active" = "0" ]; then
+            echo "::warning::Main forecast loop was not running — restarting it"
+            gh workflow run forecast_loop.yaml --ref main
+          fi
+
+      - name: Market Pulse loop
+        if: vars.MP_ENABLED != 'false'
+        run: |
+          active=$(gh run list --workflow market_pulse.yaml --event workflow_dispatch --limit 20 --json status \
+                   --jq '[.[] | select(.status=="in_progress" or .status=="queued" or .status=="waiting" or .status=="pending" or .status=="requested")] | length')
+          echo "market_pulse active live runs: $active"
+          if [ "$active" = "0" ]; then
+            echo "::warning::Market Pulse loop was not running — restarting it"
+            gh workflow run market_pulse.yaml --ref main -f mode=loop
+          fi
