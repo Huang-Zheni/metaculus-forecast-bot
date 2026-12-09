@@ -45,7 +45,7 @@ env:
   MP_LLM_ENABLED: ${{ vars.MP_LLM_ENABLED }}
   MP_MAX_RUN_COST_USD: ${{ vars.MP_MAX_RUN_COST_USD }}
   MP_EARNINGS_DATES: ${{ vars.MP_EARNINGS_DATES }}
-  MP_CP_BLEND: ${{ vars.MP_CP_BLEND }}
+  MP_CP_BLEND_SPREAD: ${{ vars.MP_CP_BLEND_SPREAD }}
 
 jobs:
   check:

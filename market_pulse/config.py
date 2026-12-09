@@ -77,6 +77,8 @@ class MPSettings:
     # after cp_reveal_time, i.e. before spot time). 7-quarter backtest (261 subs):
     # spreads gain from a partial blend (robust across calm and volatile periods);
     # levels and VIX-max are better than the CP on their own, blending hurts.
+    # NOTE (2026-12-09): the bot account's API view has no aggregations for
+    # Market Pulse posts, so this only takes effect if Metaculus exposes the CP.
     cp_blend_spread: float = field(default_factory=lambda: _f("MP_CP_BLEND_SPREAD", 0.3))
     cp_blend_level: float = field(default_factory=lambda: _f("MP_CP_BLEND_LEVEL", 0.0))
     cp_blend_vixmax: float = field(default_factory=lambda: _f("MP_CP_BLEND_VIXMAX", 0.0))
