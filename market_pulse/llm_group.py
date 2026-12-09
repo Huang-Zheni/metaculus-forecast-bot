@@ -31,9 +31,17 @@ def _clean(text: str, n: int) -> str:
     return re.sub(r"\s+\n", "\n", text or "")[:n]
 
 
+def is_binary(q: dict) -> bool:
+    return q.get("type") == "binary"
+
+
 def _sub_lines(subs: list[dict]) -> str:
     out = []
     for q in subs:
+        if is_binary(q):
+            out.append(f'- id {q["id"]} | "{q.get("label")}" | YES/NO question → give the probability of YES '
+                       f'| scored at {q.get("spot_scoring_time")}')
+            continue
         sc = q["scaling"]
         out.append(
             f'- id {q["id"]} | "{q.get("label")}" | unit {q.get("unit") or "?"} | question range '
@@ -63,7 +71,9 @@ Sub-questions:
 
 
 def forecast_prompt(post: dict, subs: list[dict], research: str, today: date) -> str:
-    example = {str(subs[0]["id"]): {str(p): 0.0 for p in PCTS}}
+    example = {}
+    for q in subs[:2]:
+        example[str(q["id"])] = {"p_yes": 0.0} if is_binary(q) else {str(p): 0.0 for p in PCTS}
     return f"""Today is {today.isoformat()}. You are an expert, well-calibrated forecaster competing in a
 Metaculus tournament scored by log score on your full probability distribution.
 
@@ -86,7 +96,9 @@ Instructions:
 - Otherwise start from consensus/guidance and the historical distribution of surprises
   (e.g. beat/miss sizes), and give honest uncertainty: tails matter for log score.
 - Percentile values must be strictly increasing and in the question's units.
-- End with ONE JSON object (no code fence needed) mapping each sub-question id to its percentiles, e.g.
+- For YES/NO sub-questions give "p_yes" (a probability between 0.01 and 0.99) instead of percentiles;
+  start from the base rate (how often such things happen in the remaining time) and adjust for evidence.
+- End with ONE JSON object (no code fence needed) mapping each sub-question id to its answer, e.g.
 {json.dumps(example)}
 """
 
@@ -104,6 +116,14 @@ def parse_percentiles(text: str, ids: list[int]) -> dict[int, dict[float, float]
             d = js.get(str(qid)) or js.get(qid)
             if not isinstance(d, dict):
                 continue
+            if "p_yes" in d:
+                try:
+                    pv = float(d["p_yes"])
+                except (TypeError, ValueError):
+                    continue
+                if 0 <= pv <= 1:
+                    out[qid] = {"p_yes": pv}
+                continue
             try:
                 pts = {float(k): float(v) for k, v in d.items()}
             except (TypeError, ValueError):
@@ -117,7 +137,18 @@ def parse_percentiles(text: str, ids: list[int]) -> dict[int, dict[float, float]
     return {}
 
 
-def average_percentiles(samples: list[dict[float, float]]) -> dict[float, float]:
+def average_percentiles(samples: list[dict]) -> dict:
+    if all("p_yes" in x for x in samples):
+        # average in log-odds (more robust than the arithmetic mean for probabilities)
+        import math
+        lo = [math.log(min(max(x["p_yes"], 0.01), 0.99) / (1 - min(max(x["p_yes"], 0.01), 0.99))) for x in samples]
+        m = sum(lo) / len(lo)
+        return {"p_yes": 1 / (1 + math.exp(-m))}
+    samples = [x for x in samples if "p_yes" not in x]
+    return _average_numeric(samples)
+
+
+def _average_numeric(samples: list[dict[float, float]]) -> dict[float, float]:
     keys = sorted(set.intersection(*(set(s) for s in samples)))
     avg = {k: float(np.mean([s[k] for s in samples])) for k in keys}
     vals = [avg[k] for k in keys]
