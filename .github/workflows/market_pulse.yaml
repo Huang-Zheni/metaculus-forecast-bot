@@ -11,6 +11,11 @@ name: Market Pulse
 # Stop: set variable MP_ENABLED=false and cancel the running loop.
 
 on:
+  # Watchdog: if the self-chaining loop died (a lost runner skips the "start the
+  # next run" step), restart it. Cron fires irregularly on this repo, but even a
+  # few firings a day bound the gap.
+  schedule:
+    - cron: "23 * * * *"
   push:
     branches: [feature/market-pulse]
     paths: ["market_pulse/**", "run_market_pulse.py", "tests/test_market_pulse.py",
@@ -28,7 +33,7 @@ on:
         default: ""
 
 concurrency:
-  group: market-pulse-${{ github.event_name == 'push' && 'check' || 'live' }}
+  group: market-pulse-${{ github.event_name == 'push' && 'check' || github.event_name == 'schedule' && 'watchdog' || 'live' }}
   cancel-in-progress: false
 
 permissions:
@@ -83,6 +88,24 @@ jobs:
         if: always()
         run: .github/scripts/save_logs.sh || true
 
+  watchdog:
+    if: github.event_name == 'schedule' && vars.MP_ENABLED != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Restart the live loop if none is running
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          active=$(gh run list --workflow market_pulse.yaml --event workflow_dispatch --limit 20 \
+                   --json status --jq '[.[] | select(.status=="in_progress" or .status=="queued" or .status=="waiting" or .status=="pending")] | length')
+          echo "active live runs: $active"
+          if [ "$active" = "0" ]; then
+            echo "::warning::Market Pulse loop was not running — restarting it"
+            gh workflow run market_pulse.yaml --ref main -f mode=loop
+          fi
+
   live:
     if: github.event_name == 'workflow_dispatch' && (inputs.mode == 'loop' || inputs.mode == 'once') && vars.MP_ENABLED != 'false'
     runs-on: ubuntu-latest
@@ -102,16 +125,19 @@ jobs:
               git show FETCH_HEAD:state/market_pulse.json > state/market_pulse.json 2>/dev/null || rm -f state/market_pulse.json
             fi
           }
-          end=$(( $(date +%s) + 330*60 ))
+          # Job timeout is 355 min. Only start an iteration if it can finish
+          # (≤ 25 min run + ~3 min saving) before 340 min, so the job always
+          # reaches the "start the next loop run" step itself.
+          start=$(date +%s); deadline=$(( start + 340*60 ))
           while :; do
             restore
             timeout 25m uv run python run_market_pulse.py || echo "::warning::Market Pulse run reported a problem (see summary)"
             .github/scripts/save_logs.sh || true
             [ "${{ inputs.mode }}" = "loop" ] || break
             now=$(date +%s)
-            [ "$now" -lt "$end" ] || break
-            # next :05 / :35 mark
-            sleep $(( (1800 - (now - 300) % 1800) ))
+            wait=$(( 1800 - (now - 300) % 1800 ))   # next :05 / :35 mark
+            [ $(( now + wait + 28*60 )) -lt "$deadline" ] || break
+            sleep "$wait"
           done
       - name: Start the next loop run
         if: always() && inputs.mode == 'loop' && vars.MP_ENABLED != 'false'
