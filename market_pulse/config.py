@@ -69,13 +69,23 @@ class MPSettings:
     # Per-path lognormal vol-of-vol (fattens tails for parameter uncertainty).
     vol_of_vol: float = field(default_factory=lambda: _f("MP_VOL_OF_VOL", 0.25))
     # Global width multiplier per model kind ("spread", "level", "vixmax").
-    width_spread: float = field(default_factory=lambda: _f("MP_WIDTH_SPREAD", 1.3))  # backtest 26Q2–26Q4: 80% cover ≈ 77%
+    width_spread: float = field(default_factory=lambda: _f("MP_WIDTH_SPREAD", 1.1))  # 7-quarter backtest: best pooled 1.0–1.1; 1.3 was overfit to 26Q2–Q4
     width_level: float = field(default_factory=lambda: _f("MP_WIDTH_LEVEL", 1.0))
     width_vixmax: float = field(default_factory=lambda: _f("MP_WIDTH_VIXMAX", 1.0))
 
-    # Optional blend with the revealed Community Prediction (0 = off). The CP is
-    # visible to every participant after cp_reveal_time.
-    cp_blend: float = field(default_factory=lambda: _f("MP_CP_BLEND", 0.0))
+    # Blend with the revealed Community Prediction (visible to every participant
+    # after cp_reveal_time, i.e. before spot time). 7-quarter backtest (261 subs):
+    # spreads gain from a partial blend (robust across calm and volatile periods);
+    # levels and VIX-max are better than the CP on their own, blending hurts.
+    # NOTE (2026-12-09): the bot account's API view has no aggregations for
+    # Market Pulse posts, so this only takes effect if Metaculus exposes the CP.
+    cp_blend_spread: float = field(default_factory=lambda: _f("MP_CP_BLEND_SPREAD", 0.3))
+    cp_blend_level: float = field(default_factory=lambda: _f("MP_CP_BLEND_LEVEL", 0.0))
+    cp_blend_vixmax: float = field(default_factory=lambda: _f("MP_CP_BLEND_VIXMAX", 0.0))
+
+    def cp_blend_for(self, kind: str) -> float:
+        return {"spread": self.cp_blend_spread, "level": self.cp_blend_level,
+                "vixmax": self.cp_blend_vixmax}.get(kind, 0.0)
 
     state_path: str = field(default_factory=lambda: _env("MP_STATE_PATH", "state/market_pulse.json"))
     paused: bool = field(default_factory=lambda: _b("MP_PAUSED", False))

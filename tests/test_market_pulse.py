@@ -92,6 +92,9 @@ class FakeLLM:
         self.calls += 1
         out = {}
         for q in subs:
+            if q.get("type") == "binary":
+                out[q["id"]] = {"p_yes": 0.3}
+                continue
             lo, hi = q["scaling"]["range_min"], q["scaling"]["range_max"]
             mid, w = (lo + hi) / 2, (hi - lo)
             out[q["id"]] = {0.05: mid - 0.3 * w, 0.25: mid - 0.1 * w, 0.5: mid, 0.75: mid + 0.1 * w, 0.95: mid + 0.3 * w}
@@ -287,3 +290,64 @@ def test_active_tournament_fallback(monkeypatch):
     api = MetaculusAPI(token="x")
     monkeypatch.setattr(api, "_req", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("offline")))
     assert api.active_tournaments(datetime(2026, 12, 8, tzinfo=timezone.utc)) == ["market-pulse-26q4", "market-pulse-27q1"]
+
+
+def test_cp_rebuild_and_blend_scores():
+    from market_pulse.backtest import cp_cdf
+    q = _q(_post(46007), 46203)
+    g = mcdf.Grid.from_question(q)
+    c = cp_cdf([0.363, 0.481, 0.599], g)
+    validate_numeric_cdf(c, g.size, True, True)
+    # median of the rebuilt CP sits where the quartile says (−25 + 0.481·50 ≈ −0.95)
+    assert abs(mcdf.cdf_quantiles(c, g, (0.5,))[0] - (-0.95)) < 0.3
+    assert cp_cdf([0.0, 0.0, 0.279], g) is not None  # degenerate quartiles at a bound
+
+
+def test_cp_blend_only_for_spreads(cfg):
+    from market_pulse.runner import model_cdf
+    import copy
+    spec = build_spec(_post(46007))
+    q = copy.deepcopy(_q(_post(46007), 46204))
+    g = mcdf.Grid.from_question(q)
+    shifted = mcdf.to_metaculus_cdf(mcdf.kde_cdf(np.random.default_rng(3).normal(15, 1, 4000), g.points()), g)
+    pure, _, sig0 = model_cdf(FakeMD(), spec, q, cfg, {})
+    q["aggregations"] = {"recency_weighted": {"latest": {"forecast_values": shifted}}}
+    mixed, info, sig1 = model_cdf(FakeMD(), spec, q, cfg, {})
+    assert info["cp_blend"] == 0.3 and sig1 != sig0  # new CP → counts as changed input
+    assert mcdf.cdf_quantiles(mixed, g, (0.5,))[0] > mcdf.cdf_quantiles(pure, g, (0.5,))[0]
+    lspec = build_spec(_post(46014))
+    lq = copy.deepcopy(_q(_post(46014), 46240))
+    lq["aggregations"] = q["aggregations"]
+    _, linfo, _ = model_cdf(FakeMD(), lspec, lq, cfg, {})
+    assert "cp_blend" not in linfo
+
+
+def test_binary_group_and_unsupported_types(cfg, tmp_path):
+    """S&P 500 additions (YES/NO group, seen in 4 of 7 quarters) + a multiple-choice sub-question."""
+    import copy
+    post = {"id": 90001, "title": "Will the following companies be added to the S&P 500 before April 1, 2027?",
+            "group_of_questions": {"questions": [
+                {"id": 90011, "label": "Company A", "type": "binary", "status": "open",
+                 "open_time": "2026-11-30T00:00:00Z", "scheduled_close_time": "2027-03-01T00:00:00Z"},
+                {"id": 90012, "label": "Company B", "type": "binary", "status": "open",
+                 "open_time": "2026-11-30T00:00:00Z", "scheduled_close_time": "2027-03-01T00:00:00Z"},
+                {"id": 90013, "label": "Which one", "type": "multiple_choice", "status": "open",
+                 "open_time": "2026-11-30T00:00:00Z", "scheduled_close_time": "2027-03-01T00:00:00Z"},
+            ]}}
+    api, llm = FakeAPI(), FakeLLM()
+    r = Runner(cfg, api, submit=True, now=NOW, md=FakeMD(), llm=llm, log_root=tmp_path)
+    res = {x.qid: x for x in r.run([post])}
+    assert res[90011].status == res[90012].status == "submitted"
+    assert res[90013].status == "skipped" and "unsupported" in res[90013].reason
+    assert llm.calls == 1 and len(api.posts) == 1
+    assert sorted(api.posts[0], key=lambda f: f["question"]) == [
+        {"question": 90011, "probability_yes": 0.3}, {"question": 90012, "probability_yes": 0.3}]
+
+
+def test_parse_binary_and_numeric_mixed():
+    from market_pulse.llm_group import average_percentiles, parse_percentiles
+    txt = 'reasoning... {"1": {"p_yes": 0.2}, "2": {"0.1": 1.0, "0.5": 2.0, "0.9": 3.0}}'
+    got = parse_percentiles(txt, [1, 2])
+    assert got[1] == {"p_yes": 0.2} and got[2][0.5] == 2.0
+    avg = average_percentiles([{"p_yes": 0.1}, {"p_yes": 0.9}])
+    assert abs(avg["p_yes"] - 0.5) < 1e-9

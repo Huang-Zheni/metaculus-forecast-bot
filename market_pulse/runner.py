@@ -36,6 +36,7 @@ class SubResult:
     info: dict = field(default_factory=dict)
     cdf: list[float] | None = None
     signature: str = ""
+    p_yes: float | None = None  # binary sub-questions
 
 
 def _cp_cdf(q: dict) -> list[float] | None:
@@ -51,12 +52,14 @@ def model_cdf(md: MarketData, spec, q: dict, cfg: MPSettings, earnings) -> tuple
     out = run_model(md, spec, sub, cfg, earnings)
     grid = Grid.from_question(q)
     raw = kde_cdf(out.samples, grid.points(), out.weights, log_space=out.log_space)
-    if cfg.cp_blend > 0:
-        cp = _cp_cdf(q)
-        if cp and len(cp) == grid.size:
-            raw = (1 - cfg.cp_blend) * raw + cfg.cp_blend * np.asarray(cp)
-            out.info["cp_blend"] = cfg.cp_blend
-    return to_metaculus_cdf(raw, grid), out.info, out.signature
+    w = cfg.cp_blend_for(spec.kind)
+    cp = _cp_cdf(q) if w > 0 else None
+    sig = out.signature
+    if cp and len(cp) == grid.size:
+        raw = (1 - w) * raw + w * np.asarray(cp, float)
+        out.info["cp_blend"] = w
+        sig += f"|cp:{np.round(np.interp([0.25, 0.5, 0.75], cp, grid.points()), 3).tolist()}"
+    return to_metaculus_cdf(raw, grid), out.info, sig
 
 
 def llm_cdf(q: dict, pct: dict[float, float]) -> list[float]:
@@ -144,7 +147,15 @@ class Runner:
     def _group(self, post: dict) -> None:
         spec = build_spec(post)
         g = post.get("group_of_questions") or {}
-        subs = [q for q in g.get("questions") or [] if is_forecastable(q, self.now, self.cfg)]
+        subs = []
+        for q in g.get("questions") or []:
+            if not is_forecastable(q, self.now, self.cfg):
+                continue
+            if q.get("type") not in ("numeric", "discrete", "binary"):
+                self.results.append(SubResult(post["id"], q["id"], q.get("label", ""), "?", "skipped",
+                                              f"unsupported question type {q.get('type')}"))
+                continue
+            subs.append(q)
         gtrace = {"post_id": post["id"], "title": post.get("title"), "kind": spec.kind, "subs": []}
         self.trace["groups"].append(gtrace)
         if not subs:
@@ -152,6 +163,8 @@ class Runner:
         to_submit: list[SubResult] = []
         llm_fallback: list[dict] = []
 
+        if spec.is_market and any(q.get("type") == "binary" for q in subs):
+            spec.kind = "other"  # a market title with YES/NO sub-questions → LLM path
         if spec.is_market:
             earnings = self._earnings(list(spec.tickers)) if spec.kind == "spread" else {}
             for q in subs:
@@ -193,6 +206,19 @@ class Runner:
                     if q["id"] not in pct:
                         self.results.append(SubResult(post["id"], q["id"], q.get("label", ""), "llm", "failed", "no parsable percentiles"))
                         continue
+                    if q.get("type") == "binary":
+                        if "p_yes" not in pct[q["id"]]:
+                            self.results.append(SubResult(post["id"], q["id"], q.get("label", ""), "llm", "failed", "no p_yes"))
+                            continue
+                        p_yes = round(min(max(pct[q["id"]]["p_yes"], 0.02), 0.98), 4)
+                        rec["percentiles"][str(q["id"])] = {"p_yes": p_yes}
+                        to_submit.append(SubResult(post["id"], q["id"], q.get("label", ""), "llm", "pending", why,
+                                                   [p_yes] * 3, {"model": "LLM group forecast", "reasoning": reasoning[:3000]},
+                                                   None, f"llm:{self.now.isoformat()}", p_yes))
+                        continue
+                    if "p_yes" in pct[q["id"]]:
+                        self.results.append(SubResult(post["id"], q["id"], q.get("label", ""), "llm", "failed", "p_yes given for a numeric question"))
+                        continue
                     try:
                         cdf = llm_cdf(q, pct[q["id"]])
                     except Exception as e:  # noqa: BLE001
@@ -216,7 +242,8 @@ class Runner:
             self._submit_group(post, spec, to_submit)
 
     def _submit_group(self, post: dict, spec, items: list[SubResult]) -> None:
-        payload = [{"question": r.qid, "continuous_cdf": r.cdf} for r in items]
+        payload = [{"question": r.qid, "probability_yes": r.p_yes} if r.p_yes is not None
+                   else {"question": r.qid, "continuous_cdf": r.cdf} for r in items]
         if not self.submit:
             for r in items:
                 r.status = "dry_run"
