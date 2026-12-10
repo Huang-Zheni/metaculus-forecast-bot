@@ -1,0 +1,54 @@
+{
+ "now": "2026-12-10T12:35:00.795210+00:00",
+ "submit": true,
+ "groups": [
+  {
+   "post_id": 46015,
+   "title": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026?",
+   "kind": "vixmax",
+   "subs": []
+  },
+  {
+   "post_id": 46014,
+   "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of Q4 2026?",
+   "kind": "level",
+   "subs": []
+  },
+  {
+   "post_id": 46013,
+   "title": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly periods of Q4 2026?",
+   "kind": "spread",
+   "subs": []
+  },
+  {
+   "post_id": 46012,
+   "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026?",
+   "kind": "spread",
+   "subs": []
+  },
+  {
+   "post_id": 46011,
+   "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "kind": "spread",
+   "subs": []
+  },
+  {
+   "post_id": 46010,
+   "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026?",
+   "kind": "level",
+   "subs": []
+  },
+  {
+   "post_id": 46008,
+   "title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "kind": "spread",
+   "subs": []
+  },
+  {
+   "post_id": 46007,
+   "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "kind": "spread",
+   "subs": []
+  }
+ ]
+}
