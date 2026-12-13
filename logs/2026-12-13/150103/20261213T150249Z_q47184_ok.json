@@ -1,0 +1,226 @@
+{
+  "question_id": 47184,
+  "post_id": 46930,
+  "url": "https://www.metaculus.com/questions/46930",
+  "type": "DiscreteQuestion",
+  "title": "How many regions in England will have Cold-Health Alerts on December 28, 2026?",
+  "background": "The [UK Health Security Agency](https://www.gov.uk/government/organisations/uk-health-security-agency/about) (UKHSA) \"exists to protect people from health threats.\" The executive agency, sponsored by the [Department of Health and Social Care](https://www.gov.uk/government/organisations/department-of-health-and-social-care) aims to \"prevent and reduce the harm caused by infectious diseases, chemicals, radiation, the health effects of climate change and a range of environmental hazards including air quality.\"\n\nThe UKHSA publishes [a data dashboard](https://ukhsa-dashboard.data.gov.uk/weather-health-alerts/cold?type=cold) in partnership with the Met Office that provides an early warning system for \"when adverse temperatures are likely to impact on the health and wellbeing of the population.\" This supports \"the health and social care sector, the responder community, the voluntary and community sector and government departments.\" The Cold-Health Alerts (CHA) system runs from 1 November to 31 March each year.\n\nThe [Cold-Health Alert service](https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/cold-weather-alerts) has four colour states: green, yellow, amber and red. A green state, or no alert, is issued in conditions that \"are likely to have minimal impact on health.\" The other three alerts require a response depending on the severity of the conditions. The UKHSA reports on all 9 regions in England. Since November, there has been [a number of yellow CHAs](https://www.gov.uk/government/news/ukhsa-issues-first-cold-health-alert-of-winter-202627), affecting a number of different northern regions for varying lengths of time.\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 46904, \"question_id\": 47162}}`",
+  "resolution_criteria": "This question resolves to the total number of regions in England that have either a yellow, amber or red Cold-Health Alert as at 09:00am Greenwich Mean Time on December 28, 2026, according to [the UKHSA website](https://ukhsa-dashboard.data.gov.uk/weather-health-alerts/cold?type=cold).",
+  "fine_print": "The question resolves according to the latest update available at the resolution date and time, regardless of when the latest update occurred.\n\nIf the UKHSA materially changes its reporting of Cold-Health Alerts this question will be **annulled**.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/46904) which opened on 2026-12-07 18:00:00.",
+  "close_time": "2026-12-13T18:00:00+00:00",
+  "scheduled_resolution_time": "2026-12-28T09:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-13T15:01:33.203882+00:00",
+  "bounds": {
+    "lower": "-0.5",
+    "upper": "9.5",
+    "open_lower": false,
+    "open_upper": false,
+    "unit": "Regions"
+  },
+  "previous_failures": 0,
+  "research_sources": {
+    "Web search": "## Briefing — Cold-Health Alerts on 28 December 2026\n\n**Resolution source / latest status:** The UKHSA dashboard’s latest displayed update is **9 December 2026, 11:59am**: yellow alerts for **3 regions**—North East, North West, and Yorkshire and The Humber—and no alert for the other six. Those alerts were scheduled to end **13 December at 9:00am GMT**. The dashboard had no later update available when checked on 13 December, so its displayed count is a dated snapshot, not confirmation of the live status after that end time. ([ukhsa-dashboard.data.gov.uk](https://ukhsa-dashboard.data.gov.uk/weather-health-alerts/cold))\n\n**Already resolved?** No. The resolution time, **9:00am GMT on 28 December 2026**, is in the future. UKHSA’s core alert season runs **1 November–31 March**. ([gov.uk](https://www.gov.uk/guidance/cold-health-alerting-system-overview))\n\n**Recent relevant updates (latest first):**\n- **9 December:** UKHSA announced the three-region yellow alert, in force from 10 December at 9:00pm through 13 December at 9:00am; its notice said other English regions were unaffected. ([gov.uk](https://www.gov.uk/government/news/ukhsa-issues-first-cold-health-alert-of-winter-202627))\n- **7 December:** The Met Office said it was too early to predict precise conditions several weeks ahead. ([metoffice.gov.uk](https://www.metoffice.gov.uk/blog/2026/is-it-too-early-to-predict-the-weather-later-this-month?googsrc=ai-uk))\n- **30 November:** The Met Office’s winter outlook indicated an increased chance of cold conditions across winter overall, while stressing that this does not specify conditions on particular dates or in particular places. ([metoffice.gov.uk](https://www.metoffice.gov.uk/blog/2026/winter-outlook-what-an-increased-chance-of-cold-really-means))\n\n**Scheduled information before resolution:** UKHSA says regional cold-health planner forecasts are normally issued **Mondays and Fridays** during the alert season. These routine updates—not a specific known decision or event—are the most relevant scheduled information before 28 December. ([gov.uk](https://www.gov.uk/guidance/cold-health-alerting-system-overview))\n\n**Base rates / context:** UKHSA’s report for winter **2025–26** recorded five cold episodes: one affected seven regions, one affected all nine, and the others affected two or three. These are temperature-defined episodes and not a direct historical frequency for alerts on 28 December. For winter **2023–24**, UKHSA reported three cold-alert periods and nine updates or extensions. ([gov.uk](https://www.gov.uk/government/statistics/cold-mortality-monitoring-report-england-winter-2025-to-2026/cold-mortality-monitoring-report-winter-2025-to-2026))\n\n**Prediction markets / expert expectations:** Metaculus hosts this same question; I found no separate market, and its public page did not expose an aggregate estimate when checked. The Met Office outlook is seasonal context, not a date-specific forecast. ([metaculus.com](https://www.metaculus.com/questions/46904/how-many-regions-in-england-will-have-cold-health-alerts-on-december-28-2026/?utm_source=openai))\n\n**Sources:**\n- [1](https://ukhsa-dashboard.data.gov.uk/weather-health-alerts/cold)\n- [2](https://www.gov.uk/guidance/cold-health-alerting-system-overview)\n- [3](https://www.gov.uk/government/news/ukhsa-issues-first-cold-health-alert-of-winter-202627)\n- [4](https://www.metoffice.gov.uk/blog/2026/is-it-too-early-to-predict-the-weather-later-this-month?googsrc=ai-uk)\n- [5](https://www.metoffice.gov.uk/blog/2026/winter-outlook-what-an-increased-chance-of-cold-really-means)\n- [6](https://www.gov.uk/government/statistics/cold-mortality-monitoring-report-england-winter-2025-to-2026/cold-mortality-monitoring-report-winter-2025-to-2026)\n- [7](https://www.metaculus.com/questions/46904/how-many-regions-in-england-will-have-cold-health-alerts-on-december-28-2026/?utm_source=openai)"
+  },
+  "chains": [
+    {
+      "mode": "debate",
+      "draft": "**My forecast is 0 regions, with a 73% chance that no region is under an alert.** There are about 15 days until resolution. The three northern yellow alerts were scheduled to expire on December 13, so without a new or extended alert, I expect zero. The dashboard’s last displayed count of three is a dated snapshot, not evidence that the alerts remain active.\n\nIf the recent pattern repeats, another short cold spell could put two or three northern regions under yellow alerts. The Met Office’s colder-than-usual winter outlook modestly raises the chance of an alert, but it is not a forecast for December 28. I have no market estimate to incorporate. Zero is already the floor, so even an unusually mild spell cannot take the count lower. The main surprise is on the high side: a widespread cold spell could put all nine regions under alerts at once.\n\nThe outcome is a whole-number count. I spread the probability for zero across the 0–0.5 interval solely to report strictly increasing percentiles.\n\nPercentile 10: 0.07\nPercentile 20: 0.14\nPercentile 40: 0.27\nPercentile 60: 0.41\nPercentile 80: 2.67\nPercentile 90: 5.75",
+      "critique": "1. **P(0) = 73% may be a bit too high.** The draft barely uses the base rate. Winter 2025–26 had five cold episodes, two of them covering 7 and 9 regions. The 2026–27 season already has an early alert, and the Met Office outlook shows an increased chance of cold. Late December is climatologically near the start of the coldest part of the winter. Holding alerts for a whole winter day at roughly 20–30% frequency, plus early-season persistence and the cold-leaning outlook, puts P(≥1 region) closer to 30–35% than 27%. The draft cites no frequency figure and appears to have picked 73% by feel.\n\n2. **The right tail is too thin for the multi-region case.** UKHSA alerts are usually issued per episode, and they tend to cover many regions when they cover any. Last winter's episodes covered 7 and 9 regions, as well as 2 or 3. So conditional on any alert, 4–9 regions is a substantial share of outcomes, not a minor one. The draft's P90 of 5.75 and its \"three northern regions\" framing lean on the current episode's footprint. A P90 of 6–8 would be more defensible.\n\n3. **The lower percentiles are artificial.** P10 through P60 are spread over 0.07–0.41 to enforce monotonicity. That is harmless for scoring, but it is unneeded precision on a point mass. The jump from 0.41 at P60 to 2.67 at P80 is a rough placeholder for the 73% zero mass, not an actual distribution. It is internally consistent only if P(0) is about 73%, so the weak case for that number carries through to the whole spread.\n\n4. **The draft ignores some uncertainty on the status quo.** The alerts were due to end on 13 December. UKHSA often extends or reissues alerts, and the dashboard is updated irregularly. The draft is right that this does not matter much for 28 December. But it also gives no weight to cold regimes that persist or recur over 15 days, even though it treats the early start as a reason for only a \"modest\" bump.\n\nDIRECTION: higher",
+      "final_text": "**My forecast remains 0 regions, with a 70% chance that none has an alert at 09:00 GMT on December 28.**\n\n1. **Zero probability: revise slightly downward.** The early alert and the Met Office’s cold-leaning winter outlook support a modest increase in alert risk. But five temperature-defined cold episodes do not establish that alerts are active on 20–30% of winter days: we’d need their durations and the corresponding alert records. I move from 73% to 70%, not to 65%.\n2. **Upper tail: widen it.** Last winter’s seven- and nine-region cold episodes show that cold can be widespread, though they aren’t direct records of alert coverage. The December alert’s three-region footprint is not a strong guide to the next episode. I assign 16% to four or more regions.\n3. **Percentiles: clarify the convention.** The underlying forecast is a whole-number distribution. I spread each count’s probability over its rounding interval, clipped to 0–9, only to produce strictly increasing reported percentiles. The decimals do not imply fractional regions.\n4. **Persistence: allow for recurrence, not automatic carryover.** The draft already allowed for another cold spell. Extensions and recurring cold are plausible, but the December 9 update explicitly scheduled the alerts to end December 13. The latest update available at the cutoff governs; it need not be fresh, but the old three-region count alone is not evidence of an alert on December 28.\n\nPercentile 10: 0.07\nPercentile 20: 0.14\nPercentile 40: 0.29\nPercentile 60: 0.43\nPercentile 80: 2.88\nPercentile 90: 6.79",
+      "parsed": [
+        [
+          0.1,
+          0.07
+        ],
+        [
+          0.2,
+          0.14
+        ],
+        [
+          0.4,
+          0.29
+        ],
+        [
+          0.6,
+          0.43
+        ],
+        [
+          0.8,
+          2.88
+        ],
+        [
+          0.9,
+          6.79
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "**Forecast: 0 regions is the most likely outcome, with about a 71% probability.**\n\nThere are about two weeks until resolution. If no new alert is issued, the count should be zero: the three northern yellow alerts shown in the latest dashboard snapshot were scheduled to expire on December 13. If the recent pattern repeats and another localized cold spell is active at 09:00 GMT on December 28, two or three regions is a plausible outcome.\n\nThe Met Office’s winter outlook raises the chance of cold somewhat, but it does not pin down conditions on December 28, and there is no usable market estimate in the briefing. Even a cold spell over the holidays could produce zero alerts if it ends before the cutoff. In the other direction, a widespread cold spell could put seven to nine regions under alerts at once. That regional correlation is why I keep a wide upper tail.\n\nThe outcome is a whole-number count. The small positive values below represent the probability concentrated at zero while keeping the requested percentiles strictly increasing.\n\nPercentile 10: 0.06\nPercentile 20: 0.13\nPercentile 40: 0.27\nPercentile 60: 0.41\nPercentile 80: 3\nPercentile 90: 7",
+      "critique": "1. **The percentiles don't match the stated 71% at zero.** If P(0) is 71%, the 10th, 20th, 40th and 60th percentiles should all be 0 (or a hair above it for strict monotonicity). Values like 0.27 and 0.41 imply P(0) of only about 40–60%. The small positive values are not harmless \"rounding\". They shift mass off zero and misstate the distribution. The p80 of 3 also sits oddly beside a 71% zero mass.\n\n2. **The tail shape contradicts the base-rate evidence the draft cites.** In 2025–26, three of five episodes affected only 2–3 regions, one affected 7 and one affected 9. If about 29% of the mass is non-zero, the 1–3 region outcome should hold roughly half of it. The draft puts the 80th percentile at 3 and the 90th at 7, which implies only about 9% on 1–3 and about 20% on 4 or more. That is too top-heavy, and it depends on a weak reading of \"localized spells\" versus \"widespread spells\". The 90th percentile of 7 is probably too high, because it needs a 10% chance of a near-nationwide alert on one specific morning.\n\n3. **The 71% for zero has no real base-rate support.** The draft takes it from the fact that the current alerts expire on 13 December. It never estimates how often any alert is active at 09:00 on a given late-December day. The research gives no historical figure for 28 December, and the draft doesn't try to find one. That figure could well be 25–40%. Alerts that end on 13 December also say little about 28 December, which is 15 days later, beyond the Met Office's useful range. The seasonal \"increased chance of cold\" outlook is mentioned but not quantified.\n\n4. **Dashboard staleness is ignored.** The fine print says the latest available update counts regardless of when it occurred. The dashboard showed no update after 9 December, even though the alerts were due to end on 13 December. The draft does not consider how the dashboard displays expired alerts. It also does not consider that an alert could be extended, or issued with an end time just after 09:00 on 28 December. These are small risks, but they bear on the \"certain zero\" reasoning.\n\n5. **Minor point:** the draft treats the 28 December resolution as an ordinary day. It does not address holiday-period forecasting or whether alert updates are issued on schedule. The Monday/Friday planner cadence means 28 December is a Monday, so an update is likely to be issued that day. This supports uncertainty about whether the alert state on that morning is already known.\n\nDIRECTION: wider",
+      "final_text": "**Forecast: 0 regions is most likely, at 63%.** I assign 19% to 1–3 regions, 9% to 4–6, and 9% to 7–9.\n\n1. **Percentiles: partly correct.** The draft’s fractional values were too large to represent a point mass at zero. I use tiny offsets solely to meet the strict ordering requirement. The 80th percentile can still be 3: it depends on how much probability accumulates at 1 and 2.\n2. **Upper tail: partly correct.** An 80th percentile of 3 does not imply exactly 80% probability at or below 3, because the cumulative probability can jump at that count. Still, the evidence favors putting more of the nonzero probability on 1–3 regions. I lower the 90th percentile to 6 while retaining a chance of widespread alerts.\n3. **Base rate: correct.** The December 13 expiry is not a reason to expect no alert two weeks later. The briefing gives neither a late-December daily alert rate nor a date-specific forecast. I lower the zero estimate from 71% to 63% as a judgment call, not a measured base rate.\n4. **Staleness: correct.** The latest available dashboard update governs. An old update may still show an expired alert, so expiry alone does not guarantee a displayed zero. An extension or a new alert still active at 09:00 could also change the count.\n5. **Holiday timing: worth noting, but not directional.** December 28 is a Monday and a substitute bank holiday. The normal planner cadence does not establish that the alert dashboard will update before 09:00 GMT.\n\nPercentile 10: 0\nPercentile 20: 0.001\nPercentile 40: 0.002\nPercentile 60: 0.003\nPercentile 80: 3\nPercentile 90: 6",
+      "parsed": [
+        [
+          0.1,
+          0.0
+        ],
+        [
+          0.2,
+          0.001
+        ],
+        [
+          0.4,
+          0.002
+        ],
+        [
+          0.6,
+          0.003
+        ],
+        [
+          0.8,
+          3.0
+        ],
+        [
+          0.9,
+          6.0
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "**Zero regions is the most likely outcome, at roughly 66%.** The three northern yellow alerts shown in the latest snapshot were scheduled to expire on December 13. If no new alerts are issued, I expect zero active alerts at 09:00 GMT on December 28. If the recent pattern repeats—a short cold spell concentrated in northern England—two or three regions is plausible, but the latest snapshot does not suggest that those alerts will persist.\n\nThere are nearly 15 days between close and resolution. The Met Office’s seasonal outlook modestly raises the chance of a cold spell, but it does not pin one to December 28, and there is no available market estimate to anchor the forecast. The low scenario is zero even if Christmas week turns cold, because a short alert could expire before the cutoff. The high scenario is a widespread cold spell with seven to nine regions under alert at once.\n\nThe outcome is a whole-number count of regions. The small positive lower percentiles represent the large probability at zero while satisfying the strictly increasing format.\n\nPercentile 10: 0.02\nPercentile 20: 0.05\nPercentile 40: 0.12\nPercentile 60: 0.24\nPercentile 80: 3\nPercentile 90: 7",
+      "critique": "1. **The percentiles do not match the stated 66% for zero.** If P(0) is about 66%, the 60th percentile should be 0, not 0.24. The 10th–60th values (0.02–0.24) are meant to be a strictly increasing stand-in for a point mass at 0. They still imply a distribution that is not exactly what the prose says. If the true belief is about 60–66% zero, say so consistently. Nothing in the 40–60% range should sit above 0 unless P(0) is below 60%.\n\n2. **The base rate for the status quo is probably underweighted.** The background says there have been \"a number of yellow CHAs\" since November. The draft's research shows only one three-region episode, and the draft treats the 10–13 December alert as a one-off. A cold-leaning early winter, a Met Office outlook with increased chance of cold, and last winter's five episodes (two of them covering 7–9 regions) point to a fairly high share of alert-days. A roughly 34% chance of any alert on a given late-December day is plausible, but the draft gives no calculation for it. It simply extrapolates from the expiring alerts. That reasoning (\"alerts expire, so zero\") says nothing about 28 December specifically.\n\n3. **The conditional shape given an alert looks too smooth.** UKHSA alerts tend to be either regional (2–3 northern regions) or widespread (7–9). The draft's 80th percentile of 3 and 90th of 7 imply P(≥7) of about 10%. Last winter, two of five episodes were that large, so this tail may be a bit thin if any alert occurs. The mass between 1 and 6 also looks roughly right only by coincidence, not by reasoning.\n\n4. **Smaller points.**\n   - The research warns that the dashboard snapshot may be stale, and the draft does not consider how that interacts with the resolution rule (\"latest update available regardless of when it occurred\"). This is a minor risk if an alert ended without a later update.\n   - Planner forecasts are issued Mondays and Fridays. 28 December is a Monday, so the resolution day coincides with an update cycle.\n   - The \"nearly 15 days\" framing is imprecise, since it is exactly 15 days from close.\n\nDIRECTION: higher",
+      "final_text": "**Zero regions remains the most likely outcome, at about 64%.**\n\n1. **Percentiles — correct for the actual count.** With 64% at zero, the true 10th through 60th percentiles are all zero. The tiny positive values below are formatting stand-ins for those tied quantiles, not predictions of fractional regions.\n2. **Base rate — partly correct.** The December 13 expiry tells us why the existing alerts are unlikely to carry over, not whether a new alert will cover December 28. The seasonal outlook supports a modest upward revision in the chance of any alert, from 34% to 36%. But the cited episode counts do not establish how often alerts are active on late-December mornings: episode duration matters, and temperature-defined cold episodes are not the same as alerts. The 36% is a judgment, not a measured base rate.\n3. **Upper tail — partly correct.** A 90th percentile of seven does not pin the probability of seven or more at 10%. Still, last winter’s two widespread episodes support giving that scenario some weight. I put roughly 13% on seven to nine regions and raise the 90th percentile to eight, while keeping two or three regions plausible in a localized spell.\n4. **Timing — mixed.** The latest available dashboard update governs, so a stale display matters, though the December 13 expiry is evidence against treating those alerts as still active. December 28 is a Monday, but the planner cycle does not guarantee a dashboard update by 09:00 GMT. The lead time is **14 days and 15 hours**, so “nearly 15 days” was accurate.\n\nPercentile 10: 0.01\nPercentile 20: 0.02\nPercentile 40: 0.03\nPercentile 60: 0.04\nPercentile 80: 3\nPercentile 90: 8",
+      "parsed": [
+        [
+          0.1,
+          0.01
+        ],
+        [
+          0.2,
+          0.02
+        ],
+        [
+          0.4,
+          0.03
+        ],
+        [
+          0.6,
+          0.04
+        ],
+        [
+          0.8,
+          3.0
+        ],
+        [
+          0.9,
+          8.0
+        ]
+      ]
+    }
+  ],
+  "calibration_notes": [],
+  "aggregation": {
+    "declared_percentiles": [
+      [
+        0.0,
+        -0.5
+      ],
+      [
+        0.6257702703,
+        0.5
+      ],
+      [
+        0.6936621622,
+        1.5
+      ],
+      [
+        0.761966967,
+        2.5
+      ],
+      [
+        0.8116982097,
+        3.5
+      ],
+      [
+        0.8380179028,
+        4.5
+      ],
+      [
+        0.8643375959,
+        5.5
+      ],
+      [
+        0.890657289,
+        6.5
+      ],
+      [
+        0.9249372694,
+        7.5
+      ],
+      [
+        0.9624686347,
+        8.5
+      ],
+      [
+        1.0,
+        9.5
+      ]
+    ]
+  },
+  "final_prediction": {
+    "declared_percentiles": [
+      [
+        0.0,
+        -0.5
+      ],
+      [
+        0.6257702703,
+        0.5
+      ],
+      [
+        0.6936621622,
+        1.5
+      ],
+      [
+        0.761966967,
+        2.5
+      ],
+      [
+        0.8116982097,
+        3.5
+      ],
+      [
+        0.8380179028,
+        4.5
+      ],
+      [
+        0.8643375959,
+        5.5
+      ],
+      [
+        0.890657289,
+        6.5
+      ],
+      [
+        0.9249372694,
+        7.5
+      ],
+      [
+        0.9624686347,
+        8.5
+      ],
+      [
+        1.0,
+        9.5
+      ]
+    ]
+  },
+  "comment": "\n# SUMMARY\n*Question*: How many regions in England will have Cold-Health Alerts on December 28, 2026?\n*Final Prediction*: Probability distribution:\n- 10.00% chance of value below -0.340197\n- 20.00% chance of value below -0.180394\n- 40.00% chance of value below 0.139212\n- 60.00% chance of value below 0.458818\n- 80.00% chance of value below 3.264771\n- 90.00% chance of value below 6.772541\n\n*Total Cost*: $0.4474 (estimated)\n*Time Spent*: 1.14 minutes\n*LLMs*: `{'default': {'original_model': 'openrouter/openai/gpt-6.2-sol', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/openai/gpt-6.2-sol', 'temperature': 0.3, 'timeout': 180}, 'critic': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.3, 'timeout': 180}, 'parser': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 6, 'max_tokens': 4000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.0, 'timeout': 90}, 'summarizer': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 2, 'max_tokens': 2000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.0, 'timeout': 60}, 'researcher': {'original_model': 'openrouter/openai/gpt-6-luna', 'allowed_tries': 6, 'max_tokens': 8000, 'extra_body': {'plugins': [{'id': 'web', 'engine': 'native'}], 'web_search_options': {'search_context_size': 'high'}}, 'model': 'openrouter/openai/gpt-6-luna', 'temperature': 0.3, 'timeout': 180}}`\n*Bot Name*: DebateBot\n\n\n## Report 1 Summary\n### Forecasts\n*Forecaster 1*: Probability distribution:\n- 10.00% chance of value below 0.0\n- 20.00% chance of value below 0.001\n- 40.00% chance of value below 0.002\n- 60.00% chance of value below 0.003\n- 80.00% chance of value below 3.0\n- 90.00% chance of value below 6.0\n\n*Forecaster 2*: Probability distribution:\n- 10.00% chance of value below 0.01\n- 20.00% chance of value below 0.02\n- 40.00% chance of value below 0.03\n- 60.00% chance of value below 0.04\n- 80.00% chance of value below 3.0\n- 90.00% chance of value below 8.0\n\n*Forecaster 3*: Probability distribution:\n- 10.00% chance of value below 0.07\n- 20.00% chance of value below 0.14\n- 40.00% chance of value below 0.29\n- 60.00% chance of value below 0.43\n- 80.00% chance of value below 2.88\n- 90.00% chance of value below 6.79\n\n\n\n### Research Summary\nSummarize research was disabled for this run\n\n\n# RESEARCH\n## Report 1 Research\n### Web search\n### Briefing — Cold-Health Alerts on 28 December 2026\n\n**Resolution source / latest status:** The UKHSA dashboard’s latest displayed update is **9 December 2026, 11:59am**: yellow alerts for **3 regions**—North East, North West, and Yorkshire and The Humber—and no alert for the other six. Those alerts were scheduled to end **13 December at 9:00am GMT**. The dashboard had no later update available when checked on 13 December, so its displayed count is a dated snapshot, not confirmation of the live status after that end time. ([ukhsa-dashboard.data.gov.uk](https://ukhsa-dashboard.data.gov.uk/weather-health-alerts/cold))\n\n**Already resolved?** No. The resolution time, **9:00am GMT on 28 December 2026**, is in the future. UKHSA’s core alert season runs **1 November–31 March**. ([gov.uk](https://www.gov.uk/guidance/cold-health-alerting-system-overview))\n\n**Recent relevant updates (latest first):**\n- **9 December:** UKHSA announced the three-region yellow alert, in force from 10 December at 9:00pm through 13 December at 9:00am; its notice said other English regions were unaffected. ([gov.uk](https://www.gov.uk/government/news/ukhsa-issues-first-cold-health-alert-of-winter-202627))\n- **7 December:** The Met Office said it was too early to predict precise conditions several weeks ahead. ([metoffice.gov.uk](https://www.metoffice.gov.uk/blog/2026/is-it-too-early-to-predict-the-weather-later-this-month?googsrc=ai-uk))\n- **30 November:** The Met Office’s winter outlook indicated an increased chance of cold conditions across winter overall, while stressing that this does not specify conditions on particular dates or in particular places. ([metoffice.gov.uk](https://www.metoffice.gov.uk/blog/2026/winter-outlook-what-an-increased-chance-of-cold-really-means))\n\n**Scheduled information before resolution:** UKHSA says regional cold-health planner forecasts are normally issued **Mondays and Fridays** during the alert season. These routine updates—not a specific known decision or event—are the most relevant scheduled information before 28 December. ([gov.uk](https://www.gov.uk/guidance/cold-health-alerting-system-overview))\n\n**Base rates / context:** UKHSA’s report for winter **2025–26** recorded five cold episodes: one affected seven regions, one affected all nine, and the others affected two or three. These are temperature-defined episodes and not a direct historical frequency for alerts on 28 December. For winter **2023–24**, UKHSA reported three cold-alert periods and nine updates or extensions. ([gov.uk](https://www.gov.uk/government/statistics/cold-mortality-monitoring-report-england-winter-2025-to-2026/cold-mortality-monitoring-report-winter-2025-to-2026))\n\n**Prediction markets / expert expectations:** Metaculus hosts this same question; I found no separate market, and its public page did not expose an aggregate estimate when checked. The Met Office outlook is seasonal context, not a date-specific forecast. ([metaculus.com](https://www.metaculus.com/questions/46904/how-many-regions-in-england-will-have-cold-health-alerts-on-december-28-2026/?utm_source=openai))\n\n**Sources:**\n- [1](https://ukhsa-dashboard.data.gov.uk/weather-health-alerts/cold)\n- [2](https://www.gov.uk/guidance/cold-health-alerting-system-overview)\n- [3](https://www.gov.uk/government/news/ukhsa-issues-first-cold-health-alert-of-winter-202627)\n- [4](https://www.metoffice.gov.uk/blog/2026/is-it-too-early-to-predict-the-weather-later-this-month?googsrc=ai-uk)\n- [5](https://www.metoffice.gov.uk/blog/2026/winter-outlook-what-an-increased-chance-of-cold-really-means)\n- [6](https://www.gov.uk/government/statistics/cold-mortality-monitoring-report-england-winter-2025-to-2026/cold-mortality-monitoring-report-winter-2025-to-2026)\n- [7](https://www.metaculus.com/questions/46904/how-many-regions-in-england-will-have-cold-health-alerts-on-december-28-2026/?utm_source=openai)\n\n# FORECASTS\n\n## R1: Forecaster 1 Reasoning\n**Forecast: 0 regions is most likely, at 63%.** I assign 19% to 1–3 regions, 9% to 4–6, and 9% to 7–9.\n\n1. **Percentiles: partly correct.** The draft’s fractional values were too large to represent a point mass at zero. I use tiny offsets solely to meet the strict ordering requirement. The 80th percentile can still be 3: it depends on how much probability accumulates at 1 and 2.\n2. **Upper tail: partly correct.** An 80th percentile of 3 does not imply exactly 80% probability at or below 3, because the cumulative probability can jump at that count. Still, the evidence favors putting more of the nonzero probability on 1–3 regions. I lower the 90th percentile to 6 while retaining a chance of widespread alerts.\n3. **Base rate: correct.** The December 13 expiry is not a reason to expect no alert two weeks later. The briefing gives neither a late-December daily alert rate nor a date-specific forecast. I lower the zero estimate from 71% to 63% as a judgment call, not a measured base rate.\n4. **Staleness: correct.** The latest available dashboard update governs. An old update may still show an expired alert, so expiry alone does not guarantee a displayed zero. An extension or a new alert still active at 09:00 could also change the count.\n5. **Holiday timing: worth noting, but not directional.** December 28 is a Monday and a substitute bank holiday. The normal planner cadence does not establish that the alert dashboard will update before 09:00 GMT.\n\nPercentile 10: 0\nPercentile 20: 0.001\nPercentile 40: 0.002\nPercentile 60: 0.003\nPercentile 80: 3\nPercentile 90: 6\n\n**Reviewer critique considered before the final answer:**\n1. **The percentiles don't match the stated 71% at zero.** If P(0) is 71%, the 10th, 20th, 40th and 60th percentiles should all be 0 (or a hair above it for strict monotonicity). Values like 0.27 and 0.41 imply P(0) of only about 40–60%. The small positive values are not harmless \"rounding\". They shift mass off zero and misstate the distribution. The p80 of 3 also sits oddly beside a 71% zero mass.\n\n2. **The tail shape contradicts the base-rate evidence the draft cites.** In 2025–26, three of five episodes affected only 2–3 regions, one affected 7 and one affected 9. If about 29% of the mass is non-zero, the 1–3 region outcome should hold roughly half of it. The draft puts the 80th percentile at 3 and the 90th at 7, which implies only about 9% on 1–3 and about 20% on 4 or more. That is too top-heavy, and it depends on a weak reading of \"localized spells\" versus \"widespread spells\". The 90th percentile of 7 is probably too high, because it needs a 10% chance of a near-nationwide alert on one specific morning.\n\n3. **The 71% for zero has no real base-rate support.** The draft takes it from the fact that the current alerts expire on 13 December. It never estimates how often any alert is active at 09:00 on a given late-December day. The research gives no historical figure for 28 December, and the draft doesn't try to find one. That figure could well be 25–40%. Alerts that end on 13 December also say little about 28 December, which is 15 days later, beyond the Met Office's useful range. The seasonal \"increased chance of cold\" outlook is mentioned but not quantified.\n\n4. **Dashboard staleness is ignored.** The fine print says the latest available update counts regardless of when it occurred. The dashboard showed no update after 9 December, even though the alerts were due to end on 13 December. The draft does not consider how the dashboard displays expired alerts. It also does not consider that an alert could be extended, or issued with an end time just after 09:00 on 28 De …[truncated]\n\n\n## R1: Forecaster 2 Reasoning\n**Zero regions remains the most likely outcome, at about 64%.**\n\n1. **Percentiles — correct for the actual count.** With 64% at zero, the true 10th through 60th percentiles are all zero. The tiny positive values below are formatting stand-ins for those tied quantiles, not predictions of fractional regions.\n2. **Base rate — partly correct.** The December 13 expiry tells us why the existing alerts are unlikely to carry over, not whether a new alert will cover December 28. The seasonal outlook supports a modest upward revision in the chance of any alert, from 34% to 36%. But the cited episode counts do not establish how often alerts are active on late-December mornings: episode duration matters, and temperature-defined cold episodes are not the same as alerts. The 36% is a judgment, not a measured base rate.\n3. **Upper tail — partly correct.** A 90th percentile of seven does not pin the probability of seven or more at 10%. Still, last winter’s two widespread episodes support giving that scenario some weight. I put roughly 13% on seven to nine regions and raise the 90th percentile to eight, while keeping two or three regions plausible in a localized spell.\n4. **Timing — mixed.** The latest available dashboard update governs, so a stale display matters, though the December 13 expiry is evidence against treating those alerts as still active. December 28 is a Monday, but the planner cycle does not guarantee a dashboard update by 09:00 GMT. The lead time is **14 days and 15 hours**, so “nearly 15 days” was accurate.\n\nPercentile 10: 0.01\nPercentile 20: 0.02\nPercentile 40: 0.03\nPercentile 60: 0.04\nPercentile 80: 3\nPercentile 90: 8\n\n**Reviewer critique considered before the final answer:**\n1. **The percentiles do not match the stated 66% for zero.** If P(0) is about 66%, the 60th percentile should be 0, not 0.24. The 10th–60th values (0.02–0.24) are meant to be a strictly increasing stand-in for a point mass at 0. They still imply a distribution that is not exactly what the prose says. If the true belief is about 60–66% zero, say so consistently. Nothing in the 40–60% range should sit above 0 unless P(0) is below 60%.\n\n2. **The base rate for the status quo is probably underweighted.** The background says there have been \"a number of yellow CHAs\" since November. The draft's research shows only one three-region episode, and the draft treats the 10–13 December alert as a one-off. A cold-leaning early winter, a Met Office outlook with increased chance of cold, and last winter's five episodes (two of them covering 7–9 regions) point to a fairly high share of alert-days. A roughly 34% chance of any alert on a given late-December day is plausible, but the draft gives no calculation for it. It simply extrapolates from the expiring alerts. That reasoning (\"alerts expire, so zero\") says nothing about 28 December specifically.\n\n3. **The conditional shape given an alert looks too smooth.** UKHSA alerts tend to be either regional (2–3 northern regions) or widespread (7–9). The draft's 80th percentile of 3 and 90th of 7 imply P(≥7) of about 10%. Last winter, two of five episodes were that large, so this tail may be a bit thin if any alert occurs. The mass between 1 and 6 also looks roughly right only by coincidence, not by reasoning.\n\n4. **Smaller points.**\n- The research warns that the dashboard snapshot may be stale, and the draft does not consider how that interacts with the resolution rule (\"latest update available regardless of when it occurred\"). This is a minor risk if an alert ended without a later update.\n- Planner forecasts are issued Mondays and Fridays. 28 December is a Monday, so the resolution day coincides with an update cycle.\n- The \"nearly …[truncated]\n\n\n## R1: Forecaster 3 Reasoning\n**My forecast remains 0 regions, with a 70% chance that none has an alert at 09:00 GMT on December 28.**\n\n1. **Zero probability: revise slightly downward.** The early alert and the Met Office’s cold-leaning winter outlook support a modest increase in alert risk. But five temperature-defined cold episodes do not establish that alerts are active on 20–30% of winter days: we’d need their durations and the corresponding alert records. I move from 73% to 70%, not to 65%.\n2. **Upper tail: widen it.** Last winter’s seven- and nine-region cold episodes show that cold can be widespread, though they aren’t direct records of alert coverage. The December alert’s three-region footprint is not a strong guide to the next episode. I assign 16% to four or more regions.\n3. **Percentiles: clarify the convention.** The underlying forecast is a whole-number distribution. I spread each count’s probability over its rounding interval, clipped to 0–9, only to produce strictly increasing reported percentiles. The decimals do not imply fractional regions.\n4. **Persistence: allow for recurrence, not automatic carryover.** The draft already allowed for another cold spell. Extensions and recurring cold are plausible, but the December 9 update explicitly scheduled the alerts to end December 13. The latest update available at the cutoff governs; it need not be fresh, but the old three-region count alone is not evidence of an alert on December 28.\n\nPercentile 10: 0.07\nPercentile 20: 0.14\nPercentile 40: 0.29\nPercentile 60: 0.43\nPercentile 80: 2.88\nPercentile 90: 6.79\n\n**Reviewer critique considered before the final answer:**\n1. **P(0) = 73% may be a bit too high.** The draft barely uses the base rate. Winter 2025–26 had five cold episodes, two of them covering 7 and 9 regions. The 2026–27 season already has an early alert, and the Met Office outlook shows an increased chance of cold. Late December is climatologically near the start of the coldest part of the winter. Holding alerts for a whole winter day at roughly 20–30% frequency, plus early-season persistence and the cold-leaning outlook, puts P(≥1 region) closer to 30–35% than 27%. The draft cites no frequency figure and appears to have picked 73% by feel.\n\n2. **The right tail is too thin for the multi-region case.** UKHSA alerts are usually issued per episode, and they tend to cover many regions when they cover any. Last winter's episodes covered 7 and 9 regions, as well as 2 or 3. So conditional on any alert, 4–9 regions is a substantial share of outcomes, not a minor one. The draft's P90 of 5.75 and its \"three northern regions\" framing lean on the current episode's footprint. A P90 of 6–8 would be more defensible.\n\n3. **The lower percentiles are artificial.** P10 through P60 are spread over 0.07–0.41 to enforce monotonicity. That is harmless for scoring, but it is unneeded precision on a point mass. The jump from 0.41 at P60 to 2.67 at P80 is a rough placeholder for the 73% zero mass, not an actual distribution. It is internally consistent only if P(0) is about 73%, so the weak case for that number carries through to the whole spread.\n\n4. **The draft ignores some uncertainty on the status quo.** The alerts were due to end on 13 December. UKHSA often extends or reissues alerts, and the dashboard is updated irregularly. The draft is right that this does not matter much for 28 December. But it also gives no weight to cold regimes that persist or recur over 15 days, even though it treats the early start as a reason for only a \"modest\" bump.\n\nDIRECTION: higher\n\n\n\n# METHOD\n3 independent chains of forecaster (openrouter/openai/gpt-6.2-sol) → critic (openrouter/anthropic/claude-sonnet-5.5) → revision; final = median across chains, then calibration guard-rails.\n\nCalibration applied to the final forecast:\n- No adjustment needed.",
+  "submitted": true,
+  "cost_usd": 0.4474,
+  "seconds": 76.0
+}
