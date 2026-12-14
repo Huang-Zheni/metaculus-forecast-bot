@@ -1,0 +1,394 @@
+{
+  "question_id": 47331,
+  "post_id": 47080,
+  "url": "https://www.metaculus.com/questions/47080",
+  "type": "DiscreteQuestion",
+  "title": "What will be the December 2026 year-on-year change in the Tokyo 23-ward CPI excluding fresh food (\"core\"), as first published on 25 December 2026?",
+  "background": "**What this is.** Japan's Statistics Bureau publishes a mid-month preliminary CPI for the Tokyo 23 wards (東京都区部, 中旬速報値) roughly a week before the national CPI, making it the first read on Japanese inflation each month. The December 2026 edition is scheduled for 25 December 2026 at 08:30 JST (23:30 UTC on 24 December) per the e-Stat release calendar (https://www.e-stat.go.jp/release-calendar/detail/00200573/202612250830); the same release also carries the 2026 annual average.\n\n**Latest reading (November 2026, published 27 November 2026, 2025=100):** all items 103.8 (+2.8% y/y, +0.3% m/m SA); excluding fresh food (\"core\") 103.9 (+2.9% y/y, +0.5% m/m SA); excluding fresh food and energy 103.6 (+2.5% y/y, +0.1% m/m SA). Core at 2.9% was the highest of the 13 months shown in the release and marked a sharp re-acceleration from the 2026 low of 1.2% in May.\n\n**Core y/y, Tokyo 23 wards (%), Nov 2025 to Nov 2026:** 2.8, 2.3, 2.0, 1.9, 1.8, 1.4, 1.2, 1.5, 1.7, 1.8, 2.7, 2.6, 2.9 (source: https://edgeconsultancykw.com/tokyo-core-inflation-rises-2-9-percent-november-energy-largest-contributor/). Note that December 2025 printed 2.3%, i.e. 0.5pt below November 2025, so December's base is softer than November's and mechanical base effects in the December 2026 comparison will not simply mirror last month's.\n\n**What drove November.** Energy (weight 460) rose 12.0% m/m and 9.5% y/y, contributing 0.43pt: electricity +14.2% m/m / +9.5% y/y (0.27pt) and city gas +13.0% m/m / +13.7% y/y (0.16pt); 光熱・水道 rose 10.7% m/m. Food excluding fresh food was +3.1%, while rice (うるち米) fell 33.8% y/y (-0.19pt) and the free-preschool-fee policy cut 保育所保育料 by 100% (-0.21pt). The release's estimated policy effect on energy was -0.23pt, reflecting the gasoline provisional tax rate abolition (gasoline -1.1% y/y); rent contributed about +0.45pt.\n\n**Policy backdrop for the December print.** On 29 October 2026 the government announced new electricity and city-gas support for December 2026 to February 2027 usage: ¥1.0/kWh (electricity, low voltage) and ¥4.0/m³ (city gas) for December usage, rising to ¥4.5/kWh and ¥18.0/m³ for January and February usage. Because CPI electricity/gas prices reflect usage with a lag, the December-usage discount lands in the January 2027 CPI, whereas the December 2026 CPI reflects November usage and therefore carries no new subsidy. Last winter's support covered January to March 2026 usage, so the year-on-year effects are expected to roughly cancel from February 2027 (Dai-ichi Life Research Institute estimates the December-usage support alone cuts January 2027 core CPI by about 0.13pt). Forecasters should therefore not assume a subsidy-driven step down in the December 2026 figure.\n\n**Forecasting context.** Consensus for November was +3.0% core (QUICK median) versus 2.9% actual, and +2.7% core-core versus 2.5% actual, so recent prints have run slightly below consensus. National November 2026 CPI is released on 18 December 2026, and consensus for the Tokyo December figure will appear in the days before 25 December; both are useful inputs but neither fixes the outcome. Month-to-month moves of ±0.3pt or more are common in this series, and preliminary figures can be revised by 0.1pt in the following month's booklet (October 2026 all-items was first published as +2.8% and later shown as +2.7%).\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "resolution_criteria": "This question resolves to the year-on-year percentage change (前年同月比) in the 生鮮食品を除く総合 index — all items excluding fresh food (\"core\") — of the 消費者物価指数 東京都区部（中旬速報値） for 2026年12月分 (December 2026, 2025=100 base), as first published by Japan's Statistics Bureau (総務省統計局) on 25 December 2026 at 08:30 JST. The value is taken from 表１ of that release, in percent at the source's one-decimal precision (e.g., a published change of +2.9% resolves as 2.9). Primary source: https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html and its booklet PDF https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf, both of which are replaced with the December 2026 figures at release time. If neither page is accessible, the figure as reported by [credible sources](https://www.metaculus.com/faq/#definitions) will be used.",
+  "fine_print": "Only the figure first published on 25 December 2026 counts; later revisions (for example in the January 2027 release) do not change the resolution. The simultaneously published 2026 annual average and the 生鮮食品及びエネルギーを除く総合 (excluding fresh food and energy) series are not used.",
+  "close_time": "2026-12-14T10:01:22+00:00",
+  "scheduled_resolution_time": "2026-12-24T23:30:00+00:00",
+  "tournaments": [
+    "minibench"
+  ],
+  "run_started_utc": "2026-12-14T07:01:28.631930+00:00",
+  "bounds": {
+    "lower": "1.45",
+    "upper": "4.55",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "%"
+  },
+  "previous_failures": 0,
+  "research_sources": {
+    "Web search": "## Briefing — Tokyo 23-ward core CPI, December 2026\n\n**Resolution source and latest status.** The Statistics Bureau’s official Tokyo CPI page currently shows **November 2026**, published **27 November**: core CPI was **103.9 (2025=100), up 2.9% year on year**. The December figure has not been published. The official schedule lists the December Tokyo-wards release for **25 December 2026**; the e-Stat calendar entry is for **08:30 JST**. ([stat.go.jp](https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html))\n\n**Resolved? No.** As of **14 December 2026**, the question is still unresolved: the specified first publication is scheduled for **25 December**, after the question closes. The **2026 annual average** is due in the same release, but it is not the resolution value. ([stat.go.jp](https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf#page=12))\n\n**Recent developments and events before release**\n- **14 December:** The latest official CPI reading remains November’s 2.9%, following 2.6% in October. November’s result was below the reported **3.0% market forecast**. ([stat.go.jp](https://www.stat.go.jp/info/mail/pdf/20261127_no1921.pdf#page=1))\n- **17–18 December:** Bank of Japan monetary-policy meeting. **18 December:** national November CPI is scheduled; both precede the Tokyo release and may inform expectations, but neither determines the December Tokyo figure. ([boj.or.jp](https://www.boj.or.jp/en/about/calendar))\n- **Energy support:** The government’s 29 October program covers electricity and city-gas use from December 2026 through February 2027. Research commentary expects the year-on-year subsidy effect to be limited because support also applied to January–March 2026 usage; the December-usage support is not itself a reason to assume a December Tokyo CPI drop. ([please.untaint.us](https://please.untaint.us/?url=https://denkigas-gekihenkanwa.go.jp/))\n\n**Context and expectations.** The supplied monthly history shows December 2025 core inflation at **2.3%**, versus **2.8% in November 2025**—a softer comparison base. For reference, 2026 readings ranged from **1.2% in May to 2.9% in November**; the latest official figure is at that range’s high. ([stat.go.jp](https://www.stat.go.jp/info/mail/pdf/20261127_no1921.pdf#page=1)) A December-specific Tokyo consensus was not evident in the sources checked; the latest reported Tokyo consensus was November’s 3.0%. Research forecasts found were mainly for national fiscal-year CPI, not this Tokyo monthly print. I found no prediction market clearly matching this exact Tokyo December measure; available CPI markets covered different series. ([polymarket.com](https://polymarket.com/economy/CPI?utm_source=openai))\n\n**Sources:**\n- [1](https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html)\n- [2](https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf#page=12)\n- [3](https://www.stat.go.jp/info/mail/pdf/20261127_no1921.pdf#page=1)\n- [4](https://www.boj.or.jp/en/about/calendar)\n- [5](https://please.untaint.us/?url=https://denkigas-gekihenkanwa.go.jp/)\n- [6](https://polymarket.com/economy/CPI?utm_source=openai)"
+  },
+  "chains": [
+    {
+      "mode": "debate",
+      "draft": "My central forecast is **3.1% year on year** for the first-published December Tokyo core CPI.\n\n- **Time remaining:** The release is about 11 days away, but the question closes today, before the national November CPI and any late Tokyo consensus can inform the forecast.\n- **If little changes:** November’s 2.9% is the anchor. December’s softer year-on-year comparison suggests some upside, but the 0.5-point drop in inflation between November and December 2025 does not mechanically add 0.5 points to this print. The new utility subsidy is expected to affect January CPI, not December.\n- **If the recent trend continues:** Another increase like November’s 0.3-point rise would put December at 3.2%. I would not extrapolate the full November energy jump: prices can stay elevated without repeating that monthly increase.\n- **Expert and market expectations:** I have no December-specific consensus to anchor on. November’s 3.0% consensus versus 2.9% actual is a modest reason not to lean too heavily on the recent acceleration.\n- **Surprise scenarios:** A partial reversal in utility prices combined with softer food prices could bring the print toward 2.5%. A further rise in utility bills alongside firmer food and services prices could push it toward 3.7%.\n\nPercentile 10: 2.5\nPercentile 20: 2.7\nPercentile 40: 3.0\nPercentile 60: 3.2\nPercentile 80: 3.5\nPercentile 90: 3.7",
+      "critique": "1. **The \"softer base\" argument is a logic error, and it drives the upside lean.** The y/y change in December 2026 equals November's 2.9 plus (Dec 2026 m/m minus Dec 2025 m/m). The 0.5pt drop from 2.8% to 2.3% between Nov and Dec 2025 mostly reflects a strong Dec 2024 m/m in the prior-year base. It says little about whether Dec 2025 m/m was weak, and that is the number that matters for this print. The draft half-concedes this (\"not mechanically\") but still sets the median at 3.1, above the last print. The background's \"softer base\" wording is misleading. Nothing in the research shows a weak Dec 2025 m/m that would push y/y up. The draft needs an actual Dec 2025 core index or m/m figure, or it should stay close to 2.9.\n\n2. **The draft does not address why energy jumped, which is the key swing factor.** Electricity rose 14% m/m and city gas 13%, and energy contributed 0.43pt. The draft says only that it would not \"extrapolate\" this. Whether the jump was a one-off from subsidy expiry and base effects, or an ongoing fuel-cost-adjustment pass-through that continues into December, decides whether December moves up or reverses. The draft does not distinguish these cases. It also says nothing on whether Dec 2025 energy was flat.\n   - With no new subsidy in the December CPI, energy y/y probably holds near 9–10%. The rice drag (−0.19pt) and the free preschool fees (−0.21pt) also persist, since they are policy levels that carry into December.\n   - The mechanical default is therefore \"about unchanged\", not a rise.\n\n3. **The draft gives too little weight to the status quo and the consensus bias.**\n   - Prints ran below consensus in November (2.9 against 3.0, and core-core 2.5 against 2.7). Nov core was already the 13-month high after a +0.3pt jump.\n   - The draft acknowledges the shortfall but still puts the median 0.2pt above the last print. A median near 2.9–3.0 is better supported.\n   - Core-core was only +0.1% m/m SA, so underlying momentum is not strong enough to justify extra upside.\n\n4. **The interval is slightly wide for a one-step-ahead horizon.** The 10–90 range of 2.5–3.7 is 1.2pt wide. The briefing's cited month-to-month volatility of ±0.3 does not call for much more than a 0.8–1.0pt 80% band around a well-anchored status quo. Recentering lower would be more useful than widening.\n\n5. **A minor point on timing.** The note that the question closes before the national CPI is correct. The draft treats this as a reason for uncertainty but never says it is working without any December consensus. This is only a small calibration issue.\n\nDIRECTION: lower",
+      "final_text": "My forecast is **2.9% year on year** for the first-published December Tokyo 23-ward CPI excluding fresh food.\n\n1. **Base effect — correct.** The change from November’s 2.9% depends on December’s unadjusted monthly index change relative to December 2025’s. The drop in year-on-year inflation from November to December 2025 does not establish that December 2025 had a weak monthly reading. I remove that upside adjustment.\n2. **Energy — partly correct.** November’s utility jump makes it important to distinguish a one-off price reset from continuing increases. December CPI will not reflect the new subsidy, but that alone does not establish that energy inflation will hold at 9–10%; last December’s prices also matter. Free preschool fees are likely to remain a drag, but rice’s contribution can change with prices and the comparison base.\n3. **Momentum and consensus — partly correct.** Core excluding energy rose just 0.1% month on month, seasonally adjusted, which gives little reason to extrapolate November’s acceleration. November’s consensus misses are not enough to establish a persistent forecasting bias. I recenter on 2.9%.\n4. **Uncertainty — partly correct.** I narrow the 10th–90th percentile range from 1.2 to 1.0 percentage points. Typical monthly moves do not by themselves determine the tails, especially after a large utility-price jump.\n5. **Timing — correct; omission claim incorrect.** The question closes before national November CPI, and the draft explicitly noted that no December-specific consensus was available.\n\nPercentile 10: 2.4\nPercentile 20: 2.6\nPercentile 40: 2.8\nPercentile 60: 3.0\nPercentile 80: 3.2\nPercentile 90: 3.4",
+      "parsed": [
+        [
+          0.1,
+          2.4
+        ],
+        [
+          0.2,
+          2.6
+        ],
+        [
+          0.4,
+          2.8
+        ],
+        [
+          0.6,
+          3.0
+        ],
+        [
+          0.8,
+          3.2
+        ],
+        [
+          0.9,
+          3.4
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "My central forecast is **+3.0% year on year** for the first-published December Tokyo core CPI. The release is about 11 days away, and I don’t have a December-specific consensus to anchor on. November’s 2.9% print, just below the 3.0% consensus, is the best starting point.\n\nIf December’s monthly price change matches last December’s, the year-on-year rate stays near 2.9%. If the recent acceleration continues, a print around 3.2% is plausible. I expect only a modest increase: November’s jump was heavily energy-driven, and while the new utility subsidy won’t lower December’s reading, its absence doesn’t imply another jump in utility prices. December 2025’s lower year-on-year reading is also not, by itself, a mechanical 0.5-point boost.\n\nA downside surprise around 2.5% could come from a partial reversal in energy prices combined with softer food inflation. A print around 3.6% could come from further utility increases alongside firmer food or services prices.\n\nPercentile 10: 2.5\nPercentile 20: 2.7\nPercentile 40: 2.9\nPercentile 60: 3.1\nPercentile 80: 3.4\nPercentile 90: 3.6",
+      "critique": "1. **The base-effect reasoning is muddled.** The draft calls the 0.5pt drop in y/y from Nov 2025 to Dec 2025 \"not a mechanical boost,\" but never works out what matters. The y/y change from Nov to Dec 2026 is roughly (Dec 2026 m/m) minus (Dec 2025 m/m). The Nov-to-Dec 2025 drop in y/y mostly reflects Dec 2024's strong m/m, so it says little about Dec 2025's own m/m. The draft never estimates Dec 2025's m/m, which is the figure that anchors the forecast. Its \"if December matches last December, y/y stays near 2.9\" line is correct, but the +0.1pt shift in the median is not tied to any quantified driver.\n\n2. **The energy-reversal downside scenario is weakly motivated.** November's jump (electricity +14% m/m, gas +13% m/m) looks like a policy or fuel-cost-adjustment step. The draft's 2.5% scenario assumes a \"partial reversal in energy prices,\" but the research gives no basis for a reversal. The new support only reaches CPI in January, and the lag structure could instead pass further fuel-cost pass-through into December. The draft explains neither the direction nor the size of the energy risk, so the tails look arbitrary.\n\n3. **The draft ignores key components that could move the print.** The rice y/y drag (−0.19pt) and the free preschool policy drag (−0.21pt) are not tracked. The gasoline tax effect is also not discussed, even though the provisional tax abolition at end-2025 matters for the base. The draft also does not use the core-ex-energy trend: 2.5% y/y with only +0.1% m/m SA in November, which suggests underlying inflation is not accelerating.\n\n4. **Possibly too narrow a distribution.** The series has recently moved 1.8 → 2.7 in a single month and 2.6 → 2.9 the next. The question background says ±0.3pt monthly moves are common. An 80% band of 2.5–3.6 is reasonable, but it is skewed upward without justification. The draft's own \"plausible 3.2%\" scenario sits close to its 80th percentile (3.4). Recent prints have also run below consensus, which argues against shifting the median above the last print. The question creator's 1.5–4.5 bounds are far wider than this, so the tails are fine.\n\nDIRECTION: keep",
+      "final_text": "**Central forecast: 2.9%** for the December 2026 Tokyo 23-ward CPI excluding fresh food, as first published on 25 December.\n\n1. **Base effect — correct about the missing anchor.** The change in year-on-year inflation is approximately December 2026’s unadjusted monthly price change minus December 2025’s. The drop from 2.8% to 2.3% a year ago does not establish either December 2025’s monthly change or that December 2024 was unusually strong. Without the relevant index levels, I center on similar December monthly changes rather than assume a 0.1-point pickup.\n2. **Energy — correct.** November’s utility jump gives no clear reason to expect a reversal. The new subsidy first affects January CPI, not December. Energy still matters in both directions: a 5% difference in the energy index’s December monthly move versus a year earlier would shift core inflation by roughly 0.2 percentage points, given its weight.\n3. **Other components — correct.** Rice and free preschool already subtract about 0.19 and 0.21 points, respectively; I would not count those drags again as new December declines. The gasoline tax cut’s year-on-year drag can fade as lower prices enter the comparison base, but the December effect depends on when they were recorded. November’s core-ex-energy rise of just 0.1% month on month, seasonally adjusted, argues against assuming broad acceleration.\n4. **Distribution — partly correct.** I remove the upward skew and modestly widen the 80% interval. Recent consensus misses are not a strong December signal, and the creator’s bounds are not probability targets.\n\nPercentile 10: 2.3\nPercentile 20: 2.5\nPercentile 40: 2.8\nPercentile 60: 3.0\nPercentile 80: 3.3\nPercentile 90: 3.5",
+      "parsed": [
+        [
+          0.1,
+          2.3
+        ],
+        [
+          0.2,
+          2.5
+        ],
+        [
+          0.4,
+          2.8
+        ],
+        [
+          0.6,
+          3.0
+        ],
+        [
+          0.8,
+          3.3
+        ],
+        [
+          0.9,
+          3.5
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "My central forecast is **3.0% year on year** for the first-published December Tokyo core CPI.\n\n- **Time remaining:** The forecast closes about 11 days before the release. Neither the national November CPI nor a late Tokyo consensus is available for this forecast.\n- **If nothing changes:** Carrying forward November’s 2.9% is a reasonable baseline. That means December prices rise by about as much as they did last December, not that the index stays flat. The drop from 2.8% to 2.3% in late 2025 does not by itself imply a 0.5 percentage-point boost this December; the actual November-to-December 2025 index change is what matters.\n- **If the trend continues:** Repeating November’s 0.3 percentage-point acceleration would give 3.2%. I expect less acceleration because November’s jump was energy-heavy and unlikely to repeat in full. But the new utility subsidy does not enter the December CPI, so it is not a reason to forecast a sharp reversal.\n- **Expert and market expectations:** There is no December-specific consensus in the supplied research. November’s 3.0% consensus versus 2.9% actual is a modest reason not to extrapolate the upside.\n- **Surprises:** A partial reversal in energy prices combined with softer food or services could put the print near 2.5%. Another utility increase alongside firmer food and services could take it to 3.5% or higher.\n\nPercentile 10: 2.5\nPercentile 20: 2.7\nPercentile 40: 2.9\nPercentile 60: 3.1\nPercentile 80: 3.3\nPercentile 90: 3.5",
+      "critique": "1. **The median contradicts the stated reasoning.** The draft's baseline is \"carry forward 2.9%\". It says November's 3.0% consensus versus 2.9% actual argues against extrapolating the upside, and that the 0.3pt acceleration is unlikely to repeat. It then sets a 3.0% central forecast, with the 40th and 60th percentiles at 2.9 and 3.1. Nothing in the research supports a tilt above 2.9. The Nov-to-Dec 2025 and Nov-to-Dec 2026 index changes are both unknown, so there is no evidence for an upward drift. The distribution is skewed up without justification. Recent prints also ran slightly below consensus, and 2.9% is already the 13-month high.\n\n2. **The \"energy reversal\" downside scenario is weakly grounded, and the energy mechanics are underused.**\n   - November's energy jump (+12% m/m, electricity +14.2%, gas +13.0%) is a level shift.\n   - The December CPI reflects November usage, which carries no new subsidy, as the draft notes. The December CPI therefore likely keeps the energy level near November's, so the y/y energy contribution of roughly +0.4pt probably persists.\n   - A reversal to 2.5% via energy needs a specific mechanism, such as fuel-cost-adjustment lags or base moves. The draft does not identify one.\n   - The more plausible variation comes from the non-energy base: the December 2025 m/m moves for rice, services and food. The draft did not quantify these.\n   - The gasoline tax abolition took effect at the end of December 2025, so the gasoline y/y drag (-1.1% in November) probably persists in December. The draft does not mention this.\n\n3. **The base-effect point is dismissed too quickly.** The draft is right that a 0.5pt drop in the y/y rate does not by itself imply a boost. But it never estimates what the Nov-to-Dec 2025 index change was, so it ignores the one piece of base information it was given. The draft also never uses the gap between core (2.9) and core-core (2.5), which is about 0.4pt of energy. That gap sets the baseline if energy stays put.\n\n4. **The spread is acceptable but not tuned.** The 10–90 range of 2.5–3.5 is reasonable given ±0.3pt moves and 0.1pt revisions. It is symmetric around a median that is too high, rather than centred on the 2.9 status quo.\n\nDIRECTION: lower",
+      "final_text": "My median forecast is **2.9%** for the first-published December 2026 Tokyo 23-ward CPI excluding fresh food.\n\n1. **Center — lower by 0.1 point.** The draft was symmetric, not upward-skewed, and a 3.0% median did not require November’s full acceleration to repeat. But the evidence does not justify even a small acceleration over 2.9%. November’s consensus miss and 13-month high are not, on their own, reasons to predict a decline.\n\n2. **Energy — retain the higher level as the baseline, not a fixed contribution.** The new utility subsidy does not enter December CPI, so there is no identified policy trigger for a reversal. But even flat monthly utility prices would not guarantee that energy’s roughly +0.4-point year-on-year contribution persists: last December’s prices also matter. Likewise, the gasoline tax timing alone does not establish that November’s gasoline drag persists. Softer food or services could produce a downside surprise without an energy reversal.\n\n3. **Base effects — acknowledge the missing comparison.** December 2025’s 2.3% year-on-year rate, versus 2.8% in November, does not tell us how much the index moved between those months. December 2026 inflation stays near 2.9% if this December’s monthly price change roughly matches last December’s. The core/core-core gap corroborates energy’s importance in November but does not pin down December.\n\n4. **Spread — keep the width and recenter.** A one-point 10th–90th percentile span allows for sizable monthly surprises. Later revisions do not count.\n\nPercentile 10: 2.4\nPercentile 20: 2.6\nPercentile 40: 2.8\nPercentile 60: 3.0\nPercentile 80: 3.2\nPercentile 90: 3.4",
+      "parsed": [
+        [
+          0.1,
+          2.4
+        ],
+        [
+          0.2,
+          2.6
+        ],
+        [
+          0.4,
+          2.8
+        ],
+        [
+          0.6,
+          3.0
+        ],
+        [
+          0.8,
+          3.2
+        ],
+        [
+          0.9,
+          3.4
+        ]
+      ]
+    }
+  ],
+  "calibration_notes": [],
+  "aggregation": {
+    "declared_percentiles": [
+      [
+        0.0504,
+        1.45
+      ],
+      [
+        0.0559225806,
+        1.55
+      ],
+      [
+        0.0614451613,
+        1.65
+      ],
+      [
+        0.0669677419,
+        1.75
+      ],
+      [
+        0.0724903226,
+        1.8499999999999999
+      ],
+      [
+        0.0780129032,
+        1.95
+      ],
+      [
+        0.0835354839,
+        2.05
+      ],
+      [
+        0.0890580645,
+        2.15
+      ],
+      [
+        0.0945806452,
+        2.25
+      ],
+      [
+        0.1001032258,
+        2.3499999999999996
+      ],
+      [
+        0.1277258065,
+        2.4499999999999997
+      ],
+      [
+        0.1774483871,
+        2.55
+      ],
+      [
+        0.2518709677,
+        2.6499999999999995
+      ],
+      [
+        0.3509935484,
+        2.75
+      ],
+      [
+        0.450116129,
+        2.8499999999999996
+      ],
+      [
+        0.5492387097,
+        2.9499999999999997
+      ],
+      [
+        0.6483612903,
+        3.05
+      ],
+      [
+        0.747483871,
+        3.1499999999999995
+      ],
+      [
+        0.8219064516,
+        3.25
+      ],
+      [
+        0.8716290323,
+        3.3499999999999996
+      ],
+      [
+        0.898799439,
+        3.4499999999999997
+      ],
+      [
+        0.9034176718,
+        3.55
+      ],
+      [
+        0.9080359046,
+        3.6499999999999995
+      ],
+      [
+        0.9126541374,
+        3.75
+      ],
+      [
+        0.9172723703,
+        3.8499999999999996
+      ],
+      [
+        0.9218906031,
+        3.9499999999999993
+      ],
+      [
+        0.9265088359,
+        4.05
+      ],
+      [
+        0.9311270687,
+        4.1499999999999995
+      ],
+      [
+        0.9357453015,
+        4.25
+      ],
+      [
+        0.9403635344,
+        4.35
+      ],
+      [
+        0.9449817672,
+        4.449999999999999
+      ],
+      [
+        0.9496,
+        4.55
+      ]
+    ]
+  },
+  "final_prediction": {
+    "declared_percentiles": [
+      [
+        0.0504,
+        1.45
+      ],
+      [
+        0.0559225806,
+        1.55
+      ],
+      [
+        0.0614451613,
+        1.65
+      ],
+      [
+        0.0669677419,
+        1.75
+      ],
+      [
+        0.0724903226,
+        1.8499999999999999
+      ],
+      [
+        0.0780129032,
+        1.95
+      ],
+      [
+        0.0835354839,
+        2.05
+      ],
+      [
+        0.0890580645,
+        2.15
+      ],
+      [
+        0.0945806452,
+        2.25
+      ],
+      [
+        0.1001032258,
+        2.3499999999999996
+      ],
+      [
+        0.1277258065,
+        2.4499999999999997
+      ],
+      [
+        0.1774483871,
+        2.55
+      ],
+      [
+        0.2518709677,
+        2.6499999999999995
+      ],
+      [
+        0.3509935484,
+        2.75
+      ],
+      [
+        0.450116129,
+        2.8499999999999996
+      ],
+      [
+        0.5492387097,
+        2.9499999999999997
+      ],
+      [
+        0.6483612903,
+        3.05
+      ],
+      [
+        0.747483871,
+        3.1499999999999995
+      ],
+      [
+        0.8219064516,
+        3.25
+      ],
+      [
+        0.8716290323,
+        3.3499999999999996
+      ],
+      [
+        0.898799439,
+        3.4499999999999997
+      ],
+      [
+        0.9034176718,
+        3.55
+      ],
+      [
+        0.9080359046,
+        3.6499999999999995
+      ],
+      [
+        0.9126541374,
+        3.75
+      ],
+      [
+        0.9172723703,
+        3.8499999999999996
+      ],
+      [
+        0.9218906031,
+        3.9499999999999993
+      ],
+      [
+        0.9265088359,
+        4.05
+      ],
+      [
+        0.9311270687,
+        4.1499999999999995
+      ],
+      [
+        0.9357453015,
+        4.25
+      ],
+      [
+        0.9403635344,
+        4.35
+      ],
+      [
+        0.9449817672,
+        4.449999999999999
+      ],
+      [
+        0.9496,
+        4.55
+      ]
+    ]
+  },
+  "comment": "\n# SUMMARY\n*Question*: What will be the December 2026 year-on-year change in the Tokyo 23-ward CPI excluding fresh food (\"core\"), as first published on 25 December 2026?\n*Final Prediction*: Probability distribution:\n- 10.00% chance of value below 2.348131\n- 20.00% chance of value below 2.580302\n- 40.00% chance of value below 2.79944\n- 60.00% chance of value below 3.001211\n- 80.00% chance of value below 3.220565\n- 90.00% chance of value below 3.475996\n\n*Total Cost*: $0.5391 (estimated)\n*Time Spent*: 1.18 minutes\n*LLMs*: `{'default': {'original_model': 'openrouter/openai/gpt-6.2-sol', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/openai/gpt-6.2-sol', 'temperature': 0.3, 'timeout': 180}, 'critic': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.3, 'timeout': 180}, 'parser': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 6, 'max_tokens': 4000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.0, 'timeout': 90}, 'summarizer': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 2, 'max_tokens': 2000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.0, 'timeout': 60}, 'researcher': {'original_model': 'openrouter/openai/gpt-6-luna', 'allowed_tries': 6, 'max_tokens': 8000, 'extra_body': {'plugins': [{'id': 'web', 'engine': 'native'}], 'web_search_options': {'search_context_size': 'high'}}, 'model': 'openrouter/openai/gpt-6-luna', 'temperature': 0.3, 'timeout': 180}}`\n*Bot Name*: DebateBot\n\n\n## Report 1 Summary\n### Forecasts\n*Forecaster 1*: Probability distribution:\n- 10.00% chance of value below 2.4\n- 20.00% chance of value below 2.6\n- 40.00% chance of value below 2.8\n- 60.00% chance of value below 3.0\n- 80.00% chance of value below 3.2\n- 90.00% chance of value below 3.4\n\n*Forecaster 2*: Probability distribution:\n- 10.00% chance of value below 2.3\n- 20.00% chance of value below 2.5\n- 40.00% chance of value below 2.8\n- 60.00% chance of value below 3.0\n- 80.00% chance of value below 3.3\n- 90.00% chance of value below 3.5\n\n*Forecaster 3*: Probability distribution:\n- 10.00% chance of value below 2.4\n- 20.00% chance of value below 2.6\n- 40.00% chance of value below 2.8\n- 60.00% chance of value below 3.0\n- 80.00% chance of value below 3.2\n- 90.00% chance of value below 3.4\n\n\n\n### Research Summary\nSummarize research was disabled for this run\n\n\n# RESEARCH\n## Report 1 Research\n### Web search\n### Briefing — Tokyo 23-ward core CPI, December 2026\n\n**Resolution source and latest status.** The Statistics Bureau’s official Tokyo CPI page currently shows **November 2026**, published **27 November**: core CPI was **103.9 (2025=100), up 2.9% year on year**. The December figure has not been published. The official schedule lists the December Tokyo-wards release for **25 December 2026**; the e-Stat calendar entry is for **08:30 JST**. ([stat.go.jp](https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html))\n\n**Resolved? No.** As of **14 December 2026**, the question is still unresolved: the specified first publication is scheduled for **25 December**, after the question closes. The **2026 annual average** is due in the same release, but it is not the resolution value. ([stat.go.jp](https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf#page=12))\n\n**Recent developments and events before release**\n- **14 December:** The latest official CPI reading remains November’s 2.9%, following 2.6% in October. November’s result was below the reported **3.0% market forecast**. ([stat.go.jp](https://www.stat.go.jp/info/mail/pdf/20261127_no1921.pdf#page=1))\n- **17–18 December:** Bank of Japan monetary-policy meeting. **18 December:** national November CPI is scheduled; both precede the Tokyo release and may inform expectations, but neither determines the December Tokyo figure. ([boj.or.jp](https://www.boj.or.jp/en/about/calendar))\n- **Energy support:** The government’s 29 October program covers electricity and city-gas use from December 2026 through February 2027. Research commentary expects the year-on-year subsidy effect to be limited because support also applied to January–March 2026 usage; the December-usage support is not itself a reason to assume a December Tokyo CPI drop. ([please.untaint.us](https://please.untaint.us/?url=https://denkigas-gekihenkanwa.go.jp/))\n\n**Context and expectations.** The supplied monthly history shows December 2025 core inflation at **2.3%**, versus **2.8% in November 2025**—a softer comparison base. For reference, 2026 readings ranged from **1.2% in May to 2.9% in November**; the latest official figure is at that range’s high. ([stat.go.jp](https://www.stat.go.jp/info/mail/pdf/20261127_no1921.pdf#page=1)) A December-specific Tokyo consensus was not evident in the sources checked; the latest reported Tokyo consensus was November’s 3.0%. Research forecasts found were mainly for national fiscal-year CPI, not this Tokyo monthly print. I found no prediction market clearly matching this exact Tokyo December measure; available CPI markets covered different series. ([polymarket.com](https://polymarket.com/economy/CPI?utm_source=openai))\n\n**Sources:**\n- [1](https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html)\n- [2](https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf#page=12)\n- [3](https://www.stat.go.jp/info/mail/pdf/20261127_no1921.pdf#page=1)\n- [4](https://www.boj.or.jp/en/about/calendar)\n- [5](https://please.untaint.us/?url=https://denkigas-gekihenkanwa.go.jp/)\n- [6](https://polymarket.com/economy/CPI?utm_source=openai)\n\n# FORECASTS\n\n## R1: Forecaster 1 Reasoning\nMy median forecast is **2.9%** for the first-published December 2026 Tokyo 23-ward CPI excluding fresh food.\n\n1. **Center — lower by 0.1 point.** The draft was symmetric, not upward-skewed, and a 3.0% median did not require November’s full acceleration to repeat. But the evidence does not justify even a small acceleration over 2.9%. November’s consensus miss and 13-month high are not, on their own, reasons to predict a decline.\n\n2. **Energy — retain the higher level as the baseline, not a fixed contribution.** The new utility subsidy does not enter December CPI, so there is no identified policy trigger for a reversal. But even flat monthly utility prices would not guarantee that energy’s roughly +0.4-point year-on-year contribution persists: last December’s prices also matter. Likewise, the gasoline tax timing alone does not establish that November’s gasoline drag persists. Softer food or services could produce a downside surprise without an energy reversal.\n\n3. **Base effects — acknowledge the missing comparison.** December 2025’s 2.3% year-on-year rate, versus 2.8% in November, does not tell us how much the index moved between those months. December 2026 inflation stays near 2.9% if this December’s monthly price change roughly matches last December’s. The core/core-core gap corroborates energy’s importance in November but does not pin down December.\n\n4. **Spread — keep the width and recenter.** A one-point 10th–90th percentile span allows for sizable monthly surprises. Later revisions do not count.\n\nPercentile 10: 2.4\nPercentile 20: 2.6\nPercentile 40: 2.8\nPercentile 60: 3.0\nPercentile 80: 3.2\nPercentile 90: 3.4\n\n**Reviewer critique considered before the final answer:**\n1. **The median contradicts the stated reasoning.** The draft's baseline is \"carry forward 2.9%\". It says November's 3.0% consensus versus 2.9% actual argues against extrapolating the upside, and that the 0.3pt acceleration is unlikely to repeat. It then sets a 3.0% central forecast, with the 40th and 60th percentiles at 2.9 and 3.1. Nothing in the research supports a tilt above 2.9. The Nov-to-Dec 2025 and Nov-to-Dec 2026 index changes are both unknown, so there is no evidence for an upward drift. The distribution is skewed up without justification. Recent prints also ran slightly below consensus, and 2.9% is already the 13-month high.\n\n2. **The \"energy reversal\" downside scenario is weakly grounded, and the energy mechanics are underused.**\n- November's energy jump (+12% m/m, electricity +14.2%, gas +13.0%) is a level shift.\n- The December CPI reflects November usage, which carries no new subsidy, as the draft notes. The December CPI therefore likely keeps the energy level near November's, so the y/y energy contribution of roughly +0.4pt probably persists.\n- A reversal to 2.5% via energy needs a specific mechanism, such as fuel-cost-adjustment lags or base moves. The draft does not identify one.\n- The more plausible variation comes from the non-energy base: the December 2025 m/m moves for rice, services and food. The draft did not quantify these.\n- The gasoline tax abolition took effect at the end of December 2025, so the gasoline y/y drag (-1.1% in November) probably persists in December. The draft does not mention this.\n\n3. **The base-effect point is dismissed too quickly.** The draft is right that a 0.5pt drop in the y/y rate does not by itself imply a boost. But it never estimates what the Nov-to-Dec 2025 index change was, so it ignores the one piece of base information it was given. The draft also never uses the gap between core (2.9) and core-core (2.5), which is about 0.4pt of energy. That gap sets the baseline if energy stays put.\n\n4. **The  …[truncated]\n\n\n## R1: Forecaster 2 Reasoning\n**Central forecast: 2.9%** for the December 2026 Tokyo 23-ward CPI excluding fresh food, as first published on 25 December.\n\n1. **Base effect — correct about the missing anchor.** The change in year-on-year inflation is approximately December 2026’s unadjusted monthly price change minus December 2025’s. The drop from 2.8% to 2.3% a year ago does not establish either December 2025’s monthly change or that December 2024 was unusually strong. Without the relevant index levels, I center on similar December monthly changes rather than assume a 0.1-point pickup.\n2. **Energy — correct.** November’s utility jump gives no clear reason to expect a reversal. The new subsidy first affects January CPI, not December. Energy still matters in both directions: a 5% difference in the energy index’s December monthly move versus a year earlier would shift core inflation by roughly 0.2 percentage points, given its weight.\n3. **Other components — correct.** Rice and free preschool already subtract about 0.19 and 0.21 points, respectively; I would not count those drags again as new December declines. The gasoline tax cut’s year-on-year drag can fade as lower prices enter the comparison base, but the December effect depends on when they were recorded. November’s core-ex-energy rise of just 0.1% month on month, seasonally adjusted, argues against assuming broad acceleration.\n4. **Distribution — partly correct.** I remove the upward skew and modestly widen the 80% interval. Recent consensus misses are not a strong December signal, and the creator’s bounds are not probability targets.\n\nPercentile 10: 2.3\nPercentile 20: 2.5\nPercentile 40: 2.8\nPercentile 60: 3.0\nPercentile 80: 3.3\nPercentile 90: 3.5\n\n**Reviewer critique considered before the final answer:**\n1. **The base-effect reasoning is muddled.** The draft calls the 0.5pt drop in y/y from Nov 2025 to Dec 2025 \"not a mechanical boost,\" but never works out what matters. The y/y change from Nov to Dec 2026 is roughly (Dec 2026 m/m) minus (Dec 2025 m/m). The Nov-to-Dec 2025 drop in y/y mostly reflects Dec 2024's strong m/m, so it says little about Dec 2025's own m/m. The draft never estimates Dec 2025's m/m, which is the figure that anchors the forecast. Its \"if December matches last December, y/y stays near 2.9\" line is correct, but the +0.1pt shift in the median is not tied to any quantified driver.\n\n2. **The energy-reversal downside scenario is weakly motivated.** November's jump (electricity +14% m/m, gas +13% m/m) looks like a policy or fuel-cost-adjustment step. The draft's 2.5% scenario assumes a \"partial reversal in energy prices,\" but the research gives no basis for a reversal. The new support only reaches CPI in January, and the lag structure could instead pass further fuel-cost pass-through into December. The draft explains neither the direction nor the size of the energy risk, so the tails look arbitrary.\n\n3. **The draft ignores key components that could move the print.** The rice y/y drag (−0.19pt) and the free preschool policy drag (−0.21pt) are not tracked. The gasoline tax effect is also not discussed, even though the provisional tax abolition at end-2025 matters for the base. The draft also does not use the core-ex-energy trend: 2.5% y/y with only +0.1% m/m SA in November, which suggests underlying inflation is not accelerating.\n\n4. **Possibly too narrow a distribution.** The series has recently moved 1.8 → 2.7 in a single month and 2.6 → 2.9 the next. The question background says ±0.3pt monthly moves are common. An 80% band of 2.5–3.6 is reasonable, but it is skewed upward without justification. The draft's own \"plausible 3.2%\" scenario sits close to its 80th percentile (3.4). Recent prints have also run below consensus, which argues against shifting …[truncated]\n\n\n## R1: Forecaster 3 Reasoning\nMy forecast is **2.9% year on year** for the first-published December Tokyo 23-ward CPI excluding fresh food.\n\n1. **Base effect — correct.** The change from November’s 2.9% depends on December’s unadjusted monthly index change relative to December 2025’s. The drop in year-on-year inflation from November to December 2025 does not establish that December 2025 had a weak monthly reading. I remove that upside adjustment.\n2. **Energy — partly correct.** November’s utility jump makes it important to distinguish a one-off price reset from continuing increases. December CPI will not reflect the new subsidy, but that alone does not establish that energy inflation will hold at 9–10%; last December’s prices also matter. Free preschool fees are likely to remain a drag, but rice’s contribution can change with prices and the comparison base.\n3. **Momentum and consensus — partly correct.** Core excluding energy rose just 0.1% month on month, seasonally adjusted, which gives little reason to extrapolate November’s acceleration. November’s consensus misses are not enough to establish a persistent forecasting bias. I recenter on 2.9%.\n4. **Uncertainty — partly correct.** I narrow the 10th–90th percentile range from 1.2 to 1.0 percentage points. Typical monthly moves do not by themselves determine the tails, especially after a large utility-price jump.\n5. **Timing — correct; omission claim incorrect.** The question closes before national November CPI, and the draft explicitly noted that no December-specific consensus was available.\n\nPercentile 10: 2.4\nPercentile 20: 2.6\nPercentile 40: 2.8\nPercentile 60: 3.0\nPercentile 80: 3.2\nPercentile 90: 3.4\n\n**Reviewer critique considered before the final answer:**\n1. **The \"softer base\" argument is a logic error, and it drives the upside lean.** The y/y change in December 2026 equals November's 2.9 plus (Dec 2026 m/m minus Dec 2025 m/m). The 0.5pt drop from 2.8% to 2.3% between Nov and Dec 2025 mostly reflects a strong Dec 2024 m/m in the prior-year base. It says little about whether Dec 2025 m/m was weak, and that is the number that matters for this print. The draft half-concedes this (\"not mechanically\") but still sets the median at 3.1, above the last print. The background's \"softer base\" wording is misleading. Nothing in the research shows a weak Dec 2025 m/m that would push y/y up. The draft needs an actual Dec 2025 core index or m/m figure, or it should stay close to 2.9.\n\n2. **The draft does not address why energy jumped, which is the key swing factor.** Electricity rose 14% m/m and city gas 13%, and energy contributed 0.43pt. The draft says only that it would not \"extrapolate\" this. Whether the jump was a one-off from subsidy expiry and base effects, or an ongoing fuel-cost-adjustment pass-through that continues into December, decides whether December moves up or reverses. The draft does not distinguish these cases. It also says nothing on whether Dec 2025 energy was flat.\n- With no new subsidy in the December CPI, energy y/y probably holds near 9–10%. The rice drag (−0.19pt) and the free preschool fees (−0.21pt) also persist, since they are policy levels that carry into December.\n- The mechanical default is therefore \"about unchanged\", not a rise.\n\n3. **The draft gives too little weight to the status quo and the consensus bias.**\n- Prints ran below consensus in November (2.9 against 3.0, and core-core 2.5 against 2.7). Nov core was already the 13-month high after a +0.3pt jump.\n- The draft acknowledges the shortfall but still puts the median 0.2pt above the last print. A median near 2.9–3.0 is better supported.\n- Core-core was only +0.1% m/m SA, so underlying momentum is not strong enough to justify ex …[truncated]\n\n\n\n# METHOD\n3 independent chains of forecaster (openrouter/openai/gpt-6.2-sol) → critic (openrouter/anthropic/claude-sonnet-5.5) → revision; final = median across chains, then calibration guard-rails.\n\nCalibration applied to the final forecast:\n- No adjustment needed.",
+  "submitted": true,
+  "cost_usd": 0.53909,
+  "seconds": 80.1
+}
