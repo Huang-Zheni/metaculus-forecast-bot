@@ -1,0 +1,231 @@
+{
+ "now": "2026-12-14T17:05:00.443497+00:00",
+ "submit": true,
+ "groups": [
+  {
+   "post_id": 46015,
+   "title": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026?",
+   "kind": "vixmax",
+   "subs": [
+    {
+     "qid": 46247,
+     "label": "Dec 21 - Jan 1",
+     "decision": "first forecast",
+     "p10_p50_p90": [
+      22.45103089207489,
+      26.46452662864052,
+      34.382008397359876
+     ],
+     "info": {
+      "model": "VIX analogs since 1990",
+      "ref_level": 23.95,
+      "live": true,
+      "data_through": "2026-12-11",
+      "days_ahead": [
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ],
+      "observed_max": null,
+      "effective_analogs": 2377
+     }
+    }
+   ]
+  },
+  {
+   "post_id": 46014,
+   "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of Q4 2026?",
+   "kind": "level",
+   "subs": [
+    {
+     "qid": 46241,
+     "label": "Dec 21 - Jan 1",
+     "decision": "first forecast",
+     "p10_p50_p90": [
+      4.608200148940373,
+      4.866603946036983,
+      5.132491528863682
+     ],
+     "info": {
+      "model": "FHS on daily changes",
+      "series": "DGS10",
+      "level0": 4.848,
+      "fred_through": "2026-12-10",
+      "target_date": "2026-12-31",
+      "sim_days": 13,
+      "daily_sd_pp": 0.0551,
+      "proxy": "^TNX",
+      "adj_pp": -0.082,
+      "proxy_through": "2026-12-11"
+     }
+    }
+   ]
+  },
+  {
+   "post_id": 46013,
+   "title": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly periods of Q4 2026?",
+   "kind": "spread",
+   "subs": [
+    {
+     "qid": 46235,
+     "error": "AttributeError(\"'NoneType' object has no attribute 'get'\")"
+    }
+   ],
+   "llm": {
+    "reason": "market model failed",
+    "cost": 0.3322,
+    "percentiles": {
+     "46235": {
+      "0.05": -14.8,
+      "0.1": -10.8,
+      "0.25": -5.6,
+      "0.5": -0.7,
+      "0.75": 4.2,
+      "0.9": 9.4,
+      "0.95": 13.4
+     }
+    },
+    "reasoning": "**46235 — Dec 21–Jan 1:** I forecast Nvidia to underperform Microsoft by a median of **0.7 pp**, measured from the Dec 18 adjusted closes to the Dec 31 adjusted closes. Neither company is expected to report earnings during the window, so published guidance and consensus provide context but little directional edge. Nvidia’s recent weakness warrants a small negative tilt, not a strong momentum bet. The recent two-week spreads are volatile and overlap, so I use them to justify fat tails on both sides rather than to estimate a trend. Moves beyond ±15 pp remain plausible. This is the only sub-question, so no cross-period adjustment is needed.\n\n{\"46235\":{\"0.05\":-14.8,\"0.1\":-10.8,\"0.25\":-5.6,\"0.5\":-0.7,\"0.75\":4.2,\"0.9\":9.4,\"0.95\":13.4}}"
+   }
+  },
+  {
+   "post_id": 46012,
+   "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026?",
+   "kind": "spread",
+   "subs": [
+    {
+     "qid": 46229,
+     "error": "AttributeError(\"'NoneType' object has no attribute 'get'\")"
+    }
+   ],
+   "llm": {
+    "reason": "market model failed",
+    "cost": 0.2009,
+    "percentiles": {
+     "46229": {
+      "0.05": -18.5,
+      "0.1": -13.649999999999999,
+      "0.25": -7.050000000000001,
+      "0.5": -0.8,
+      "0.75": 4.95,
+      "0.9": 10.9,
+      "0.95": 15.35
+     }
+    },
+    "reasoning": "**46229 — Dec. 21–Jan. 1:** I forecast a median NVDA-minus-AAPL return of **−0.8 pp**, measured from the Dec. 18 adjusted close to the Dec. 31 adjusted close. Neither company is expected to report earnings during the window, and current guidance is already public, so I start near zero. Nvidia’s export-compliance uncertainty warrants a small downside tilt and a somewhat wider left tail, not a repeat of the recent underperformance as the base case. The recent −32.87 pp spread argues against thin tails, though six observations are too few to estimate tail frequencies reliably. I leave meaningful probability beyond both open endpoints.\n\n{\"46229\":{\"0.05\":-19.1,\"0.1\":-14.2,\"0.25\":-7.4,\"0.5\":-0.8,\"0.75\":5.2,\"0.9\":11.3,\"0.95\":15.7}}"
+   }
+  },
+  {
+   "post_id": 46011,
+   "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "kind": "spread",
+   "subs": [
+    {
+     "qid": 46223,
+     "error": "AttributeError(\"'NoneType' object has no attribute 'get'\")"
+    }
+   ],
+   "llm": {
+    "reason": "market model failed",
+    "cost": 0.247,
+    "percentiles": {
+     "46223": {
+      "0.05": -3.005,
+      "0.1": -2.145,
+      "0.25": -0.96,
+      "0.5": 0.2,
+      "0.75": 1.3599999999999999,
+      "0.9": 2.545,
+      "0.95": 3.4050000000000002
+     }
+    },
+    "reasoning": "**46223 — Dec 21–Jan 1:** My median forecast is **+0.20 pp** for NQ minus ES. As of Dec 14, neither reference close is known; the expected dates are Dec 18 and Dec 31. This is the only sub-question, so the earlier Q4 periods serve as historical evidence, not additional forecasts to reconcile.\n\nThere is no direct consensus for this spread. I start near zero and give the recent improvement in Nasdaq relative performance modest weight: the last four comparable spreads range from −3.856 to +1.873 pp, and the latest cash-index moves are only a proxy for the futures spread. Oracle and Micron report before the starting close, so their guidance is more likely to affect that baseline than to directly predict the period’s return. Inflation data and Fed minutes during the window leave room for moves in either direction. I use a heavy-tailed distribution that retains probability beyond both open bounds.\n\n{\"46223\":{\"0.05\":-3.23,\"0.1\":-2.31,\"0.25\":-1.04,\"0.5\":0.20,\"0.75\":1.44,\"0.9\":2.71,\"0.95\":3.63}}"
+   }
+  },
+  {
+   "post_id": 46010,
+   "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026?",
+   "kind": "level",
+   "subs": [
+    {
+     "qid": 47222,
+     "label": "Dec 21 - Jan 1 (wider range)",
+     "decision": "unchanged (91.9 h to spot)",
+     "p10_p50_p90": [
+      3.4852380645923957,
+      3.803526406927291,
+      4.249721549114685
+     ],
+     "info": {
+      "model": "FHS on daily changes",
+      "series": "BAMLH0A0HYM2",
+      "level0": 3.8,
+      "fred_through": "2026-12-11",
+      "target_date": "2026-12-31",
+      "sim_days": 13,
+      "daily_sd_pp": 0.0748
+     }
+    }
+   ]
+  },
+  {
+   "post_id": 46008,
+   "title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "kind": "spread",
+   "subs": [
+    {
+     "qid": 46211,
+     "error": "AttributeError(\"'NoneType' object has no attribute 'get'\")"
+    }
+   ],
+   "llm": {
+    "reason": "market model failed",
+    "cost": 0.1769,
+    "percentiles": {
+     "46211": {
+      "0.05": -6.925,
+      "0.1": -4.945,
+      "0.25": -2.175,
+      "0.5": 0.5,
+      "0.75": 3.175,
+      "0.9": 5.945,
+      "0.95": 7.925
+     }
+    },
+    "reasoning": "**46211 — Dec 18–Jan 1:** My median forecast is **+0.5 pp** for gold futures minus S&P 500 futures, measured from the Dec 17 close to the expected Dec 31 close. Neither endpoint is known, and there is no direct consensus for the spread. Recent equity stress gives gold a slight edge, but higher rates and the possibility of an equity rebound keep the forecast close to zero.\n\nThe four recent biweekly spreads ranged from −7.42 to +5.04 pp. That small sample is more useful for gauging volatility than direction. I use a heavy-tailed distribution with a central 90% interval of **−7.0 to +8.0 pp** and some probability beyond both open bounds. This is the only sub-question, so there are no cross-period forecasts to reconcile.\n\n{\"46211\":{\"0.05\":-7.0,\"0.1\":-5.0,\"0.25\":-2.2,\"0.5\":0.5,\"0.75\":3.2,\"0.9\":6.0,\"0.95\":8.0}}"
+   }
+  },
+  {
+   "post_id": 46007,
+   "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "kind": "spread",
+   "subs": [
+    {
+     "qid": 46205,
+     "error": "AttributeError(\"'NoneType' object has no attribute 'get'\")"
+    }
+   ],
+   "llm": {
+    "reason": "market model failed",
+    "cost": 0.1967,
+    "percentiles": {
+     "46205": {
+      "0.05": -15.649999999999999,
+      "0.1": -11.8,
+      "0.25": -6.5,
+      "0.5": -1.35,
+      "0.75": 4.1,
+      "0.9": 10.1,
+      "0.95": 14.65
+     }
+    },
+    "reasoning": "**46205 — Dec 21–Jan 1:** I forecast that crude oil futures will underperform S&P 500 futures by **1.5 percentage points** at the median. The likely comparison is the Dec 18 close to the Dec 31 close; neither endpoint is known as of Dec 14. This is the only subquestion, so there are no other forecasts to reconcile.\n\nWith no reliable two-week consensus, I use recent biweekly spreads to anchor uncertainty rather than to infer a trend. Expected oil inventory builds support a modest negative tilt, but equity weakness limits that tilt. Recent large moves and holiday-thinned trading warrant wide tails, with a slightly longer upside tail because a supply disruption could push oil sharply higher.\n\n{\"46205\":{\"0.05\":-14.9,\"0.1\":-11.3,\"0.25\":-6.4,\"0.5\":-1.5,\"0.75\":3.6,\"0.9\":9.0,\"0.95\":13.4}}"
+   }
+  }
+ ]
+}
