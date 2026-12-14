@@ -1,0 +1,322 @@
+{
+  "question_id": 47324,
+  "post_id": 47073,
+  "url": "https://www.metaculus.com/questions/47073",
+  "type": "DiscreteQuestion",
+  "title": "How many HPAI cases in poultry and other captive birds will England have confirmed in the 2026-27 season by 24 December 2026?",
+  "background": "Highly pathogenic avian influenza (HPAI) H5N1 of clade 2.3.4.4b has circulated in European poultry and wild birds since 2020-21, and the UK's 2026-27 HPAI season began on 1 October 2026. The 2025-26 season was the UK's largest H5N1 season since 2022-23 (100 HPAI cases in the UK; 95 infected premises in Great Britain), but the current season is running well below that pace: BFREPA reported on 7 December 2026 that this is Europe's slowest season since 2020, with UK cases at roughly a third of last year's level.\n\nAs of 11 December 2026, the Defra/APHA situation page reports 27 confirmed HPAI cases in the UK in 2026-27: England 23 (all H5N1, none H5N5), Scotland 3 (2 H5N1 and 1 H5N5, in backyard poultry), Wales 0 and Northern Ireland 1. England's count has climbed steadily: 9 H5N1 cases were confirmed between 19 October and 18 November 2026, 19 by 8 December, 21 by 9 December (including an H5N1 case in other captive birds near Little Waltham, Chelmsford, Essex) and 23 by 11 December (a fifth premises near Driffield, East Riding of Yorkshire, plus a premises near Billinghay, Lincolnshire). Confirmations are concentrated in clusters — five premises near Driffield and two near Northallerton, North Yorkshire — which typically generate further linked confirmations as protection and surveillance zones are tested. In the three days to 11 December alone, four England cases were announced, so the recent pace has been roughly three to four cases per week.\n\nControl measures are extensive. An England-wide Avian Influenza Prevention Zone with mandatory biosecurity has been in force since 11 November 2026, extended to include mandatory housing of kept birds from 00:01 on 13 November 2026 (https://www.gov.uk/government/news/national-housing-order-declared-to-protect-birds-from-avian-influenza); Wales imposed housing on 23 November and Northern Ireland on 19 November. Defra's risk assessment rates the risk of HPAI H5 in wild birds in Great Britain as \"very high\", and the risk of incursion into poultry as \"high\" where biosecurity is suboptimal or poor and \"medium\" where stringent biosecurity is consistently applied. H5N5 detections have again increased in northern Europe (EFSA/ECDC/EURL avian influenza overview, 8 December 2026, https://efsa.europa.eu/en/efsajournal/pub/11461), and Great Britain has recorded H5N5 in wild birds (4 of 20 H5 wild-bird detections between 1 October and 9 November 2026) and in one Scottish backyard flock, but not yet in England.\n\nBecause the England total on the situation page rises whenever a new infected premises is confirmed, how many cases England will have confirmed by 24 December 2026 is genuinely open, depending on how many further linked and unrelated cases APHA confirms in the run-up to Christmas and how quickly each is published.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
+  "resolution_criteria": "This question resolves to the number of confirmed cases of highly pathogenic avian influenza (HPAI) in poultry or other captive birds in England announced in the 2026 to 2027 season (which began on 1 October 2026) on or before 24 December 2026, as published by Defra and APHA. In practice this is the England row, \"Total\" column, of the table headed \"2026 to 2027: summary of confirmed cases in the UK\" on the GOV.UK page https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england — for example, that value was 23 on 11 December 2026, which would resolve as 23. Where the table's England Total differs from the cumulative number of England cases announced on or before 24 December 2026 (for instance because a case was withdrawn or reclassified after announcement, or because the table has since been updated with cases announced later), the cumulative announced count governs. The dated entries in the page's \"Show all updates\" log (and the \"Published\" date on each linked individual case page) establish each case's announcement date: an announcement dated 24 December 2026 (UK time) counts, while one dated 25 December 2026 or later does not.",
+  "fine_print": "Only cases in England count; cases confirmed in Scotland, Wales or Northern Ireland do not. If the GOV.UK page or its summary table is unavailable or no longer published, the count will be determined from [credible sources](https://www.metaculus.com/faq/#definitions) reporting Defra/APHA confirmations in England.",
+  "close_time": "2026-12-14T06:57:57+00:00",
+  "scheduled_resolution_time": "2026-12-24T23:59:00+00:00",
+  "tournaments": [
+    "minibench"
+  ],
+  "run_started_utc": "2026-12-14T04:01:25.550998+00:00",
+  "bounds": {
+    "lower": "22.5",
+    "upper": "44.5",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "cases"
+  },
+  "previous_failures": 0,
+  "research_sources": {
+    "Web search": "## Briefing — checked 14 December 2026\n\n**Resolution source and latest value.** Defra/APHA’s England situation page was last updated **12 December 2026**. Its 2026–27 table reports **24 cases in England** (all H5N1); this is the latest published value I could verify. The increase from 23 on 11 December was a sixth infected premises near Driffield, confirmed on 12 December. ([gov.uk](https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england?utm_source=openai))\n\n**Resolved?** No. The question asks for announcements through **24 December**, so the official count can still rise during the remaining ten days. The cited page’s latest listed case announcement is dated 12 December. ([gov.uk](https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england?utm_source=openai))\n\n**Recent developments, latest first.**\n- **12 Dec:** Sixth Driffield premises confirmed; a new protection and surveillance zone was declared. ([gov.uk](https://www.gov.uk/animal-disease-cases-england/bird-flu-sixth-premises-near-driffield-east-riding-of-yorkshire-east-riding-of-yorkshire-aiv2026-slash-46?utm_source=openai))\n- **11 Dec:** Fifth Driffield premises and a premises near Billinghay were confirmed. **9 Dec:** APHA confirmed a second Northallerton poultry premises and an H5N1 case in other captive birds near Little Waltham, Essex. These recent confirmations followed clusters in Driffield and Northallerton. ([gov.uk](https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england?utm_source=openai))\n- **8 Dec:** EFSA/ECDC/EURL reported rising European detections, particularly in November, and expected them to remain high in the coming weeks. Its overview covered 29 August–20 November and recorded 65 domestic-bird detections across Europe; this is regional context, not an England-specific projection. ([efsa.europa.eu](https://www.efsa.europa.eu/en/news/avian-influenza-detections-birds-rising-europe-and-expected-remain-high?utm_source=openai))\n\n**Base rates and controls.** UK-wide official HPAI season totals were 100 in 2025–26, 82 in 2024–25, 6 in 2023–24, and 207 in 2022–23. These full-season totals are not directly comparable to this England-only, by-24-December outcome. BFREPA’s tracker reported 23 UK cases by the end of November 2026, versus 59 at the same point in 2025–26; it also noted much lower end-November counts in 2023 and 2024. ([gov.uk](https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england?utm_source=openai)) England’s mandatory housing order has been in force since 13 November. Defra assesses wild-bird risk as very high and poultry exposure risk as high with suboptimal biosecurity, medium with consistently stringent biosecurity. ([gov.uk](https://www.gov.uk/government/news/national-housing-order-declared-to-protect-birds-from-avian-influenza?utm_source=openai))\n\n**Events / expectations.** I found no scheduled decision or official case-count release before 24 December; the GOV.UK situation page is updated as cases are confirmed. No independently verifiable prediction-market or expert numerical expectation surfaced; EFSA’s outlook is qualitative.\n\n**Sources:**\n- [1](https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england?utm_source=openai)\n- [2](https://www.gov.uk/animal-disease-cases-england/bird-flu-sixth-premises-near-driffield-east-riding-of-yorkshire-east-riding-of-yorkshire-aiv2026-slash-46?utm_source=openai)\n- [3](https://www.efsa.europa.eu/en/news/avian-influenza-detections-birds-rising-europe-and-expected-remain-high?utm_source=openai)\n- [4](https://www.gov.uk/government/news/national-housing-order-declared-to-protect-birds-from-avian-influenza?utm_source=openai)"
+  },
+  "chains": [
+    {
+      "mode": "debate",
+      "draft": "My central forecast is **30 confirmed cases** in England by 24 December. The latest published count is 24 on 12 December. There are ten days left after the forecast closes, but twelve days of potential announcements after the latest published count. If no further cases are announced, the outcome is 24.\n\nA pace of three to four cases per week would add about five to seven cases, putting the total at 29–31. The five announcements from 9 to 12 December suggest upside, but several came from existing clusters, so I would not extrapolate that burst. No numerical expert or market forecast was identified. The European outlook supports continued detections, but it does not establish an England-specific rate.\n\nA low outcome of 24–26 could occur if follow-up testing finds few additional affected premises and some announcements slip past the cutoff. An outcome of 36 or more would likely require several further confirmations in existing clusters, a new cluster, or both.\n\nPercentile 10: 26\nPercentile 20: 27\nPercentile 40: 29\nPercentile 60: 31\nPercentile 80: 34\nPercentile 90: 36",
+      "critique": "1. **Upper tail too narrow.** The draft's P90 of 36 means at most 12 further cases in 12 days. The recent burst was 5 cases in 4 days (19 on 8 Dec to 24 on 12 Dec). Cases are clustered and overdispersed: Driffield is already at six premises, and Northallerton and Lincolnshire are active. A new cluster plus linked testing could push the total to 38–42. The question creator's own plausible range runs up to 44, and the draft's tail stops well short of that. The 80th–90th percentiles should be stretched.\n\n2. **Rate estimate leans on the slow part of the season.** The draft says it would \"not extrapolate that burst\" but then applies 3–4 per week, a rate the background derives from the last three days. The longer-run average is slower: 10 cases in the 3 weeks from 18 Nov to 8 Dec, about 3.3 per week. The last 4 days ran at roughly 8–9 per week. The reasoning mixes these without saying which it uses. The central estimate of about 30 is plausible, but a rate of 4–6 per week is also defensible, so the median could be 1–2 cases higher.\n\n3. **Unchecked 13–14 December announcements.** The research only confirms the page as of 12 Dec. Cases announced on 13–14 Dec may already exist. The draft treats 24 as a floor with no discussion of this. It also says \"ten days left\" and \"twelve days,\" which is confusing. The relevant window is 13–24 Dec inclusive, 12 days, so the first figure does not matter.\n\n4. **Low tail slightly too fat.** A P10 of 26 implies a 10% chance of 2 or fewer new cases in 12 days. That seems a bit generous given active clusters whose zones are still being tested and 5 cases in the last 4 days. The \"announcements slip past the cutoff\" argument is weak, since the cutoff is 24 Dec and the table is updated promptly. P10 could move up to 27 or so.\n\nDIRECTION: wider",
+      "final_text": "My central forecast is **31 cases**. I start from the latest verified count of 24 and add roughly seven announcements. The forecast counts Defra/APHA announcements for poultry and other captive birds in England, including those dated 24 December UK time.\n\n1. **Upper tail: widen it.** Five cases in four days show how quickly clustered announcements can accumulate. Further linked cases or a new cluster make totals of 38–42 plausible. But P90 is not a ceiling, and the creator’s suggested upper value of 44 does not set a percentile.\n2. **Pace: clarify it and raise the center slightly.** The count rose by 10 in the 20 days to 8 December, or 3.5 per week, then by five in the next four days. About four per week gives the recent burst some weight without assuming it persists.\n3. **Window: correct the framing.** The relevant dates after the last verified count are 13–24 December inclusive. Any announcements on 13–14 December are unverified in the supplied research, not assumed absent. The 24 already announced remain a floor.\n4. **Lower tail: keep P10 at 26.** Prompt publication makes reporting delays a weak reason for a low outcome. Even so, clustered cases can arrive in bursts followed by quiet stretches, and follow-up testing may find few additional affected premises.\n\nPercentile 10: 26\nPercentile 20: 28\nPercentile 40: 30\nPercentile 60: 32\nPercentile 80: 35\nPercentile 90: 38",
+      "parsed": [
+        [
+          0.1,
+          26.0
+        ],
+        [
+          0.2,
+          28.0
+        ],
+        [
+          0.4,
+          30.0
+        ],
+        [
+          0.6,
+          32.0
+        ],
+        [
+          0.8,
+          35.0
+        ],
+        [
+          0.9,
+          38.0
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "My central forecast is **30 cases**. The latest published England total in the briefing is **24**, as of 12 December. With 12 announcement dates remaining from 13 through 24 December inclusive, no further announcements would leave the total at 24. A pace of three to four cases per week would add about five to seven, yielding **29–31**.\n\nI found no numerical expert or market forecast in the supplied research. The European outlook suggests continued circulation but offers little guidance on England’s count over this short window. If the Driffield and Northallerton clusters produce few further confirmations and other detections are sparse, the total could finish at 24–26. If cluster testing identifies several more infected premises or another cluster emerges, the total could reach the mid-to-high 30s. Cases announced after 24 December do not count.\n\nPercentile 10: 26\nPercentile 20: 27\nPercentile 40: 29\nPercentile 60: 31\nPercentile 80: 34\nPercentile 90: 36",
+      "critique": "1. **The distribution looks too tight, especially on the upside.** The draft treats the 3–4 cases/week pace as stable, but the evidence shows lumpy, cluster-driven arrivals.\n   - England went from 19 to 24 in about 4 days (8–12 Dec), which is faster than 3–4 per week.\n   - Before that it was 9 cases in a month (19 Oct–18 Nov).\n   - EFSA expects detections to stay high, and December–January is typically peak season.\n   - Counts this overdispersed can easily add 12 or more in 12 days (a total of 36 or more) if Driffield and Northallerton keep producing premises or a new cluster appears. A p90 of 36 gives that less weight than it deserves.\n   - The question creator's own upper bound of 44 also suggests a fatter right tail.\n\n2. **The lower tail may be too high.** A p10 of 26 means a 90% chance of at least 2 more cases in 12 days. That is plausible given the recent pace. But the season is described as Europe's slowest since 2020, and cluster tails can end abruptly, with several quiet days in a row. The recent acceleration is partly a backlog of linked cases, not necessarily a steady rate. The draft's own \"24–26\" scenario sits mostly below its p10, which is slightly inconsistent.\n\n3. **The starting point is not confirmed.** The draft anchors on 24 as of 12 Dec, but today is 14 Dec, and 13–14 Dec announcements are unknown. Because the research says only that the page's last update was 12 Dec, the base could already be higher. The \"12 announcement dates remaining\" framing is fine, but the uncertainty about the current base is not reflected.\n\n4. **The rate is not reconciled with the base rate.** The 3–4/week figure comes from the most recent burst. Over the whole season the rate is about 24 cases in about 10 weeks, or 2.4/week, and BFREPA says UK cases are at about a third of last year's level. Housing orders have been in place since 13 Nov, which could suppress new incursions. The draft does not weigh the burst rate against these slower figures, so the median of about 30 (+6) leans on the high-recent-rate assumption.\n\n5. **Minor point.** The draft's arithmetic (1.7 weeks × 3–4 ≈ 5–7) is correct, and it handled the resolution criteria and date inclusion correctly.\n\nDIRECTION: wider",
+      "final_text": "My central forecast is **about 30 cases**, with a wider range than in the draft.\n\n1. **Upside: widen.** England went from 19 to 24 cases between 8 and 12 December. That burst, after a much slower October–November stretch, shows why a steady weekly rate is a poor description. Further linked confirmations or a new cluster could push the total into the high 30s. The European outlook is qualitative, and the creator’s 44 is neither a hard cap nor independent evidence for that tail.\n2. **Downside: widen modestly.** If the current clusters stop yielding cases, 24–26 is plausible. That scenario wasn’t inconsistent with a 10th percentile of 26, but I now give more weight to a quiet finish. There’s no evidence that the recent burst was a reporting backlog.\n3. **Starting count: clarify, don’t add.** The latest verified total is 24 as of 12 December, not necessarily the live total on 14 December. Any unverified announcements on 13–14 December are already within the forecast window; adding them separately would double-count them.\n4. **Rate: weigh both windows.** The season average of roughly 2.3 cases per week implies about four additions, versus five to seven at three to four per week. The slower season tempers the recent burst, but that burst occurred under the housing order, so I wouldn’t apply a separate housing discount to the recent rate.\n5. **Arithmetic and cutoff: correct.** The cumulative count includes eligible England announcements through 24 December inclusive, not later announcements.\n\nPercentile 10: 25\nPercentile 20: 26\nPercentile 40: 28\nPercentile 60: 31\nPercentile 80: 35\nPercentile 90: 38",
+      "parsed": [
+        [
+          0.1,
+          25.0
+        ],
+        [
+          0.2,
+          26.0
+        ],
+        [
+          0.4,
+          28.0
+        ],
+        [
+          0.6,
+          31.0
+        ],
+        [
+          0.8,
+          35.0
+        ],
+        [
+          0.9,
+          38.0
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "**Central forecast: 30 cases.** England’s latest reported total is 24 on 12 December. There are 12 calendar days after that update through the inclusive 24 December cutoff, roughly 10 of them still ahead at question close. If no further cases are announced, the total stays at 24.\n\nEngland added 15 cases from 19 November through 12 December, a pace of about four to five per week. Extending that pace from the latest update gives about 31–32 cases. I give less weight to the five announcements from 9–12 December because clustered confirmations can arrive in bursts. There is no numerical expert or market forecast in the briefing; the European assessment supports continued detections but does not pin down England’s pace.\n\nA quiet stretch, with few further linked cases or announcements slipping past the cutoff, could leave the count at 24–26. Further confirmations around Driffield or Northallerton, especially alongside a new cluster, could push it into the high 30s or above.\n\nPercentile 10: 26\nPercentile 20: 27\nPercentile 40: 29\nPercentile 60: 31\nPercentile 80: 34\nPercentile 90: 37",
+      "critique": "1. **The upper tail looks too narrow.** The 90th percentile of 37 means only 13 more cases in 12 days. Confirmations here come in bursts: five cases in 9–12 December, and six premises at Driffield alone. The 2025-26 season also saw large bursts. A Poisson-like spread around a mean of 7–8 additional cases understates the variance. A new cluster, or Driffield and Northallerton producing many linked premises, could plausibly give 40 or more. The creator's own bound of 44 suggests the right tail should reach further than the draft allows.\n\n2. **The lower tail is arguably too tight, or at least not argued.** The 10th percentile of 26 means two or more new cases in 12 days. The season-wide average is only about 2.4 per week, which gives roughly 4 more cases and a total near 28. The housing order has been in force since 13 November, and the season is described as Europe's slowest since 2020. Clusters can also burn out once the zones are tested. Totals of 24–25 are a real possibility, since the 9–18 November period had a much slower pace. The draft says a quiet stretch could leave the count at 24–26 but gives that outcome only about 10–15% weight, which is thin given the pace varied from roughly 2 to 5 per week.\n\n3. **The draft doesn't reconcile its rate choice.** It says it gives less weight to the 9–12 December burst, yet its median of 30 (+6) sits between the season-wide pace (+4) and the recent-pace extrapolation (+7.5) with no explicit method. The percentile spread is also asymmetric in an unexplained way: 26 to 30 is 4 below the median, and 30 to 37 is 7 above.\n\n4. **Minor.** The draft ignores the chance that cases were announced on 13–14 December, which the briefing could not verify, and that this would shift the baseline. It also doesn't mention the small risk from withdrawals or reclassifications, or from announcement-date edge cases on 24–25 December.\n\nDIRECTION: wider",
+      "final_text": "**Central forecast: 30 cases.** The latest verified England count is 24 on 12 December. The forecast covers announcements from 13 through 24 December, inclusive.\n\n1. **Upper tail: widen it.** Five announcements in four days show how quickly the count can move when cases cluster. Another cluster alongside further linked cases could take the total to 40 or more. I raise the 90th percentile from 37 to 39; the creator’s suggested upper bound of 44 is not itself evidence for a particular percentile.\n2. **Lower tail: widen it slightly.** A total of 24–25 is plausible if existing clusters taper off and few new cases are announced before the cutoff. I lower the 10th percentile to 25. The housing order was already in force throughout the recent rise, so I don’t treat it as a new reason to expect a slowdown.\n3. **Rate choice: clarify it, keep the center.** The season-wide pace projects about four more cases in 12 days; the 15 additions over 24 days through 12 December project about 7.5. Weighting the recent pace roughly twice as much gives about six more without extrapolating the four-day burst. The range is asymmetric because the verified count provides a floor while clusters can drive several additions at once.\n4. **Timing: clarify it.** Any unverified announcements on 13–14 December are already covered by the forecast window, not added separately. The cumulative announced count governs even if the table later changes: announcements dated 24 December UK time count; those dated 25 December do not.\n\nPercentile 10: 25\nPercentile 20: 27\nPercentile 40: 29\nPercentile 60: 31\nPercentile 80: 35\nPercentile 90: 39",
+      "parsed": [
+        [
+          0.1,
+          25.0
+        ],
+        [
+          0.2,
+          27.0
+        ],
+        [
+          0.4,
+          29.0
+        ],
+        [
+          0.6,
+          31.0
+        ],
+        [
+          0.8,
+          35.0
+        ],
+        [
+          0.9,
+          39.0
+        ]
+      ]
+    }
+  ],
+  "calibration_notes": [],
+  "aggregation": {
+    "declared_percentiles": [
+      [
+        0.0504,
+        22.5
+      ],
+      [
+        0.0706145455,
+        23.5
+      ],
+      [
+        0.0908290909,
+        24.5
+      ],
+      [
+        0.1258636364,
+        25.5
+      ],
+      [
+        0.1757181818,
+        26.5
+      ],
+      [
+        0.2502727273,
+        27.5
+      ],
+      [
+        0.3495272727,
+        28.5
+      ],
+      [
+        0.4487818182,
+        29.5
+      ],
+      [
+        0.5480363636,
+        30.5
+      ],
+      [
+        0.6225909091,
+        31.5
+      ],
+      [
+        0.6724454545,
+        32.5
+      ],
+      [
+        0.7223,
+        33.5
+      ],
+      [
+        0.7721545455,
+        34.5
+      ],
+      [
+        0.8137757576,
+        35.5
+      ],
+      [
+        0.8471636364,
+        36.5
+      ],
+      [
+        0.8805515152,
+        37.5
+      ],
+      [
+        0.9012727273,
+        38.5
+      ],
+      [
+        0.9093272727,
+        39.5
+      ],
+      [
+        0.9173818182,
+        40.5
+      ],
+      [
+        0.9254363636,
+        41.5
+      ],
+      [
+        0.9334909091,
+        42.5
+      ],
+      [
+        0.9415454545,
+        43.5
+      ],
+      [
+        0.9496,
+        44.5
+      ]
+    ]
+  },
+  "final_prediction": {
+    "declared_percentiles": [
+      [
+        0.0504,
+        22.5
+      ],
+      [
+        0.0706145455,
+        23.5
+      ],
+      [
+        0.0908290909,
+        24.5
+      ],
+      [
+        0.1258636364,
+        25.5
+      ],
+      [
+        0.1757181818,
+        26.5
+      ],
+      [
+        0.2502727273,
+        27.5
+      ],
+      [
+        0.3495272727,
+        28.5
+      ],
+      [
+        0.4487818182,
+        29.5
+      ],
+      [
+        0.5480363636,
+        30.5
+      ],
+      [
+        0.6225909091,
+        31.5
+      ],
+      [
+        0.6724454545,
+        32.5
+      ],
+      [
+        0.7223,
+        33.5
+      ],
+      [
+        0.7721545455,
+        34.5
+      ],
+      [
+        0.8137757576,
+        35.5
+      ],
+      [
+        0.8471636364,
+        36.5
+      ],
+      [
+        0.8805515152,
+        37.5
+      ],
+      [
+        0.9012727273,
+        38.5
+      ],
+      [
+        0.9093272727,
+        39.5
+      ],
+      [
+        0.9173818182,
+        40.5
+      ],
+      [
+        0.9254363636,
+        41.5
+      ],
+      [
+        0.9334909091,
+        42.5
+      ],
+      [
+        0.9415454545,
+        43.5
+      ],
+      [
+        0.9496,
+        44.5
+      ]
+    ]
+  },
+  "comment": "\n# SUMMARY\n*Question*: How many HPAI cases in poultry and other captive birds will England have confirmed in the 2026-27 season by 24 December 2026?\n*Final Prediction*: Probability distribution:\n- 10.00% chance of value below 24.761768\n- 20.00% chance of value below 26.825692\n- 40.00% chance of value below 29.008518\n- 60.00% chance of value below 31.196988\n- 80.00% chance of value below 35.169021\n- 90.00% chance of value below 38.438579\n\n*Total Cost*: $0.4003 (estimated)\n*Time Spent*: 0.78 minutes\n*LLMs*: `{'default': {'original_model': 'openrouter/openai/gpt-6.2-sol', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/openai/gpt-6.2-sol', 'temperature': 0.3, 'timeout': 180}, 'critic': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.3, 'timeout': 180}, 'parser': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 6, 'max_tokens': 4000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.0, 'timeout': 90}, 'summarizer': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 2, 'max_tokens': 2000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.0, 'timeout': 60}, 'researcher': {'original_model': 'openrouter/openai/gpt-6-luna', 'allowed_tries': 6, 'max_tokens': 8000, 'extra_body': {'plugins': [{'id': 'web', 'engine': 'native'}], 'web_search_options': {'search_context_size': 'high'}}, 'model': 'openrouter/openai/gpt-6-luna', 'temperature': 0.3, 'timeout': 180}}`\n*Bot Name*: DebateBot\n\n\n## Report 1 Summary\n### Forecasts\n*Forecaster 1*: Probability distribution:\n- 10.00% chance of value below 26.0\n- 20.00% chance of value below 28.0\n- 40.00% chance of value below 30.0\n- 60.00% chance of value below 32.0\n- 80.00% chance of value below 35.0\n- 90.00% chance of value below 38.0\n\n*Forecaster 2*: Probability distribution:\n- 10.00% chance of value below 25.0\n- 20.00% chance of value below 26.0\n- 40.00% chance of value below 28.0\n- 60.00% chance of value below 31.0\n- 80.00% chance of value below 35.0\n- 90.00% chance of value below 38.0\n\n*Forecaster 3*: Probability distribution:\n- 10.00% chance of value below 25.0\n- 20.00% chance of value below 27.0\n- 40.00% chance of value below 29.0\n- 60.00% chance of value below 31.0\n- 80.00% chance of value below 35.0\n- 90.00% chance of value below 39.0\n\n\n\n### Research Summary\nSummarize research was disabled for this run\n\n\n# RESEARCH\n## Report 1 Research\n### Web search\n### Briefing — checked 14 December 2026\n\n**Resolution source and latest value.** Defra/APHA’s England situation page was last updated **12 December 2026**. Its 2026–27 table reports **24 cases in England** (all H5N1); this is the latest published value I could verify. The increase from 23 on 11 December was a sixth infected premises near Driffield, confirmed on 12 December. ([gov.uk](https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england?utm_source=openai))\n\n**Resolved?** No. The question asks for announcements through **24 December**, so the official count can still rise during the remaining ten days. The cited page’s latest listed case announcement is dated 12 December. ([gov.uk](https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england?utm_source=openai))\n\n**Recent developments, latest first.**\n- **12 Dec:** Sixth Driffield premises confirmed; a new protection and surveillance zone was declared. ([gov.uk](https://www.gov.uk/animal-disease-cases-england/bird-flu-sixth-premises-near-driffield-east-riding-of-yorkshire-east-riding-of-yorkshire-aiv2026-slash-46?utm_source=openai))\n- **11 Dec:** Fifth Driffield premises and a premises near Billinghay were confirmed. **9 Dec:** APHA confirmed a second Northallerton poultry premises and an H5N1 case in other captive birds near Little Waltham, Essex. These recent confirmations followed clusters in Driffield and Northallerton. ([gov.uk](https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england?utm_source=openai))\n- **8 Dec:** EFSA/ECDC/EURL reported rising European detections, particularly in November, and expected them to remain high in the coming weeks. Its overview covered 29 August–20 November and recorded 65 domestic-bird detections across Europe; this is regional context, not an England-specific projection. ([efsa.europa.eu](https://www.efsa.europa.eu/en/news/avian-influenza-detections-birds-rising-europe-and-expected-remain-high?utm_source=openai))\n\n**Base rates and controls.** UK-wide official HPAI season totals were 100 in 2025–26, 82 in 2024–25, 6 in 2023–24, and 207 in 2022–23. These full-season totals are not directly comparable to this England-only, by-24-December outcome. BFREPA’s tracker reported 23 UK cases by the end of November 2026, versus 59 at the same point in 2025–26; it also noted much lower end-November counts in 2023 and 2024. ([gov.uk](https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england?utm_source=openai)) England’s mandatory housing order has been in force since 13 November. Defra assesses wild-bird risk as very high and poultry exposure risk as high with suboptimal biosecurity, medium with consistently stringent biosecurity. ([gov.uk](https://www.gov.uk/government/news/national-housing-order-declared-to-protect-birds-from-avian-influenza?utm_source=openai))\n\n**Events / expectations.** I found no scheduled decision or official case-count release before 24 December; the GOV.UK situation page is updated as cases are confirmed. No independently verifiable prediction-market or expert numerical expectation surfaced; EFSA’s outlook is qualitative.\n\n**Sources:**\n- [1](https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england?utm_source=openai)\n- [2](https://www.gov.uk/animal-disease-cases-england/bird-flu-sixth-premises-near-driffield-east-riding-of-yorkshire-east-riding-of-yorkshire-aiv2026-slash-46?utm_source=openai)\n- [3](https://www.efsa.europa.eu/en/news/avian-influenza-detections-birds-rising-europe-and-expected-remain-high?utm_source=openai)\n- [4](https://www.gov.uk/government/news/national-housing-order-declared-to-protect-birds-from-avian-influenza?utm_source=openai)\n\n# FORECASTS\n\n## R1: Forecaster 1 Reasoning\nMy central forecast is **31 cases**. I start from the latest verified count of 24 and add roughly seven announcements. The forecast counts Defra/APHA announcements for poultry and other captive birds in England, including those dated 24 December UK time.\n\n1. **Upper tail: widen it.** Five cases in four days show how quickly clustered announcements can accumulate. Further linked cases or a new cluster make totals of 38–42 plausible. But P90 is not a ceiling, and the creator’s suggested upper value of 44 does not set a percentile.\n2. **Pace: clarify it and raise the center slightly.** The count rose by 10 in the 20 days to 8 December, or 3.5 per week, then by five in the next four days. About four per week gives the recent burst some weight without assuming it persists.\n3. **Window: correct the framing.** The relevant dates after the last verified count are 13–24 December inclusive. Any announcements on 13–14 December are unverified in the supplied research, not assumed absent. The 24 already announced remain a floor.\n4. **Lower tail: keep P10 at 26.** Prompt publication makes reporting delays a weak reason for a low outcome. Even so, clustered cases can arrive in bursts followed by quiet stretches, and follow-up testing may find few additional affected premises.\n\nPercentile 10: 26\nPercentile 20: 28\nPercentile 40: 30\nPercentile 60: 32\nPercentile 80: 35\nPercentile 90: 38\n\n**Reviewer critique considered before the final answer:**\n1. **Upper tail too narrow.** The draft's P90 of 36 means at most 12 further cases in 12 days. The recent burst was 5 cases in 4 days (19 on 8 Dec to 24 on 12 Dec). Cases are clustered and overdispersed: Driffield is already at six premises, and Northallerton and Lincolnshire are active. A new cluster plus linked testing could push the total to 38–42. The question creator's own plausible range runs up to 44, and the draft's tail stops well short of that. The 80th–90th percentiles should be stretched.\n\n2. **Rate estimate leans on the slow part of the season.** The draft says it would \"not extrapolate that burst\" but then applies 3–4 per week, a rate the background derives from the last three days. The longer-run average is slower: 10 cases in the 3 weeks from 18 Nov to 8 Dec, about 3.3 per week. The last 4 days ran at roughly 8–9 per week. The reasoning mixes these without saying which it uses. The central estimate of about 30 is plausible, but a rate of 4–6 per week is also defensible, so the median could be 1–2 cases higher.\n\n3. **Unchecked 13–14 December announcements.** The research only confirms the page as of 12 Dec. Cases announced on 13–14 Dec may already exist. The draft treats 24 as a floor with no discussion of this. It also says \"ten days left\" and \"twelve days,\" which is confusing. The relevant window is 13–24 Dec inclusive, 12 days, so the first figure does not matter.\n\n4. **Low tail slightly too fat.** A P10 of 26 implies a 10% chance of 2 or fewer new cases in 12 days. That seems a bit generous given active clusters whose zones are still being tested and 5 cases in the last 4 days. The \"announcements slip past the cutoff\" argument is weak, since the cutoff is 24 Dec and the table is updated promptly. P10 could move up to 27 or so.\n\nDIRECTION: wider\n\n\n## R1: Forecaster 2 Reasoning\nMy central forecast is **about 30 cases**, with a wider range than in the draft.\n\n1. **Upside: widen.** England went from 19 to 24 cases between 8 and 12 December. That burst, after a much slower October–November stretch, shows why a steady weekly rate is a poor description. Further linked confirmations or a new cluster could push the total into the high 30s. The European outlook is qualitative, and the creator’s 44 is neither a hard cap nor independent evidence for that tail.\n2. **Downside: widen modestly.** If the current clusters stop yielding cases, 24–26 is plausible. That scenario wasn’t inconsistent with a 10th percentile of 26, but I now give more weight to a quiet finish. There’s no evidence that the recent burst was a reporting backlog.\n3. **Starting count: clarify, don’t add.** The latest verified total is 24 as of 12 December, not necessarily the live total on 14 December. Any unverified announcements on 13–14 December are already within the forecast window; adding them separately would double-count them.\n4. **Rate: weigh both windows.** The season average of roughly 2.3 cases per week implies about four additions, versus five to seven at three to four per week. The slower season tempers the recent burst, but that burst occurred under the housing order, so I wouldn’t apply a separate housing discount to the recent rate.\n5. **Arithmetic and cutoff: correct.** The cumulative count includes eligible England announcements through 24 December inclusive, not later announcements.\n\nPercentile 10: 25\nPercentile 20: 26\nPercentile 40: 28\nPercentile 60: 31\nPercentile 80: 35\nPercentile 90: 38\n\n**Reviewer critique considered before the final answer:**\n1. **The distribution looks too tight, especially on the upside.** The draft treats the 3–4 cases/week pace as stable, but the evidence shows lumpy, cluster-driven arrivals.\n- England went from 19 to 24 in about 4 days (8–12 Dec), which is faster than 3–4 per week.\n- Before that it was 9 cases in a month (19 Oct–18 Nov).\n- EFSA expects detections to stay high, and December–January is typically peak season.\n- Counts this overdispersed can easily add 12 or more in 12 days (a total of 36 or more) if Driffield and Northallerton keep producing premises or a new cluster appears. A p90 of 36 gives that less weight than it deserves.\n- The question creator's own upper bound of 44 also suggests a fatter right tail.\n\n2. **The lower tail may be too high.** A p10 of 26 means a 90% chance of at least 2 more cases in 12 days. That is plausible given the recent pace. But the season is described as Europe's slowest since 2020, and cluster tails can end abruptly, with several quiet days in a row. The recent acceleration is partly a backlog of linked cases, not necessarily a steady rate. The draft's own \"24–26\" scenario sits mostly below its p10, which is slightly inconsistent.\n\n3. **The starting point is not confirmed.** The draft anchors on 24 as of 12 Dec, but today is 14 Dec, and 13–14 Dec announcements are unknown. Because the research says only that the page's last update was 12 Dec, the base could already be higher. The \"12 announcement dates remaining\" framing is fine, but the uncertainty about the current base is not reflected.\n\n4. **The rate is not reconciled with the base rate.** The 3–4/week figure comes from the most recent burst. Over the whole season the rate is about 24 cases in about 10 weeks, or 2.4/week, and BFREPA says UK cases are at about a third of last year's level. Housing orders have been in place since 13 Nov, which could suppress new incursions. The draft does not weigh the burst rate against these slower figures, so the median of about 30 (+ …[truncated]\n\n\n## R1: Forecaster 3 Reasoning\n**Central forecast: 30 cases.** The latest verified England count is 24 on 12 December. The forecast covers announcements from 13 through 24 December, inclusive.\n\n1. **Upper tail: widen it.** Five announcements in four days show how quickly the count can move when cases cluster. Another cluster alongside further linked cases could take the total to 40 or more. I raise the 90th percentile from 37 to 39; the creator’s suggested upper bound of 44 is not itself evidence for a particular percentile.\n2. **Lower tail: widen it slightly.** A total of 24–25 is plausible if existing clusters taper off and few new cases are announced before the cutoff. I lower the 10th percentile to 25. The housing order was already in force throughout the recent rise, so I don’t treat it as a new reason to expect a slowdown.\n3. **Rate choice: clarify it, keep the center.** The season-wide pace projects about four more cases in 12 days; the 15 additions over 24 days through 12 December project about 7.5. Weighting the recent pace roughly twice as much gives about six more without extrapolating the four-day burst. The range is asymmetric because the verified count provides a floor while clusters can drive several additions at once.\n4. **Timing: clarify it.** Any unverified announcements on 13–14 December are already covered by the forecast window, not added separately. The cumulative announced count governs even if the table later changes: announcements dated 24 December UK time count; those dated 25 December do not.\n\nPercentile 10: 25\nPercentile 20: 27\nPercentile 40: 29\nPercentile 60: 31\nPercentile 80: 35\nPercentile 90: 39\n\n**Reviewer critique considered before the final answer:**\n1. **The upper tail looks too narrow.** The 90th percentile of 37 means only 13 more cases in 12 days. Confirmations here come in bursts: five cases in 9–12 December, and six premises at Driffield alone. The 2025-26 season also saw large bursts. A Poisson-like spread around a mean of 7–8 additional cases understates the variance. A new cluster, or Driffield and Northallerton producing many linked premises, could plausibly give 40 or more. The creator's own bound of 44 suggests the right tail should reach further than the draft allows.\n\n2. **The lower tail is arguably too tight, or at least not argued.** The 10th percentile of 26 means two or more new cases in 12 days. The season-wide average is only about 2.4 per week, which gives roughly 4 more cases and a total near 28. The housing order has been in force since 13 November, and the season is described as Europe's slowest since 2020. Clusters can also burn out once the zones are tested. Totals of 24–25 are a real possibility, since the 9–18 November period had a much slower pace. The draft says a quiet stretch could leave the count at 24–26 but gives that outcome only about 10–15% weight, which is thin given the pace varied from roughly 2 to 5 per week.\n\n3. **The draft doesn't reconcile its rate choice.** It says it gives less weight to the 9–12 December burst, yet its median of 30 (+6) sits between the season-wide pace (+4) and the recent-pace extrapolation (+7.5) with no explicit method. The percentile spread is also asymmetric in an unexplained way: 26 to 30 is 4 below the median, and 30 to 37 is 7 above.\n\n4. **Minor.** The draft ignores the chance that cases were announced on 13–14 December, which the briefing could not verify, and that this would shift the baseline. It also doesn't mention the small risk from withdrawals or reclassifications, or from announcement-date edge cases on 24–25 December.\n\nDIRECTION: wider\n\n\n\n# METHOD\n3 independent chains of forecaster (openrouter/openai/gpt-6.2-sol) → critic (openrouter/anthropic/claude-sonnet-5.5) → revision; final = median across chains, then calibration guard-rails.\n\nCalibration applied to the final forecast:\n- No adjustment needed.",
+  "submitted": true,
+  "cost_usd": 0.4003,
+  "seconds": 55.3
+}
