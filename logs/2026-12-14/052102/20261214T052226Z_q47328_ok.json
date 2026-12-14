@@ -1,0 +1,434 @@
+{
+  "question_id": 47328,
+  "post_id": 47077,
+  "url": "https://www.metaculus.com/questions/47077",
+  "type": "DiscreteQuestion",
+  "title": "What will the minimum temperature at Central Park be on December 24, 2026?",
+  "background": "Central Park (Belvedere Castle) is New York City's official climate station. The National Weather Service office in Upton, NY (OKX) issues a Daily Climate Report — product \"CLINYC\" — twice a day: a preliminary version around 4:30 PM local time covering midnight to 4:00 PM, and a full-day version around 1:30 AM covering the entire previous calendar day. The 1:30 AM report issued on December 25, 2026 will therefore contain the official maximum, minimum and average temperature for December 24, 2026.\n\nClimatology (1991–2020 normals) for December 24 at Central Park: normal maximum 42°F, normal minimum 32°F, normal mean 37°F. The date's record low is 6°F (1983) and its record high is 72°F (2015), so the daily minimum has historically spanned a very wide range.\n\nStatus quo as of December 11, 2026: December is running exceptionally mild. The December 11 climate report showed a maximum of 50°F and a minimum of 42°F (against a normal minimum of 35°F for that date), with 1.39 inches of precipitation month-to-date and no measurable snowfall for the season. NWS has reported December temperatures 10–15°F above average along the East Coast, and local forecasters describe a mild start with a warm middle and end to the month.\n\nThe dominant driver is a strong-to-very-strong El Niño. The Climate Prediction Center's December 10, 2026 ENSO Diagnostic Discussion put the Niño-3.4 index at +2.3°C in November and assigned an 81%+ chance that strong-to-very-strong El Niño conditions persist through January–March 2027; some outlets describe it as a possible \"Super El Niño.\" El Niño winters typically favor mild, wet conditions in the Northeast, with coastal storms producing rain rather than snow. The CPC's 6–10 and 8–14 day outlooks (issued December 10, 2026) call for above-normal temperatures across nearly all of the contiguous US, with the mild Pacific-flow pattern likely persisting into the latter half of December.\n\nExtended public forecasts for the December 22–26 period suggest changeable, mostly mild conditions — cloudy stretches with occasional light rain, temperatures bouncing between the mid-30s and upper-40s, and a Christmas Day high near 46°F — which would place the December 24 minimum somewhere in the 30s or low 40s. That guidance is more than a week out, however, and ensemble spread is large: the calendar-day minimum depends on cloud cover, wind speed (clear, calm nights favor radiational cooling), and whether a cold front crosses the region, so a minimum well below freezing — or an unusually mild night near 50°F — remains plausible. For reference, December 24, 2015, another strong El Niño December, set the date's record high of 72°F.\n\nNote that the calendar-day minimum reported by the CLI is not the same as the overnight low in a point forecast: the minimum can occur at any hour of the day, including during a late-afternoon or evening cold-front passage.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "resolution_criteria": "This question resolves to the minimum temperature in degrees Fahrenheit reported for Central Park, New York, for the calendar day December 24, 2026, in the National Weather Service New York (OKX) Daily Climate Report for that date — product CLINYC, issued on December 25, 2026 at about 1:30 AM EST (≈06:22 UTC). The value used is the \"MINIMUM\" figure in the report's TEMPERATURE (F) section; for example, a report showing \"MINIMUM 34\" resolves as 34. The report is archived on the Iowa Environmental Mesonet's NWS text-product archive at https://mesonet.agron.iastate.edu/wx/afos/list.phtml?source=KOKX&day=25&month=12&year=2026, where the relevant entry is the CLINYC product issued during the 06:00 UTC hour on December 25, 2026. If that archive does not contain the report, [credible sources](https://www.metaculus.com/faq/#definitions) will be used.",
+  "fine_print": "All times are EST (UTC−5). The preliminary report issued around 4:30 PM EST on December 24, 2026 covers only 12:00 AM–4:00 PM local time and is not used; only the full-day report issued on December 25, 2026 counts. The CLI reports temperatures as whole degrees Fahrenheit. A corrected or amended version of the December 24, 2026 report issued by NWS on or before December 26, 2026 is used in place of the original; after that date the report is treated as final.",
+  "close_time": "2026-12-14T08:17:53+00:00",
+  "scheduled_resolution_time": "2026-12-25T06:30:00+00:00",
+  "tournaments": [
+    "minibench"
+  ],
+  "run_started_utc": "2026-12-14T05:21:24.414400+00:00",
+  "bounds": {
+    "lower": "14.5",
+    "upper": "50.5",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "°F"
+  },
+  "previous_failures": 0,
+  "research_sources": {
+    "Web search": "## Central Park minimum temperature — December 24, 2026\n\n**Resolution source and latest status.** The designated source is the NWS OKX full-day **CLINYC** report, archived by the Iowa Environmental Mesonet. The archive listing for **December 25, 2026** does not yet contain the resolution report; it is due after the target day. ([mesonet.agron.iastate.edu](https://mesonet.agron.iastate.edu/wx/afos/list.phtml?day=25&month=12&source=KOKX&year=2026)) The latest CLINYC report I located was a **preliminary** report issued **December 13 at 4:34 p.m. EST**, covering only through 4 p.m.; it listed a minimum of **41°F** so far that day. That is not the December 24 outcome. ([forecast.weather.gov](https://forecast.weather.gov/product.php?format=txt&glossary=0&issuedby=NYC&product=CLI&site=CSC&version=1&utm_source=openai))\n\n**Resolved?** No. December 24, 2026 is still in the future as of December 14. The value will be determined by the full-day report issued around **1:30 a.m. EST December 25**, under the stated resolution rules.\n\n**Latest relevant guidance and news (latest first).**\n- **December 13 — CPC 8–14-day outlook**, valid December 21–27: above-normal temperatures are favored across New York and the Northeast, with CPC describing forecast confidence as about average (3/5). This is a broad regional outlook, not a forecast of Central Park’s calendar-day minimum. ([cpc.ncep.noaa.gov](https://cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html))\n- **December 10 — NOAA/CPC ENSO update:** strong-to-very-strong El Niño conditions were judged likely through January–March 2027 (>81% chance); November Niño-3.4 was +2.3°C. ([cpc.ncep.noaa.gov](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml?hl=en-US&utm_source=openai))\n- **December 10 — AP coverage** noted NOAA put the chance of a record-strength El Niño at about 1-in-4, while emphasizing that the event remains very strong. ([apnews.com](https://apnews.com/article/el-nino-climate-change-warming-flood-drought-52b8d2a17739a5c04d881d9158fbd0c6))\n\n**Base rates and outlook context.** NWS Central Park climatology gives December 24 a **1991–2020 normal minimum of 32°F**; the date’s record low is **6°F (1983)**, showing that substantial cold remains historically possible. ([weather.gov](https://www.weather.gov/media/okx/Climate/Almanacs/nyc/nycdec.pdf#page=1)) CPC’s December monthly outlook favors above-normal temperatures in the Northeast, but seasonal tendencies do not determine one day’s low. ([cpc.ncep.noaa.gov](https://cpc.ncep.noaa.gov/products/predictions/long_range/fxus07.html))\n\n**Upcoming releases.** CPC says its next long-lead monthly and seasonal outlooks are due **December 17**; routine short-range outlooks will update before the target date. The next ENSO discussion is scheduled for **January 14, 2027**, after resolution. ([cpc.ncep.noaa.gov](https://cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html))\n\n**Markets/expert expectations.** I found no directly matching prediction-market contract for Central Park’s December 24 minimum.\n\n**Sources:**\n- [1](https://mesonet.agron.iastate.edu/wx/afos/list.phtml?day=25&month=12&source=KOKX&year=2026)\n- [2](https://forecast.weather.gov/product.php?format=txt&glossary=0&issuedby=NYC&product=CLI&site=CSC&version=1&utm_source=openai)\n- [3](https://cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html)\n- [4](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml?hl=en-US&utm_source=openai)\n- [5](https://apnews.com/article/el-nino-climate-change-warming-flood-drought-52b8d2a17739a5c04d881d9158fbd0c6)\n- [6](https://www.weather.gov/media/okx/Climate/Almanacs/nyc/nycdec.pdf#page=1)\n- [7](https://cpc.ncep.noaa.gov/products/predictions/long_range/fxus07.html)"
+  },
+  "chains": [
+    {
+      "mode": "debate",
+      "draft": "My median forecast is **37°F** for the official December 24 calendar-day minimum at Central Park.\n\nThere are about 10 days until the target date. If the recent local conditions simply held, a minimum near 41–42°F would be reasonable. If the broader mild pattern persists but individual weather systems move through, the upper 30s are a better estimate. The December 13 CPC outlook favors a warmer-than-normal week, and extended local forecasts are consistent with a minimum in the 30s or low 40s. Neither pins down the timing of a front, and I found no matching prediction market.\n\nI put the median 5°F above the 32°F normal rather than carrying forward the full recent warmth. A cold front could produce a low in the 20s late on December 24 even after a mild morning. Conversely, persistent clouds and southerly winds could keep the temperature in the upper 40s or near 50°F for the entire calendar day.\n\nPercentile 10: 26\nPercentile 20: 30\nPercentile 40: 35\nPercentile 60: 39\nPercentile 80: 44\nPercentile 90: 48",
+      "critique": "1. **Time remaining.** The draft says \"about 10 days\" until the target date. Today is Dec 14 and the target is Dec 24, so that is correct. At 10 days, skill is near climatology, so shrinking toward normal is defensible. This is not an error.\n\n2. **Anchoring on the unconditioned normal and ignoring the strong shift signal.** The draft places the median at 37, only 5°F above the 32°F normal, while:\n   - The month is running 10–15°F above normal.\n   - CPC 8–14 day outlook (valid Dec 21–27) favors above-normal temperatures.\n   - A very strong El Niño is in place.\n   - Extended public forecasts for Dec 22–26 give mid-30s to upper-40s, with a Christmas Day high near 46°F.\n\n   A forecast range of mid-30s to upper-40s implies a daily minimum around 35–42. The draft's median of 37 sits at the low end of that, and its 60th percentile of 39 is lower than the forecast guidance suggests. Day-10 skill is weak, but the CPC tilt and forecast guidance are both warm. The median looks about 1–3°F too cold. The draft's own reasoning (\"upper 30s better estimate\") fits a median of 38–40 better than 37.\n\n3. **Percentile spacing and tails.**\n   - The 10th percentile of 26 is a 6°F-below-normal outcome in a strongly warm regime. It looks too low. Cold-front lows in the 20s remain possible, but a 10% chance is a bit heavy given the pattern. Around 28–30 seems more plausible.\n   - The upper tail (80th at 44, 90th at 48) is reasonable. Warm El Niño Decembers such as 2015 had minima in the 50s on this date, and the 2015 Dec 24 record high was 72°F, so the min could be in the 50s. The 90th at 48 may be slightly low in a warm regime. The question creator's cap of ~50 is only a \"likely\" bound.\n   - Overall the distribution is slightly too wide on the cold side and too tight on the warm side. This is a skew problem, not a width problem.\n\n4. **Fine-print issue the draft only half used.** The draft correctly notes that a late-day front can set the calendar-day minimum. But in a mild pattern, a front arriving in the evening is the main way to get a low well below the \"overnight\" forecast. It also overlooks that the min can occur at 11:59 PM. It handles this only as a qualitative caveat and does not distinguish the skew. This is a minor point.\n\n5. **Citation and data.** The draft's \"recent conditions\" line (41–42°F) matches the Dec 11 min of 42 and the Dec 13 prelim min of 41, which is consistent. No misreading of resolution criteria.\n\nOverall the draft is reasonably calibrated, with a slightly cold-biased center and a lower tail that is a bit too fat.\n\nDIRECTION: higher",
+      "final_text": "My updated median forecast is **38°F** for Central Park’s official December 24 calendar-day minimum.\n\n1. **Lead time — correct.** The target is about 10 days away. That warrants some weight on the 32°F normal, but the broad warm outlook still carries useful information.\n2. **Center — partly correct.** I raise the median from 37°F to 38°F. The December 13 CPC outlook and extended local guidance both favor a mild outcome. But neither specifies the December 24 minimum, and the recent warmth and strong El Niño are not independent signals to add on top of the outlook.\n3. **Tails — no change at the 10th and 90th percentiles.** The regional warm tilt alone doesn’t show that 26°F is too low for the 10th percentile. Likewise, the 2015 record high is not evidence for a particular minimum. Lows in the 50s remain possible; 50°F is not a hard cap.\n4. **Calendar day — correct about timing, not skew.** A front can set the minimum as late as 11:59 p.m. EST. That matters because the full-day CLINYC report counts, not an overnight forecast, but it doesn’t establish that a late front is the main route to a cold outcome.\n5. **Recent data — correct with a caveat.** The December 11 minimum was 42°F; December 13’s 41°F was preliminary and could have fallen before midnight. Both support the mild backdrop, not a direct extrapolation.\n\nPercentile 10: 26\nPercentile 20: 31\nPercentile 40: 36\nPercentile 60: 40\nPercentile 80: 44\nPercentile 90: 48",
+      "parsed": [
+        [
+          0.1,
+          26.0
+        ],
+        [
+          0.2,
+          31.0
+        ],
+        [
+          0.4,
+          36.0
+        ],
+        [
+          0.6,
+          40.0
+        ],
+        [
+          0.8,
+          44.0
+        ],
+        [
+          0.9,
+          48.0
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "My median forecast is about **38°F** for Central Park’s official calendar-day minimum on December 24.\n\nWith about 10 days to go, the timing of a cold front is still uncertain. If recent conditions simply held, the observed lows of 41–42°F would be a reasonable guide. If the broader mild pattern persists but day-to-day weather changes, the extended forecasts favor a low in the mid-30s to low 40s. The CPC outlook supports shifting above the 32°F climatological normal, but it covers a full week and does not pin down Christmas Eve. I found no directly relevant market forecast in the supplied research.\n\nA cold front arriving early enough on December 24 could push the minimum into the 20s, even after a mild morning. At the other extreme, persistent southerly winds and cloud cover could keep the temperature near 50°F all day.\n\nPercentile 10: 26\nPercentile 20: 30\nPercentile 40: 35\nPercentile 60: 40\nPercentile 80: 45\nPercentile 90: 49",
+      "critique": "1. **No major errors.** The draft reads the resolution criteria correctly: the full-day CLINYC report issued Dec 25, whole °F, using the calendar-day minimum. Its \"about 10 days\" matches today (Dec 14) against Dec 24. It uses the CPC 8–14 day outlook, which covers Dec 21–27 and so includes Dec 24, correctly. Its median of about 38 is consistent with its own quantiles: P40 at 35 and P60 at 40 give a 50th percentile of roughly 37–38.\n\n2. **Persistence is mentioned but should carry almost no weight.** The draft says the recent 41–42°F lows \"would be a reasonable guide.\" At a 10-day lead, persistence of daily minima has essentially no skill beyond the broad regime signal. The draft's own numbers already lean on the regime shift, so this is mostly a framing flaw. Still, a median of 38 (+6°F over the 32°F normal) leans a little on that mildness. The extended forecast of mid-30s to upper 40s with a Christmas high near 46°F is consistent with a low in the mid-30s. A calendar-day minimum is often below the point-forecast overnight low, so a median of 36–38 is defensible and not clearly too high or too low.\n\n3. **The upper tail is slightly generous, though acceptable.** The P90 of 49 is close to the question creator's stated 50°F ceiling. Daily minima near 50°F on Dec 24 are very rare, even with the 2015 analog, so the top decile could be trimmed. The P80 of 45 also looks a bit warm for a calendar-day minimum. That is a weak criticism, because a strong El Niño and a +10–15°F December anomaly justify some right skew.\n\n4. **The lower tail is reasonable.** The P10 of 26 is about 6°F below the normal minimum, in line with day-to-day standard deviations of 7–8°F. It is not overconfident.\n\nDIRECTION: keep",
+      "final_text": "My median forecast remains **38°F** for the official December 24 calendar-day minimum at Central Park.\n\n1. **Correct on resolution and timing.** The target is the whole-degree minimum in the full-day CLINYC report issued December 25, subject to the stated correction rule. It is not the preliminary minimum or an overnight forecast low. The December 13 CPC outlook covers December 21–27, including the target date.\n2. **Correct on persistence.** At a 10-day lead, the recent 41–42°F readings are evidence of the broader mild pattern, not direct predictors. The 32°F normal, the CPC’s warm tilt, and extended guidance suggesting lows in the mid-30s to low 40s support keeping the median near 38°F. A late cold front could set the minimum after the usual overnight window.\n3. **Trim the upper tail slightly.** The creator’s 50°F estimate is not a hard ceiling, and the 2015 record high is not evidence of an equally extreme daily minimum. I lower P80 and P90 by 1°F each while retaining room for an unusually mild day.\n4. **Keep the lower tail.** A cold front could send temperatures into the 20s despite the warm weekly outlook. The 26°F P10 is plausible, though its distance below the climatological normal does not by itself establish its probability.\n\nPercentile 10: 26\nPercentile 20: 30\nPercentile 40: 35\nPercentile 60: 40\nPercentile 80: 44\nPercentile 90: 48",
+      "parsed": [
+        [
+          0.1,
+          26.0
+        ],
+        [
+          0.2,
+          30.0
+        ],
+        [
+          0.4,
+          35.0
+        ],
+        [
+          0.6,
+          40.0
+        ],
+        [
+          0.8,
+          44.0
+        ],
+        [
+          0.9,
+          48.0
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "My forecast is **37°F** for the official calendar-day minimum, with an 80% range of **26–48°F**.\n\nThere are about 10 days until December 24. If the recent local pattern held unchanged, a low near 41–42°F would be plausible. The CPC outlook and extended public forecasts favor continued mild conditions, but the CPC outlook covers a full week and does not rule out a cold day. I put the forecast several degrees above the 32°F date normal without carrying the full recent warmth forward. I found no directly comparable market forecast in the supplied research.\n\nA cold front could bring the minimum into the 20s, even if the coldest reading comes late in the evening rather than near dawn. Conversely, persistent southerly winds and cloud cover could keep temperatures near 50°F all day if a front stays west of the city.\n\nPercentile 10: 26\nPercentile 20: 30\nPercentile 40: 35\nPercentile 60: 39\nPercentile 80: 44\nPercentile 90: 48",
+      "critique": "1. **Median may be slightly low.** The draft's 37°F median ignores some of the evidence. The December anomaly is +10–15°F. The CPC 8–14 day outlook favors above-normal temperatures for Dec 21–27. Public extended forecasts bounce between the mid-30s and upper-40s with a Christmas Day high of 46°F, which implies lows in the upper 30s. The very strong El Niño also favors mild Pacific flow. Taking a +4–5°F shift from the 32°F normal, which is the 1991–2020 average and so already understates the recent warming trend, gives about 37–39°F. The draft cites \"mild\" guidance but then barely shifts from climatology. The shift is modest rather than clearly wrong.\n\n2. **The draft never uses ENSO or the specific extended-forecast numbers.** It mentions only the CPC outlook and \"extended public forecasts\" in general terms. It does not use the El Niño strength, the Dec 22–26 temperature range, or the 2015 analog, where Dec 24 set a record high. Nothing in this changes the forecast materially, but the reasoning is thin.\n\n3. **The tails may be slightly too symmetric.** A 10th percentile of 26°F is about 6°F below normal, in a regime that is running about 10°F above normal. At a ~10-day lead there is little skill, so a wide spread is fine. But warm-regime persistence argues for slightly less weight on the 20s and slightly more on the 40s, including the 50°F+ tail. The question creator's soft ceiling of 50°F is also close to the draft's 90th percentile of 48°F, so the upper tail is arguably a bit compressed. These are small calibration issues, not errors.\n\nI found no errors in the resolution criteria, the dates, the units, or the percentile arithmetic. \"About 10 days\" is correct, and the draft correctly notes that the calendar-day minimum can occur at any hour.\n\nDIRECTION: higher",
+      "final_text": "My forecast is **38°F** for Central Park’s official December 24 calendar-day minimum, with a central 80% range of **27–49°F**.\n\n1. **Median: a small upward revision is warranted.** The 32°F date normal is the baseline. The December 13 CPC outlook favors above-normal temperatures for December 21–27, and extended guidance for December 22–26 supports a low in the 30s or low 40s. But the original 37°F was already 5°F above normal. Neither the reported regional warmth nor a Christmas Day high near 46°F translates directly into a December 24 minimum.\n2. **Evidence: the draft should have been more specific.** The extended guidance spans the mid-30s to upper 40s, and the strong El Niño (November Niño-3.4 at +2.3°C) supports the mild outlook. I don’t count El Niño as a separate boost on top of that outlook. The 72°F reading in 2015 was a daily maximum, so it’s not a useful direct analog for the minimum.\n3. **Tails: shift them slightly warmer, but keep the spread.** The mild pattern supports putting a little less weight on lows in the 20s, but a cold front could still bring the day’s lowest reading late in the evening. The creator’s 50°F figure is a soft expectation, not a cap or a percentile target.\n\nThe forecast is for the **MINIMUM** in the full-day CLINYC report, not the preliminary report or a forecast overnight low.\n\nPercentile 10: 27\nPercentile 20: 31\nPercentile 40: 36\nPercentile 60: 40\nPercentile 80: 45\nPercentile 90: 49",
+      "parsed": [
+        [
+          0.1,
+          27.0
+        ],
+        [
+          0.2,
+          31.0
+        ],
+        [
+          0.4,
+          36.0
+        ],
+        [
+          0.6,
+          40.0
+        ],
+        [
+          0.8,
+          45.0
+        ],
+        [
+          0.9,
+          49.0
+        ]
+      ]
+    }
+  ],
+  "calibration_notes": [],
+  "aggregation": {
+    "declared_percentiles": [
+      [
+        0.0504,
+        14.5
+      ],
+      [
+        0.05497343,
+        15.5
+      ],
+      [
+        0.0595468599,
+        16.5
+      ],
+      [
+        0.0641202899,
+        17.5
+      ],
+      [
+        0.0686937198,
+        18.5
+      ],
+      [
+        0.0732671498,
+        19.5
+      ],
+      [
+        0.0778405797,
+        20.5
+      ],
+      [
+        0.0824140097,
+        21.5
+      ],
+      [
+        0.0869874396,
+        22.5
+      ],
+      [
+        0.0915608696,
+        23.5
+      ],
+      [
+        0.0961342995,
+        24.5
+      ],
+      [
+        0.1007077295,
+        25.5
+      ],
+      [
+        0.1130133333,
+        26.5
+      ],
+      [
+        0.1330511111,
+        27.5
+      ],
+      [
+        0.1530888889,
+        28.5
+      ],
+      [
+        0.1731266667,
+        29.5
+      ],
+      [
+        0.1931644444,
+        30.5
+      ],
+      [
+        0.2230822222,
+        31.5
+      ],
+      [
+        0.26288,
+        32.5
+      ],
+      [
+        0.3026777778,
+        33.5
+      ],
+      [
+        0.3424755556,
+        34.5
+      ],
+      [
+        0.3822733333,
+        35.5
+      ],
+      [
+        0.4270111111,
+        36.5
+      ],
+      [
+        0.4766888889,
+        37.5
+      ],
+      [
+        0.5263666667,
+        38.5
+      ],
+      [
+        0.5760444444,
+        39.5
+      ],
+      [
+        0.6257222222,
+        40.5
+      ],
+      [
+        0.6754,
+        41.5
+      ],
+      [
+        0.7250777778,
+        42.5
+      ],
+      [
+        0.7747555556,
+        43.5
+      ],
+      [
+        0.8120833333,
+        44.5
+      ],
+      [
+        0.8370611111,
+        45.5
+      ],
+      [
+        0.8620388889,
+        46.5
+      ],
+      [
+        0.8870166667,
+        47.5
+      ],
+      [
+        0.9095244444,
+        48.5
+      ],
+      [
+        0.9295622222,
+        49.5
+      ],
+      [
+        0.9496,
+        50.5
+      ]
+    ]
+  },
+  "final_prediction": {
+    "declared_percentiles": [
+      [
+        0.0504,
+        14.5
+      ],
+      [
+        0.05497343,
+        15.5
+      ],
+      [
+        0.0595468599,
+        16.5
+      ],
+      [
+        0.0641202899,
+        17.5
+      ],
+      [
+        0.0686937198,
+        18.5
+      ],
+      [
+        0.0732671498,
+        19.5
+      ],
+      [
+        0.0778405797,
+        20.5
+      ],
+      [
+        0.0824140097,
+        21.5
+      ],
+      [
+        0.0869874396,
+        22.5
+      ],
+      [
+        0.0915608696,
+        23.5
+      ],
+      [
+        0.0961342995,
+        24.5
+      ],
+      [
+        0.1007077295,
+        25.5
+      ],
+      [
+        0.1130133333,
+        26.5
+      ],
+      [
+        0.1330511111,
+        27.5
+      ],
+      [
+        0.1530888889,
+        28.5
+      ],
+      [
+        0.1731266667,
+        29.5
+      ],
+      [
+        0.1931644444,
+        30.5
+      ],
+      [
+        0.2230822222,
+        31.5
+      ],
+      [
+        0.26288,
+        32.5
+      ],
+      [
+        0.3026777778,
+        33.5
+      ],
+      [
+        0.3424755556,
+        34.5
+      ],
+      [
+        0.3822733333,
+        35.5
+      ],
+      [
+        0.4270111111,
+        36.5
+      ],
+      [
+        0.4766888889,
+        37.5
+      ],
+      [
+        0.5263666667,
+        38.5
+      ],
+      [
+        0.5760444444,
+        39.5
+      ],
+      [
+        0.6257222222,
+        40.5
+      ],
+      [
+        0.6754,
+        41.5
+      ],
+      [
+        0.7250777778,
+        42.5
+      ],
+      [
+        0.7747555556,
+        43.5
+      ],
+      [
+        0.8120833333,
+        44.5
+      ],
+      [
+        0.8370611111,
+        45.5
+      ],
+      [
+        0.8620388889,
+        46.5
+      ],
+      [
+        0.8870166667,
+        47.5
+      ],
+      [
+        0.9095244444,
+        48.5
+      ],
+      [
+        0.9295622222,
+        49.5
+      ],
+      [
+        0.9496,
+        50.5
+      ]
+    ]
+  },
+  "comment": "\n# SUMMARY\n*Question*: What will the minimum temperature at Central Park be on December 24, 2026?\n*Final Prediction*: Probability distribution:\n- 10.00% chance of value below 25.345252\n- 20.00% chance of value below 30.728478\n- 40.00% chance of value below 35.896235\n- 60.00% chance of value below 39.982219\n- 80.00% chance of value below 44.176291\n- 90.00% chance of value below 48.076838\n\n*Total Cost*: $0.4562 (estimated)\n*Time Spent*: 0.89 minutes\n*LLMs*: `{'default': {'original_model': 'openrouter/openai/gpt-6.2-sol', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/openai/gpt-6.2-sol', 'temperature': 0.3, 'timeout': 180}, 'critic': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.3, 'timeout': 180}, 'parser': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 6, 'max_tokens': 4000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.0, 'timeout': 90}, 'summarizer': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 2, 'max_tokens': 2000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.0, 'timeout': 60}, 'researcher': {'original_model': 'openrouter/openai/gpt-6-luna', 'allowed_tries': 6, 'max_tokens': 8000, 'extra_body': {'plugins': [{'id': 'web', 'engine': 'native'}], 'web_search_options': {'search_context_size': 'high'}}, 'model': 'openrouter/openai/gpt-6-luna', 'temperature': 0.3, 'timeout': 180}}`\n*Bot Name*: DebateBot\n\n\n## Report 1 Summary\n### Forecasts\n*Forecaster 1*: Probability distribution:\n- 10.00% chance of value below 26.0\n- 20.00% chance of value below 30.0\n- 40.00% chance of value below 35.0\n- 60.00% chance of value below 40.0\n- 80.00% chance of value below 44.0\n- 90.00% chance of value below 48.0\n\n*Forecaster 2*: Probability distribution:\n- 10.00% chance of value below 27.0\n- 20.00% chance of value below 31.0\n- 40.00% chance of value below 36.0\n- 60.00% chance of value below 40.0\n- 80.00% chance of value below 45.0\n- 90.00% chance of value below 49.0\n\n*Forecaster 3*: Probability distribution:\n- 10.00% chance of value below 26.0\n- 20.00% chance of value below 31.0\n- 40.00% chance of value below 36.0\n- 60.00% chance of value below 40.0\n- 80.00% chance of value below 44.0\n- 90.00% chance of value below 48.0\n\n\n\n### Research Summary\nSummarize research was disabled for this run\n\n\n# RESEARCH\n## Report 1 Research\n### Web search\n### Central Park minimum temperature — December 24, 2026\n\n**Resolution source and latest status.** The designated source is the NWS OKX full-day **CLINYC** report, archived by the Iowa Environmental Mesonet. The archive listing for **December 25, 2026** does not yet contain the resolution report; it is due after the target day. ([mesonet.agron.iastate.edu](https://mesonet.agron.iastate.edu/wx/afos/list.phtml?day=25&month=12&source=KOKX&year=2026)) The latest CLINYC report I located was a **preliminary** report issued **December 13 at 4:34 p.m. EST**, covering only through 4 p.m.; it listed a minimum of **41°F** so far that day. That is not the December 24 outcome. ([forecast.weather.gov](https://forecast.weather.gov/product.php?format=txt&glossary=0&issuedby=NYC&product=CLI&site=CSC&version=1&utm_source=openai))\n\n**Resolved?** No. December 24, 2026 is still in the future as of December 14. The value will be determined by the full-day report issued around **1:30 a.m. EST December 25**, under the stated resolution rules.\n\n**Latest relevant guidance and news (latest first).**\n- **December 13 — CPC 8–14-day outlook**, valid December 21–27: above-normal temperatures are favored across New York and the Northeast, with CPC describing forecast confidence as about average (3/5). This is a broad regional outlook, not a forecast of Central Park’s calendar-day minimum. ([cpc.ncep.noaa.gov](https://cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html))\n- **December 10 — NOAA/CPC ENSO update:** strong-to-very-strong El Niño conditions were judged likely through January–March 2027 (>81% chance); November Niño-3.4 was +2.3°C. ([cpc.ncep.noaa.gov](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml?hl=en-US&utm_source=openai))\n- **December 10 — AP coverage** noted NOAA put the chance of a record-strength El Niño at about 1-in-4, while emphasizing that the event remains very strong. ([apnews.com](https://apnews.com/article/el-nino-climate-change-warming-flood-drought-52b8d2a17739a5c04d881d9158fbd0c6))\n\n**Base rates and outlook context.** NWS Central Park climatology gives December 24 a **1991–2020 normal minimum of 32°F**; the date’s record low is **6°F (1983)**, showing that substantial cold remains historically possible. ([weather.gov](https://www.weather.gov/media/okx/Climate/Almanacs/nyc/nycdec.pdf#page=1)) CPC’s December monthly outlook favors above-normal temperatures in the Northeast, but seasonal tendencies do not determine one day’s low. ([cpc.ncep.noaa.gov](https://cpc.ncep.noaa.gov/products/predictions/long_range/fxus07.html))\n\n**Upcoming releases.** CPC says its next long-lead monthly and seasonal outlooks are due **December 17**; routine short-range outlooks will update before the target date. The next ENSO discussion is scheduled for **January 14, 2027**, after resolution. ([cpc.ncep.noaa.gov](https://cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html))\n\n**Markets/expert expectations.** I found no directly matching prediction-market contract for Central Park’s December 24 minimum.\n\n**Sources:**\n- [1](https://mesonet.agron.iastate.edu/wx/afos/list.phtml?day=25&month=12&source=KOKX&year=2026)\n- [2](https://forecast.weather.gov/product.php?format=txt&glossary=0&issuedby=NYC&product=CLI&site=CSC&version=1&utm_source=openai)\n- [3](https://cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html)\n- [4](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml?hl=en-US&utm_source=openai)\n- [5](https://apnews.com/article/el-nino-climate-change-warming-flood-drought-52b8d2a17739a5c04d881d9158fbd0c6)\n- [6](https://www.weather.gov/media/okx/Climate/Almanacs/nyc/nycdec.pdf#page=1)\n- [7](https://cpc.ncep.noaa.gov/products/predictions/long_range/fxus07.html)\n\n# FORECASTS\n\n## R1: Forecaster 1 Reasoning\nMy median forecast remains **38°F** for the official December 24 calendar-day minimum at Central Park.\n\n1. **Correct on resolution and timing.** The target is the whole-degree minimum in the full-day CLINYC report issued December 25, subject to the stated correction rule. It is not the preliminary minimum or an overnight forecast low. The December 13 CPC outlook covers December 21–27, including the target date.\n2. **Correct on persistence.** At a 10-day lead, the recent 41–42°F readings are evidence of the broader mild pattern, not direct predictors. The 32°F normal, the CPC’s warm tilt, and extended guidance suggesting lows in the mid-30s to low 40s support keeping the median near 38°F. A late cold front could set the minimum after the usual overnight window.\n3. **Trim the upper tail slightly.** The creator’s 50°F estimate is not a hard ceiling, and the 2015 record high is not evidence of an equally extreme daily minimum. I lower P80 and P90 by 1°F each while retaining room for an unusually mild day.\n4. **Keep the lower tail.** A cold front could send temperatures into the 20s despite the warm weekly outlook. The 26°F P10 is plausible, though its distance below the climatological normal does not by itself establish its probability.\n\nPercentile 10: 26\nPercentile 20: 30\nPercentile 40: 35\nPercentile 60: 40\nPercentile 80: 44\nPercentile 90: 48\n\n**Reviewer critique considered before the final answer:**\n1. **No major errors.** The draft reads the resolution criteria correctly: the full-day CLINYC report issued Dec 25, whole °F, using the calendar-day minimum. Its \"about 10 days\" matches today (Dec 14) against Dec 24. It uses the CPC 8–14 day outlook, which covers Dec 21–27 and so includes Dec 24, correctly. Its median of about 38 is consistent with its own quantiles: P40 at 35 and P60 at 40 give a 50th percentile of roughly 37–38.\n\n2. **Persistence is mentioned but should carry almost no weight.** The draft says the recent 41–42°F lows \"would be a reasonable guide.\" At a 10-day lead, persistence of daily minima has essentially no skill beyond the broad regime signal. The draft's own numbers already lean on the regime shift, so this is mostly a framing flaw. Still, a median of 38 (+6°F over the 32°F normal) leans a little on that mildness. The extended forecast of mid-30s to upper 40s with a Christmas high near 46°F is consistent with a low in the mid-30s. A calendar-day minimum is often below the point-forecast overnight low, so a median of 36–38 is defensible and not clearly too high or too low.\n\n3. **The upper tail is slightly generous, though acceptable.** The P90 of 49 is close to the question creator's stated 50°F ceiling. Daily minima near 50°F on Dec 24 are very rare, even with the 2015 analog, so the top decile could be trimmed. The P80 of 45 also looks a bit warm for a calendar-day minimum. That is a weak criticism, because a strong El Niño and a +10–15°F December anomaly justify some right skew.\n\n4. **The lower tail is reasonable.** The P10 of 26 is about 6°F below the normal minimum, in line with day-to-day standard deviations of 7–8°F. It is not overconfident.\n\nDIRECTION: keep\n\n\n## R1: Forecaster 2 Reasoning\nMy forecast is **38°F** for Central Park’s official December 24 calendar-day minimum, with a central 80% range of **27–49°F**.\n\n1. **Median: a small upward revision is warranted.** The 32°F date normal is the baseline. The December 13 CPC outlook favors above-normal temperatures for December 21–27, and extended guidance for December 22–26 supports a low in the 30s or low 40s. But the original 37°F was already 5°F above normal. Neither the reported regional warmth nor a Christmas Day high near 46°F translates directly into a December 24 minimum.\n2. **Evidence: the draft should have been more specific.** The extended guidance spans the mid-30s to upper 40s, and the strong El Niño (November Niño-3.4 at +2.3°C) supports the mild outlook. I don’t count El Niño as a separate boost on top of that outlook. The 72°F reading in 2015 was a daily maximum, so it’s not a useful direct analog for the minimum.\n3. **Tails: shift them slightly warmer, but keep the spread.** The mild pattern supports putting a little less weight on lows in the 20s, but a cold front could still bring the day’s lowest reading late in the evening. The creator’s 50°F figure is a soft expectation, not a cap or a percentile target.\n\nThe forecast is for the **MINIMUM** in the full-day CLINYC report, not the preliminary report or a forecast overnight low.\n\nPercentile 10: 27\nPercentile 20: 31\nPercentile 40: 36\nPercentile 60: 40\nPercentile 80: 45\nPercentile 90: 49\n\n**Reviewer critique considered before the final answer:**\n1. **Median may be slightly low.** The draft's 37°F median ignores some of the evidence. The December anomaly is +10–15°F. The CPC 8–14 day outlook favors above-normal temperatures for Dec 21–27. Public extended forecasts bounce between the mid-30s and upper-40s with a Christmas Day high of 46°F, which implies lows in the upper 30s. The very strong El Niño also favors mild Pacific flow. Taking a +4–5°F shift from the 32°F normal, which is the 1991–2020 average and so already understates the recent warming trend, gives about 37–39°F. The draft cites \"mild\" guidance but then barely shifts from climatology. The shift is modest rather than clearly wrong.\n\n2. **The draft never uses ENSO or the specific extended-forecast numbers.** It mentions only the CPC outlook and \"extended public forecasts\" in general terms. It does not use the El Niño strength, the Dec 22–26 temperature range, or the 2015 analog, where Dec 24 set a record high. Nothing in this changes the forecast materially, but the reasoning is thin.\n\n3. **The tails may be slightly too symmetric.** A 10th percentile of 26°F is about 6°F below normal, in a regime that is running about 10°F above normal. At a ~10-day lead there is little skill, so a wide spread is fine. But warm-regime persistence argues for slightly less weight on the 20s and slightly more on the 40s, including the 50°F+ tail. The question creator's soft ceiling of 50°F is also close to the draft's 90th percentile of 48°F, so the upper tail is arguably a bit compressed. These are small calibration issues, not errors.\n\nI found no errors in the resolution criteria, the dates, the units, or the percentile arithmetic. \"About 10 days\" is correct, and the draft correctly notes that the calendar-day minimum can occur at any hour.\n\nDIRECTION: higher\n\n\n## R1: Forecaster 3 Reasoning\nMy updated median forecast is **38°F** for Central Park’s official December 24 calendar-day minimum.\n\n1. **Lead time — correct.** The target is about 10 days away. That warrants some weight on the 32°F normal, but the broad warm outlook still carries useful information.\n2. **Center — partly correct.** I raise the median from 37°F to 38°F. The December 13 CPC outlook and extended local guidance both favor a mild outcome. But neither specifies the December 24 minimum, and the recent warmth and strong El Niño are not independent signals to add on top of the outlook.\n3. **Tails — no change at the 10th and 90th percentiles.** The regional warm tilt alone doesn’t show that 26°F is too low for the 10th percentile. Likewise, the 2015 record high is not evidence for a particular minimum. Lows in the 50s remain possible; 50°F is not a hard cap.\n4. **Calendar day — correct about timing, not skew.** A front can set the minimum as late as 11:59 p.m. EST. That matters because the full-day CLINYC report counts, not an overnight forecast, but it doesn’t establish that a late front is the main route to a cold outcome.\n5. **Recent data — correct with a caveat.** The December 11 minimum was 42°F; December 13’s 41°F was preliminary and could have fallen before midnight. Both support the mild backdrop, not a direct extrapolation.\n\nPercentile 10: 26\nPercentile 20: 31\nPercentile 40: 36\nPercentile 60: 40\nPercentile 80: 44\nPercentile 90: 48\n\n**Reviewer critique considered before the final answer:**\n1. **Time remaining.** The draft says \"about 10 days\" until the target date. Today is Dec 14 and the target is Dec 24, so that is correct. At 10 days, skill is near climatology, so shrinking toward normal is defensible. This is not an error.\n\n2. **Anchoring on the unconditioned normal and ignoring the strong shift signal.** The draft places the median at 37, only 5°F above the 32°F normal, while:\n- The month is running 10–15°F above normal.\n- CPC 8–14 day outlook (valid Dec 21–27) favors above-normal temperatures.\n- A very strong El Niño is in place.\n- Extended public forecasts for Dec 22–26 give mid-30s to upper-40s, with a Christmas Day high near 46°F.\n\nA forecast range of mid-30s to upper-40s implies a daily minimum around 35–42. The draft's median of 37 sits at the low end of that, and its 60th percentile of 39 is lower than the forecast guidance suggests. Day-10 skill is weak, but the CPC tilt and forecast guidance are both warm. The median looks about 1–3°F too cold. The draft's own reasoning (\"upper 30s better estimate\") fits a median of 38–40 better than 37.\n\n3. **Percentile spacing and tails.**\n- The 10th percentile of 26 is a 6°F-below-normal outcome in a strongly warm regime. It looks too low. Cold-front lows in the 20s remain possible, but a 10% chance is a bit heavy given the pattern. Around 28–30 seems more plausible.\n- The upper tail (80th at 44, 90th at 48) is reasonable. Warm El Niño Decembers such as 2015 had minima in the 50s on this date, and the 2015 Dec 24 record high was 72°F, so the min could be in the 50s. The 90th at 48 may be slightly low in a warm regime. The question creator's cap of ~50 is only a \"likely\" bound.\n- Overall the distribution is slightly too wide on the cold side and too tight on the warm side. This is a skew problem, not a width problem.\n\n4. **Fine-print issue the draft only half used.** The draft correctly notes that a late-day front can set the calendar-day minimum. But in a mild pattern, a front  …[truncated]\n\n\n\n# METHOD\n3 independent chains of forecaster (openrouter/openai/gpt-6.2-sol) → critic (openrouter/anthropic/claude-sonnet-5.5) → revision; final = median across chains, then calibration guard-rails.\n\nCalibration applied to the final forecast:\n- No adjustment needed.",
+  "submitted": true,
+  "cost_usd": 0.45617,
+  "seconds": 61.7
+}
