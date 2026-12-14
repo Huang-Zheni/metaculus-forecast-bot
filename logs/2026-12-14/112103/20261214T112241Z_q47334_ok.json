@@ -1,0 +1,250 @@
+{
+  "question_id": 47334,
+  "post_id": 47083,
+  "url": "https://www.metaculus.com/questions/47083",
+  "type": "DiscreteQuestion",
+  "title": "What will be the highest number of outage queues (черги) in Ukrenergo's announced hourly outage schedules for 25 December 2026?",
+  "background": "Since Russia's full-scale invasion, NPC Ukrenergo — Ukraine's transmission system operator — has managed electricity shortfalls by ordering regional distribution operators (oblenergo) to apply hourly outage schedules (графіки погодинних відключень, ГПВ). Consumers in each oblast are grouped into queues (черги); the more queues applied at a given hour, the larger the share of consumers disconnected, and half-queue values (\"0,5 черги\") are used when only part of a queue's consumers are cut. Ukrenergo announces the next day's regime — usually a range such as \"від 0,5 до 3,5 черг\" for \"більшість областей\" (most oblasts) — in a Telegram post on https://t.me/s/Ukrenergo (mirrored on https://www.facebook.com/npcukrenergo), typically in the morning or early afternoon of the preceding day; oblenergos then publish per-hour tables for their own region.\n\nStatus as of 11 December 2026: Russia has sharply escalated strikes on the energy system. The Energy Ministry reported nearly 150 targeted attacks on energy infrastructure and more than 300 damaging incidents in the first week of December, roughly double the previous week (https://kyivindependent.com/russia-launched-150-attacks-on-ukraines-energy-infrastructure-last-week-energy-ministry-says/). Planned hourly outages have run around the clock in most oblasts since late November, with the upper end of Ukrenergo's stated range as follows: 28 Nov — 3; 30 Nov — 3.5; 2 Dec — 3.5; 3 Dec — 3.5; 4 Dec — 3.5; 8 Dec — 3.5; 11 Dec — 3.5; 12 Dec — 3. Emergency (аварійні) outages, which are separate from the ГПВ, have been imposed repeatedly in Dnipropetrovsk, Kharkiv and Zaporizhzhia oblasts. The most recent announcement, covering 12 December 2026, states hourly schedules of \"від 1 до 3 черг\" in most oblasts (https://t.me/Ukrenergo/5737); the previous day's announcement for 11 December stated \"від 0,5 до 3,5 черг\" (https://t.me/Ukrenergo/5731).\n\nThe number of queues applied on a given day depends on available generating capacity (nuclear units online, hydro, imports), the pace of repairs to damaged infrastructure, the severity of new strikes, weather-driven heating demand, and the time of day. 25 December 2026 is a Friday and a public holiday in Ukraine (Christmas), which typically lowers industrial and commercial demand — weekend announcements have tended to sit at the lower end of the recent range (1–3 queues for Saturday 12 December versus 0.5–3.5 on the preceding weekdays).\n\nNote that a given oblast's per-hour table can show more queues than the national range Ukrenergo quotes for \"most oblasts\": Kirovohradoblenergo's forecast for 12 December, for instance, lists 3.5 queues from 10:00 to 20:00 (https://kiroe.com.ua/warning/outage-forecast-december-12-2026). This question resolves strictly on Ukrenergo's own stated figures.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
+  "resolution_criteria": "This question resolves to the upper end of the number of queues (черги) in the hourly outage schedules (графіки погодинних відключень, ГПВ) that Ukrenergo announces for 25 December 2026 (Kyiv time, UTC+2), based on Ukrenergo's own posts on its official Telegram channel https://t.me/s/Ukrenergo published on 23, 24 or 25 December 2026.\n\nUkrenergo normally states the regime as a range, e.g. \"графіки погодинних відключень (від 0,5 до 3,5 черг)\"; in that case the value is the upper end of that range (3.5). Where Ukrenergo states a single value (e.g. \"3 черги\"), that value is used. Where the qualifying posts state different maximum values, the highest stated value is used. If Ukrenergo states that no hourly outage schedules will apply on 25 December 2026, the question resolves to 0.\n\nA post that confirms hourly schedules for 25 December 2026 without stating any numeric queue count does not set the value. If no qualifying post states a numeric queue count for 25 December 2026, the value is the upper end of the most recent numeric figure Ukrenergo stated for any other day in December 2026; if no such figure exists, the question is annulled.\n\nValues are counted in queues on a 0.5-queue grid: \"3,5 черги\" resolves as 3.5, \"3 черги\" as 3.",
+  "fine_print": "Only hourly outage schedules (ГПВ) count. Emergency/аварійні (екстрені) outages and capacity-limitation schedules for industry (графіки обмеження потужності, ГОП) do not count toward the value. The value is taken from Ukrenergo's own stated figures; queue counts derived from individual regional distribution operators' (oblenergo) per-hour tables are not used.",
+  "close_time": "2026-12-14T14:11:33+00:00",
+  "scheduled_resolution_time": "2026-12-25T23:00:00+00:00",
+  "tournaments": [
+    "minibench"
+  ],
+  "run_started_utc": "2026-12-14T11:21:24.717211+00:00",
+  "bounds": {
+    "lower": "-0.25",
+    "upper": "6.25",
+    "open_lower": false,
+    "open_upper": true,
+    "unit": "queues"
+  },
+  "previous_failures": 0,
+  "research_sources": {
+    "Web search": "## Briefing — 14 December 2026\n\n**Resolution source and latest value.** Ukrenergo’s official Telegram channel is the controlling source. Its latest numeric announcement I found, for **14 December** (posted 13 December), gave hourly outage schedules of **1–3.5 queues** in most regions. The preceding announcements gave **1–3 queues** for 12 and 13 December. ([t.me](https://t.me/s/ukrenergo))  \n**No qualifying post for 25 December is available yet:** the resolution window is 23–25 December, so the outcome is **not already determined**. If no qualifying post gives a number, the stated fallback currently points to **3.5**, Ukrenergo’s latest numeric upper bound for another December day.\n\n**Recent news, latest first.**\n- **13 December:** The Kyiv Independent reported outages continuing across Ukraine after attacks on energy infrastructure; it also cited the Energy Ministry’s report of nearly 150 targeted attacks in the previous week. ([kyivindependent.com](https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/))\n- **13 December:** President Zelenskyy warned of Russian attacks on the power grid amid winter conditions. Separately, President Trump said a Russia–Ukraine holiday ceasefire was agreed for 31 December–2 January and 6–8 January; AP reported that a pause on 24–26 December was only **under consideration**, not agreed. ([apnews.com](https://apnews.com/article/russia-ukraine-putin-trump-zelenskyy-g20-545cf38e4968ca9689ce69ba973835df))\n- **Before resolution:** Ukrenergo’s day-ahead announcements are typically the key event to watch; posts for 25 December would fall on **23, 24 or 25 December** under the stated criteria.\n\n**Base rates and outlook.** The recent official upper bounds have mostly been **3–3.5 queues**: the channel records 3.5 for 8–11 December, 3 for 12–13 December, and 3.5 for 14 December. That is a short, high-stress-period sample—not a reliable holiday-specific frequency. ([t.me](https://t.me/s/ukrenergo))  \nThe IEA’s 2026–27 winter assessment says shortages remain likely and their depth depends on attacks and weather; it notes that mild temperatures could permit adequate generation and imports, but with little operational margin. ([iea.org](https://www.iea.org/reports/ukraine-s-energy-security-2026/key-findings?utm_source=openai))\n\n**Holiday-demand caveat.** 25 December falls on a Friday and is Christmas, but martial law suspends the usual mandatory non-working-day treatment. Lower holiday demand therefore should not be assumed. ([unn.ua](https://unn.ua/en/news/new-reservation-rules-payments-taxes-and-tariffs-what-will-change-for-ukrainians-in-december-2026?utm_source=openai))\n\n**Markets / expert expectations.** I found no prediction-market or expert estimate specifically for Ukrenergo’s announced queue count on 25 December.\n\n**Sources:**\n- [1](https://t.me/s/ukrenergo)\n- [2](https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/)\n- [3](https://apnews.com/article/russia-ukraine-putin-trump-zelenskyy-g20-545cf38e4968ca9689ce69ba973835df)\n- [4](https://www.iea.org/reports/ukraine-s-energy-security-2026/key-findings?utm_source=openai)\n- [5](https://unn.ua/en/news/new-reservation-rules-payments-taxes-and-tariffs-what-will-change-for-ukrainians-in-december-2026?utm_source=openai)"
+  },
+  "chains": [
+    {
+      "mode": "debate",
+      "draft": "**My best single forecast is 3.5 queues.** I put about half the probability on 3 or 3.5 queues, with an 80% forecast interval of 2 to 4.5 queues.\n\n- **Time remaining:** There are 11 days until Christmas and roughly 10 until the usual day-ahead announcement. That leaves time for repairs, new damage, or a change in temperatures.\n- **If nothing changes:** The latest reported upper bound is 3.5 queues. Recent announcements have mostly been at 3 or 3.5, so either would fit current conditions. Christmas could reduce demand, but under martial law I would not assume it behaves like a weekend.\n- **If the current trend continues:** The recent figures show persistent strain, not a steady rise in queue counts. Continued strikes could push the maximum to 4 or higher, especially because a higher qualifying update on 25 December would override a lower day-ahead figure.\n- **Expert and market expectations:** The supplied research found no forecast specific to this date. The IEA’s winter assessment supports continued shortage risk but does not distinguish between adjacent half-queue outcomes.\n- **Surprising low:** Mild weather, repairs, and restored generation could bring the maximum to 2 queues or below. A Christmas ceasefire is not my baseline, and even a pause would not immediately restore damaged capacity.\n- **Surprising high:** A major new loss of generation or transmission capacity, especially during a cold spell, could push the announced maximum to 4.5–5 queues or higher. Emergency outages and higher regional figures do not count on their own.\n\nPercentile 10: 2\nPercentile 20: 2.5\nPercentile 40: 3\nPercentile 60: 3.5\nPercentile 80: 4\nPercentile 90: 4.5",
+      "critique": "Problems found, most important first:\n\n1. **Quantization and grid mismatch.** The outcome sits on a 0.5 grid and, historically, almost always at 3 or 3.5. The draft's percentiles (2.5, 3, 3.5, 4, 4.5) treat it as continuous. P40 = 3 and P60 = 3.5 are fine as quantiles, but the mass is probably more concentrated than P20 = 2.5 and P80 = 4 imply. Because values above 3.5 are rare, P80 = 4 and P90 = 4.5 look too high unless the draft has real evidence for a likelier escalation. The upper tail is arguably overweighted. In the research, the maximum so far in this episode is 3.5, and the draft itself says there is no steady rise.\n\n2. **Holiday effect and ceasefire downplayed.** The research shows weekend announcements fell to 1–3 (12 and 13 December both at 3), and the question background flags the holiday as lowering demand. The draft discounts this using a unn.ua claim that martial law suspends non-working-day treatment. That claim is about labor rules and does not mean demand is unchanged. Christmas is also a day when a pause in strikes is under consideration (AP, 24–26 December). The draft dismisses this as \"not baseline\" without giving a probability. A holiday is a modest pull toward 3 rather than 3.5, and the draft's median of 3–3.5 does not reflect that clearly.\n\n3. **Max-of-posts rule inflates the upper end.** The draft mentions the rule that the highest value across posts from 23–25 December counts. Up to three posts can qualify, and any one of them reaching 3.5 sets the outcome. Since the 14 December announcement reached 3.5 and the range fluctuates between 3 and 3.5, this favors 3.5 over 3 if conditions stay stressed. The draft notes the rule but does not use it to sharpen the central estimate. The mode should arguably be 3.5 conditional on continued stress.\n\n4. **Left tail may be too thin, or not too thin.** P10 = 2 is reasonable given repairs, mild weather and the 11 December range, but a no-outage case (0) has a small probability that the draft ignores. This is minor. The other possibility is that the draft's low end (2–2.5) is too heavy for a period of \"around the clock\" outages in most oblasts.\n\n5. **Minor factual point.** The draft says \"roughly 10 days until the usual announcement.\" That is fine. The statement that the \"latest reported upper bound is 3.5\" is correct (14 December). The draft does not mention the stale data: the research reflects only the 13–14 December posts, and 11 days is long enough for the regime to change completely, which supports keeping the interval wide.\n\nDIRECTION: narrower",
+      "final_text": "**My forecast is 3.5 queues**, with about 59% probability on 3 or 3.5 combined.\n\n1. **Grid and upper tail — partly agree.** The draft’s percentiles were already on the half-queue grid; they did not imply a continuous forecast. The recent cluster at 3–3.5 warrants more mass there, but a short run with no reading above 3.5 does not rule out a jump after fresh damage or a cold spell. I concentrate more probability at the center without changing the six required, distinct grid quantiles.\n2. **Christmas — partly agree.** Martial-law labor rules do not tell us how much electricity businesses will use. The two recent weekend readings of 3 support a modest shift toward 3, not an assumption that Christmas behaves like a weekend. A pause in strikes was only under consideration and would not immediately restore damaged capacity.\n3. **Highest qualifying post — agree.** A higher same-day update counts even if the initial announcement is lower. That helps make 3.5 the mode under continued strain. The window spans three dates, not necessarily just three posts; emergency outages and regional tables do not count.\n4. **Low tail — small update.** I allow roughly 1% for an explicit no-schedule announcement. Persistent shortages make zero unlikely; milder weather and repairs make 2 more plausible.\n5. **Timing — agree on the uncertainty.** The latest reported upper bound was 3.5 for 14 December, but 11 days leave room for meaningful change. If the fallback is needed, it uses the latest eligible December figure at resolution, not necessarily today’s 3.5.\n\nPercentile 10: 2\nPercentile 20: 2.5\nPercentile 40: 3\nPercentile 60: 3.5\nPercentile 80: 4\nPercentile 90: 4.5",
+      "parsed": [
+        [
+          0.1,
+          2.0
+        ],
+        [
+          0.2,
+          2.5
+        ],
+        [
+          0.4,
+          3.0
+        ],
+        [
+          0.6,
+          3.5
+        ],
+        [
+          0.8,
+          4.0
+        ],
+        [
+          0.9,
+          4.5
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "My central forecast is **3–3.5 queues**, with **3.5** the most likely single outcome.\n\n- **Time remaining:** There are 11 days until 25 December. That is enough time for repairs, weather changes, or further damage to move the announced maximum outside its recent range.\n- **If nothing changes:** The latest reported upper bound is 3.5 queues. That is also the current fallback if there is no qualifying numeric announcement, though a newer December figure could replace it.\n- **If the recent pattern continues:** Most announcements have topped out at 3–3.5 queues, with no clear upward trend in the announced figures. Christmas could soften demand, but normal holiday closures are not guaranteed under martial law. The rule taking the highest figure across qualifying posts adds some upside risk if Ukrenergo revises its schedule.\n- **Expert and market expectations:** There is no queue-specific forecast in the supplied research. The IEA outlook supports continued winter shortages but does not pin down their severity on Christmas Day.\n- **Surprising low:** Mild weather, successful repairs, and lower demand could bring the maximum below 2 queues. No scheduled outages would be a more extreme departure from recent conditions.\n- **Surprising high:** Further damage or a cold spell could push the announced maximum to 4.5 queues or higher. Emergency outages and higher figures in regional tables do not count.\n\nPercentile 10: 2.0\nPercentile 20: 2.5\nPercentile 40: 3.0\nPercentile 60: 3.5\nPercentile 80: 4.0\nPercentile 90: 4.5",
+      "critique": "1. **The upper tail is too heavy.**\n   - The draft puts P(≥4.0) at about 20% and P(≥4.5) at about 10%.\n   - Ukrenergo's announced upper bound has never exceeded 3.5 in any figure in the research. That includes the week when strikes doubled and outages ran around the clock.\n   - Reaching 4.0 would take a clear escalation beyond the current worst stretch, and the draft names no concrete driver for it.\n   - \"Further damage or a cold spell\" is generic. It does not justify a 20% chance of exceeding the recent ceiling. The highest-of-posts rule adds only a little upside, since a revision usually moves in 0.5 steps within the 3–3.5 band.\n\n2. **The weekend and holiday signal is underweighted.**\n   - Saturday 12 and Sunday 13 December were both capped at 3, against 3.5 on weekdays. Only 14 December went back to 3.5.\n   - The draft dismisses Christmas because martial law suspends non-working days. It still leaves 3.0 only at the 40th percentile, which is not much different from its own central range.\n   - The AP-reported consideration of a 24–26 December pause in strikes is not mentioned at all, and the draft does not account for it as a downside factor.\n\n3. **The distribution is poorly shaped for a discrete 0.5-grid outcome.**\n   - The outcome is effectively concentrated on 3.0 and 3.5, with a thin tail on both sides.\n   - The draft spreads mass across 2.0 to 4.5 almost evenly, which looks like a continuous guess.\n   - A 2.0–2.5 lower end is plausible only through repairs, mild weather or a ceasefire. A true 0 is a separate low-probability branch.\n   - Compared with the evidence, the upside is overstated and the downside is not clearly articulated.\n\n4. **The status quo is not anchored explicitly.**\n   - The last 7 or more announcements were all 3 or 3.5, with 3.5 on about 6 of 9 listed days.\n   - Eleven days is long, but the draft's fallback reasoning (3.5 as the \"latest figure\") is mostly irrelevant. The fallback only applies if no post for 25 December gives a number, which is very unlikely. The real driver is the 23–25 December announcements.\n\nDIRECTION: narrower (trim the 4.0–4.5 upper tail and concentrate mass on 3–3.5, keeping a modest low tail)",
+      "final_text": "**3.5 queues remains my most likely single outcome, with 3 close behind.** I’ve narrowed the forecast around those two values.\n\n1. **Upper tail — trim it.** None of the cited announcements exceeded 3.5, even during the recent surge in strikes. That’s evidence against a large upper tail, not a hard ceiling. The rule taking the highest qualifying figure matters only if Ukrenergo actually posts a higher number; the research doesn’t establish how often revisions do that. The draft’s percentiles also didn’t imply exact tail probabilities on a discrete grid.\n2. **Holiday and weekend — give them modest weight.** Both 12 and 13 December topped out at 3 before the 14 December return to 3.5. That supports a modest tilt toward 3, but two weekend days are weak evidence for Christmas demand under martial law. The reported 24–26 December pause was only under consideration; even if agreed, it wouldn’t undo existing damage.\n3. **Distribution — concentrate it on 3 and 3.5.** Repairs, milder weather, or weaker demand could bring the maximum to 2.5 or below. Zero is a separate, unlikely outcome requiring an announcement that no hourly schedules apply. The 60th percentile is interpolated to keep the requested entries strictly increasing; 3.25 is not a possible resolution.\n4. **Anchor — use recent announcements, not the fallback.** The recent official figures cluster at 3–3.5. The forecast is for Ukrenergo’s qualifying 23–25 December posts; the fallback matters only if no numeric figure is posted and there’s no explicit no-schedule announcement. Regional tables and emergency outages don’t count.\n\nPercentile 10: 2.0\nPercentile 20: 2.5\nPercentile 40: 3.0\nPercentile 60: 3.25\nPercentile 80: 3.5\nPercentile 90: 4.0",
+      "parsed": [
+        [
+          0.1,
+          2.0
+        ],
+        [
+          0.2,
+          2.5
+        ],
+        [
+          0.4,
+          3.0
+        ],
+        [
+          0.6,
+          3.25
+        ],
+        [
+          0.8,
+          3.5
+        ],
+        [
+          0.9,
+          4.0
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "**3.5 queues is my most likely outcome**, with 3.0 the next most likely. The latest reported upper bound is 3.5, and recent announcements have clustered at 3–3.5 without a clear trend. If conditions remain broadly unchanged over the 11 days to Christmas, I expect that range to hold. Christmas may reduce demand, but it is not a guaranteed day off under martial law.\n\nA surprisingly low result of 2 queues or fewer could follow mild weather, successful repairs, and a lull in strikes. A new wave of grid damage or a cold snap could push the announced maximum to 4.5 queues or more. The rule taking the highest figure across qualifying posts adds some upside risk if Ukrenergo revises the schedule. Emergency cuts and regional schedules do not count. If no Christmas post gives a number, the fallback uses the latest eligible December figure, so today’s 3.5 is not locked in.\n\nI found no direct market or expert forecast for this queue count in the supplied research. The percentiles below interpolate between half-queue outcomes; the resolved value itself will be on the half-queue grid.\n\nPercentile 10: 2.25\nPercentile 20: 2.67\nPercentile 40: 3.13\nPercentile 60: 3.48\nPercentile 80: 3.87\nPercentile 90: 4.25",
+      "critique": "1. **The upper tail looks too heavy.** The 80th percentile of 3.87 and the 90th of 4.25 imply roughly a 20–25% chance of 4 or more queues. In the research, the upper bound has never gone above 3.5 in this whole escalation (3–3.5 from 28 Nov to 14 Dec), even in the week with double the usual attack intensity. Reaching 4 or more needs a regime jump beyond anything observed. The max-across-posts rule adds a little upside, but not enough to justify this tail without a stated trigger.\n\n2. **The holiday and weekend pattern is waved away.** The question background notes that weekend and holiday announcements sat at the low end: 1–3 on 12 and 13 December versus 3.5 on weekdays. The research itself shows 3 for Saturday and Sunday and 3.5 for Monday. The draft dismisses this by citing martial law, but that only affects the legal day-off status. Actual load on 25 December is likely still reduced, and this is the main systematic reason 3.0 might beat 3.5. Calling 3.5 \"most likely\" with 3.0 second, while ignoring this signal, is poorly justified. It is also inconsistent with a median of about 3.3 and a 60th percentile of 3.48.\n\n3. **The ceasefire news is ignored.** The research reports that a Christmas-period pause on 24–26 December is \"under consideration\", and that Trump announced other holiday ceasefires. The draft mentions neither. Fewer new strikes around 23–25 December would push toward lower values, which is a further reason to temper the upside. The draft's lower tail (10th percentile 2.25) also does not allow for the 0 outcome (no schedules announced). That outcome is unlikely but not negligible after a lull.\n\n4. **The fallback and multiple-post mechanics are treated loosely.** The draft says \"today's 3.5 is not locked in\", which is true. But the fallback only matters if no post for 25 December gives a number, which is very unlikely because Ukrenergo posts daily. The draft gives this more weight than it deserves. It underuses the more relevant point that three posts (23, 24 and 25 December) are eligible and the highest figure wins. That favors 3.5 over 3.0 whenever the regime fluctuates, which cuts against the draft's median of about 3.3.\n\n5. **Minor: the percentiles imply a smooth distribution over a discrete outcome.** The value will be 3.0 or 3.5 with perhaps 70–80% combined probability. Interpolated values like 3.13 and 3.48 are fine for scoring, but they blur the real tradeoff: how much mass sits at 3.0 versus 3.5.\n\nDIRECTION: lower",
+      "final_text": "**My revised forecast is 3.0 queues, narrowly ahead of 3.5.**\n\n1. **Upper tail — trim it.** None of the cited announcements exceeded 3.5, even during intensified strikes. Further major grid damage or a cold snap could push the maximum to 4 or higher, but I now put that chance at about 12%.\n2. **Holiday demand — give it some weight.** The 3.0 readings on 12–13 December versus 3.5 on Monday are a small but relevant signal. Martial law removes the guaranteed day off, not the possibility of lower actual demand. That tips my mode to 3.0. A median below 3.5 did not, by itself, contradict the original mode.\n3. **Ceasefire — include it, but discount it.** The 24–26 December pause was only under consideration; the reported agreements covered other dates. A lull would help, but would not undo existing damage. I give an explicit no-schedules announcement a small, nonzero chance; the 10th percentile does not rule it out.\n4. **Resolution mechanics — the maximum matters more than the fallback.** Any qualifying higher figure wins, even if a later update lowers it. The three eligible dates do not guarantee three posts. The fallback is unlikely, and the current 3.5 is not locked in. Regional tables and emergency cuts do not count.\n5. **Discrete outcomes — show the mass.** I assign about 35% to 3.0 and 32% to 3.5. The percentiles below interpolate across half-queue bins; the resolved value will be on the grid.\n\nPercentile 10: 2.17\nPercentile 20: 2.70\nPercentile 40: 3.02\nPercentile 60: 3.31\nPercentile 80: 3.63\nPercentile 90: 3.88",
+      "parsed": [
+        [
+          0.1,
+          2.17
+        ],
+        [
+          0.2,
+          2.7
+        ],
+        [
+          0.4,
+          3.02
+        ],
+        [
+          0.6,
+          3.31
+        ],
+        [
+          0.8,
+          3.63
+        ],
+        [
+          0.9,
+          3.88
+        ]
+      ]
+    }
+  ],
+  "calibration_notes": [],
+  "aggregation": {
+    "declared_percentiles": [
+      [
+        0.0,
+        -0.25
+      ],
+      [
+        0.0227470085,
+        0.25
+      ],
+      [
+        0.0454940171,
+        0.75
+      ],
+      [
+        0.0682410256,
+        1.25
+      ],
+      [
+        0.0909880342,
+        1.75
+      ],
+      [
+        0.1521961538,
+        2.25
+      ],
+      [
+        0.3013153846,
+        2.75
+      ],
+      [
+        0.5578604775,
+        3.25
+      ],
+      [
+        0.8448258462,
+        3.75
+      ],
+      [
+        0.9025175214,
+        4.25
+      ],
+      [
+        0.914275641,
+        4.75
+      ],
+      [
+        0.9260337607,
+        5.25
+      ],
+      [
+        0.9377918803,
+        5.75
+      ],
+      [
+        0.94955,
+        6.25
+      ]
+    ]
+  },
+  "final_prediction": {
+    "declared_percentiles": [
+      [
+        0.0,
+        -0.25
+      ],
+      [
+        0.0227470085,
+        0.25
+      ],
+      [
+        0.0454940171,
+        0.75
+      ],
+      [
+        0.0682410256,
+        1.25
+      ],
+      [
+        0.0909880342,
+        1.75
+      ],
+      [
+        0.1521961538,
+        2.25
+      ],
+      [
+        0.3013153846,
+        2.75
+      ],
+      [
+        0.5578604775,
+        3.25
+      ],
+      [
+        0.8448258462,
+        3.75
+      ],
+      [
+        0.9025175214,
+        4.25
+      ],
+      [
+        0.914275641,
+        4.75
+      ],
+      [
+        0.9260337607,
+        5.25
+      ],
+      [
+        0.9377918803,
+        5.75
+      ],
+      [
+        0.94955,
+        6.25
+      ]
+    ]
+  },
+  "comment": "\n# SUMMARY\n*Question*: What will be the highest number of outage queues (черги) in Ukrenergo's announced hourly outage schedules for 25 December 2026?\n*Final Prediction*: Probability distribution:\n- 10.00% chance of value below 1.823617\n- 20.00% chance of value below 2.410287\n- 40.00% chance of value below 2.942334\n- 60.00% chance of value below 3.323423\n- 80.00% chance of value below 3.671897\n- 90.00% chance of value below 4.228181\n\n*Total Cost*: $0.4866 (estimated)\n*Time Spent*: 1.13 minutes\n*LLMs*: `{'default': {'original_model': 'openrouter/openai/gpt-6.2-sol', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/openai/gpt-6.2-sol', 'temperature': 0.3, 'timeout': 180}, 'critic': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.3, 'timeout': 180}, 'parser': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 6, 'max_tokens': 4000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.0, 'timeout': 90}, 'summarizer': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 2, 'max_tokens': 2000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.0, 'timeout': 60}, 'researcher': {'original_model': 'openrouter/openai/gpt-6-luna', 'allowed_tries': 6, 'max_tokens': 8000, 'extra_body': {'plugins': [{'id': 'web', 'engine': 'native'}], 'web_search_options': {'search_context_size': 'high'}}, 'model': 'openrouter/openai/gpt-6-luna', 'temperature': 0.3, 'timeout': 180}}`\n*Bot Name*: DebateBot\n\n\n## Report 1 Summary\n### Forecasts\n*Forecaster 1*: Probability distribution:\n- 10.00% chance of value below 2.17\n- 20.00% chance of value below 2.7\n- 40.00% chance of value below 3.02\n- 60.00% chance of value below 3.31\n- 80.00% chance of value below 3.63\n- 90.00% chance of value below 3.88\n\n*Forecaster 2*: Probability distribution:\n- 10.00% chance of value below 2.0\n- 20.00% chance of value below 2.5\n- 40.00% chance of value below 3.0\n- 60.00% chance of value below 3.5\n- 80.00% chance of value below 4.0\n- 90.00% chance of value below 4.5\n\n*Forecaster 3*: Probability distribution:\n- 10.00% chance of value below 2.0\n- 20.00% chance of value below 2.5\n- 40.00% chance of value below 3.0\n- 60.00% chance of value below 3.25\n- 80.00% chance of value below 3.5\n- 90.00% chance of value below 4.0\n\n\n\n### Research Summary\nSummarize research was disabled for this run\n\n\n# RESEARCH\n## Report 1 Research\n### Web search\n### Briefing — 14 December 2026\n\n**Resolution source and latest value.** Ukrenergo’s official Telegram channel is the controlling source. Its latest numeric announcement I found, for **14 December** (posted 13 December), gave hourly outage schedules of **1–3.5 queues** in most regions. The preceding announcements gave **1–3 queues** for 12 and 13 December. ([t.me](https://t.me/s/ukrenergo))  \n**No qualifying post for 25 December is available yet:** the resolution window is 23–25 December, so the outcome is **not already determined**. If no qualifying post gives a number, the stated fallback currently points to **3.5**, Ukrenergo’s latest numeric upper bound for another December day.\n\n**Recent news, latest first.**\n- **13 December:** The Kyiv Independent reported outages continuing across Ukraine after attacks on energy infrastructure; it also cited the Energy Ministry’s report of nearly 150 targeted attacks in the previous week. ([kyivindependent.com](https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/))\n- **13 December:** President Zelenskyy warned of Russian attacks on the power grid amid winter conditions. Separately, President Trump said a Russia–Ukraine holiday ceasefire was agreed for 31 December–2 January and 6–8 January; AP reported that a pause on 24–26 December was only **under consideration**, not agreed. ([apnews.com](https://apnews.com/article/russia-ukraine-putin-trump-zelenskyy-g20-545cf38e4968ca9689ce69ba973835df))\n- **Before resolution:** Ukrenergo’s day-ahead announcements are typically the key event to watch; posts for 25 December would fall on **23, 24 or 25 December** under the stated criteria.\n\n**Base rates and outlook.** The recent official upper bounds have mostly been **3–3.5 queues**: the channel records 3.5 for 8–11 December, 3 for 12–13 December, and 3.5 for 14 December. That is a short, high-stress-period sample—not a reliable holiday-specific frequency. ([t.me](https://t.me/s/ukrenergo))  \nThe IEA’s 2026–27 winter assessment says shortages remain likely and their depth depends on attacks and weather; it notes that mild temperatures could permit adequate generation and imports, but with little operational margin. ([iea.org](https://www.iea.org/reports/ukraine-s-energy-security-2026/key-findings?utm_source=openai))\n\n**Holiday-demand caveat.** 25 December falls on a Friday and is Christmas, but martial law suspends the usual mandatory non-working-day treatment. Lower holiday demand therefore should not be assumed. ([unn.ua](https://unn.ua/en/news/new-reservation-rules-payments-taxes-and-tariffs-what-will-change-for-ukrainians-in-december-2026?utm_source=openai))\n\n**Markets / expert expectations.** I found no prediction-market or expert estimate specifically for Ukrenergo’s announced queue count on 25 December.\n\n**Sources:**\n- [1](https://t.me/s/ukrenergo)\n- [2](https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/)\n- [3](https://apnews.com/article/russia-ukraine-putin-trump-zelenskyy-g20-545cf38e4968ca9689ce69ba973835df)\n- [4](https://www.iea.org/reports/ukraine-s-energy-security-2026/key-findings?utm_source=openai)\n- [5](https://unn.ua/en/news/new-reservation-rules-payments-taxes-and-tariffs-what-will-change-for-ukrainians-in-december-2026?utm_source=openai)\n\n# FORECASTS\n\n## R1: Forecaster 1 Reasoning\n**My revised forecast is 3.0 queues, narrowly ahead of 3.5.**\n\n1. **Upper tail — trim it.** None of the cited announcements exceeded 3.5, even during intensified strikes. Further major grid damage or a cold snap could push the maximum to 4 or higher, but I now put that chance at about 12%.\n2. **Holiday demand — give it some weight.** The 3.0 readings on 12–13 December versus 3.5 on Monday are a small but relevant signal. Martial law removes the guaranteed day off, not the possibility of lower actual demand. That tips my mode to 3.0. A median below 3.5 did not, by itself, contradict the original mode.\n3. **Ceasefire — include it, but discount it.** The 24–26 December pause was only under consideration; the reported agreements covered other dates. A lull would help, but would not undo existing damage. I give an explicit no-schedules announcement a small, nonzero chance; the 10th percentile does not rule it out.\n4. **Resolution mechanics — the maximum matters more than the fallback.** Any qualifying higher figure wins, even if a later update lowers it. The three eligible dates do not guarantee three posts. The fallback is unlikely, and the current 3.5 is not locked in. Regional tables and emergency cuts do not count.\n5. **Discrete outcomes — show the mass.** I assign about 35% to 3.0 and 32% to 3.5. The percentiles below interpolate across half-queue bins; the resolved value will be on the grid.\n\nPercentile 10: 2.17\nPercentile 20: 2.70\nPercentile 40: 3.02\nPercentile 60: 3.31\nPercentile 80: 3.63\nPercentile 90: 3.88\n\n**Reviewer critique considered before the final answer:**\n1. **The upper tail looks too heavy.** The 80th percentile of 3.87 and the 90th of 4.25 imply roughly a 20–25% chance of 4 or more queues. In the research, the upper bound has never gone above 3.5 in this whole escalation (3–3.5 from 28 Nov to 14 Dec), even in the week with double the usual attack intensity. Reaching 4 or more needs a regime jump beyond anything observed. The max-across-posts rule adds a little upside, but not enough to justify this tail without a stated trigger.\n\n2. **The holiday and weekend pattern is waved away.** The question background notes that weekend and holiday announcements sat at the low end: 1–3 on 12 and 13 December versus 3.5 on weekdays. The research itself shows 3 for Saturday and Sunday and 3.5 for Monday. The draft dismisses this by citing martial law, but that only affects the legal day-off status. Actual load on 25 December is likely still reduced, and this is the main systematic reason 3.0 might beat 3.5. Calling 3.5 \"most likely\" with 3.0 second, while ignoring this signal, is poorly justified. It is also inconsistent with a median of about 3.3 and a 60th percentile of 3.48.\n\n3. **The ceasefire news is ignored.** The research reports that a Christmas-period pause on 24–26 December is \"under consideration\", and that Trump announced other holiday ceasefires. The draft mentions neither. Fewer new strikes around 23–25 December would push toward lower values, which is a further reason to temper the upside. The draft's lower tail (10th percentile 2.25) also does not allow for the 0 outcome (no schedules announced). That outcome is unlikely but not negligible after a lull.\n\n4. **The fallback and multiple-post mechanics are treated loosely.** The draft says \"today's 3.5 is not locked in\", which is true. But the fallback only matters if no post for 25 December gives a number, which is very unlikely because Ukrenergo posts daily. The draft gives this more weight than it deserves. It underuses the more relevant point that three posts (23 …[truncated]\n\n\n## R1: Forecaster 2 Reasoning\n**My forecast is 3.5 queues**, with about 59% probability on 3 or 3.5 combined.\n\n1. **Grid and upper tail — partly agree.** The draft’s percentiles were already on the half-queue grid; they did not imply a continuous forecast. The recent cluster at 3–3.5 warrants more mass there, but a short run with no reading above 3.5 does not rule out a jump after fresh damage or a cold spell. I concentrate more probability at the center without changing the six required, distinct grid quantiles.\n2. **Christmas — partly agree.** Martial-law labor rules do not tell us how much electricity businesses will use. The two recent weekend readings of 3 support a modest shift toward 3, not an assumption that Christmas behaves like a weekend. A pause in strikes was only under consideration and would not immediately restore damaged capacity.\n3. **Highest qualifying post — agree.** A higher same-day update counts even if the initial announcement is lower. That helps make 3.5 the mode under continued strain. The window spans three dates, not necessarily just three posts; emergency outages and regional tables do not count.\n4. **Low tail — small update.** I allow roughly 1% for an explicit no-schedule announcement. Persistent shortages make zero unlikely; milder weather and repairs make 2 more plausible.\n5. **Timing — agree on the uncertainty.** The latest reported upper bound was 3.5 for 14 December, but 11 days leave room for meaningful change. If the fallback is needed, it uses the latest eligible December figure at resolution, not necessarily today’s 3.5.\n\nPercentile 10: 2\nPercentile 20: 2.5\nPercentile 40: 3\nPercentile 60: 3.5\nPercentile 80: 4\nPercentile 90: 4.5\n\n**Reviewer critique considered before the final answer:**\nProblems found, most important first:\n\n1. **Quantization and grid mismatch.** The outcome sits on a 0.5 grid and, historically, almost always at 3 or 3.5. The draft's percentiles (2.5, 3, 3.5, 4, 4.5) treat it as continuous. P40 = 3 and P60 = 3.5 are fine as quantiles, but the mass is probably more concentrated than P20 = 2.5 and P80 = 4 imply. Because values above 3.5 are rare, P80 = 4 and P90 = 4.5 look too high unless the draft has real evidence for a likelier escalation. The upper tail is arguably overweighted. In the research, the maximum so far in this episode is 3.5, and the draft itself says there is no steady rise.\n\n2. **Holiday effect and ceasefire downplayed.** The research shows weekend announcements fell to 1–3 (12 and 13 December both at 3), and the question background flags the holiday as lowering demand. The draft discounts this using a unn.ua claim that martial law suspends non-working-day treatment. That claim is about labor rules and does not mean demand is unchanged. Christmas is also a day when a pause in strikes is under consideration (AP, 24–26 December). The draft dismisses this as \"not baseline\" without giving a probability. A holiday is a modest pull toward 3 rather than 3.5, and the draft's median of 3–3.5 does not reflect that clearly.\n\n3. **Max-of-posts rule inflates the upper end.** The draft mentions the rule that the highest value across posts from 23–25 December counts. Up to three posts can qualify, and any one of them reaching 3.5 sets the outcome. Since the 14 December announcement reached 3.5 and the range fluctuates between 3 and 3.5, this favors 3.5 over 3 if conditions stay stressed. The draft notes the rule but does not use it to sharpen the central estimate. The mode should arguably be 3.5 conditional on continued stress.\n\n4. **Left tail may be too thin, or not too thin.** P10 = 2 is reasonable given repairs, mild weather and the 11 December range, but a no-outage case (0) has a small probability that the draft ignores. This …[truncated]\n\n\n## R1: Forecaster 3 Reasoning\n**3.5 queues remains my most likely single outcome, with 3 close behind.** I’ve narrowed the forecast around those two values.\n\n1. **Upper tail — trim it.** None of the cited announcements exceeded 3.5, even during the recent surge in strikes. That’s evidence against a large upper tail, not a hard ceiling. The rule taking the highest qualifying figure matters only if Ukrenergo actually posts a higher number; the research doesn’t establish how often revisions do that. The draft’s percentiles also didn’t imply exact tail probabilities on a discrete grid.\n2. **Holiday and weekend — give them modest weight.** Both 12 and 13 December topped out at 3 before the 14 December return to 3.5. That supports a modest tilt toward 3, but two weekend days are weak evidence for Christmas demand under martial law. The reported 24–26 December pause was only under consideration; even if agreed, it wouldn’t undo existing damage.\n3. **Distribution — concentrate it on 3 and 3.5.** Repairs, milder weather, or weaker demand could bring the maximum to 2.5 or below. Zero is a separate, unlikely outcome requiring an announcement that no hourly schedules apply. The 60th percentile is interpolated to keep the requested entries strictly increasing; 3.25 is not a possible resolution.\n4. **Anchor — use recent announcements, not the fallback.** The recent official figures cluster at 3–3.5. The forecast is for Ukrenergo’s qualifying 23–25 December posts; the fallback matters only if no numeric figure is posted and there’s no explicit no-schedule announcement. Regional tables and emergency outages don’t count.\n\nPercentile 10: 2.0\nPercentile 20: 2.5\nPercentile 40: 3.0\nPercentile 60: 3.25\nPercentile 80: 3.5\nPercentile 90: 4.0\n\n**Reviewer critique considered before the final answer:**\n1. **The upper tail is too heavy.**\n- The draft puts P(≥4.0) at about 20% and P(≥4.5) at about 10%.\n- Ukrenergo's announced upper bound has never exceeded 3.5 in any figure in the research. That includes the week when strikes doubled and outages ran around the clock.\n- Reaching 4.0 would take a clear escalation beyond the current worst stretch, and the draft names no concrete driver for it.\n- \"Further damage or a cold spell\" is generic. It does not justify a 20% chance of exceeding the recent ceiling. The highest-of-posts rule adds only a little upside, since a revision usually moves in 0.5 steps within the 3–3.5 band.\n\n2. **The weekend and holiday signal is underweighted.**\n- Saturday 12 and Sunday 13 December were both capped at 3, against 3.5 on weekdays. Only 14 December went back to 3.5.\n- The draft dismisses Christmas because martial law suspends non-working days. It still leaves 3.0 only at the 40th percentile, which is not much different from its own central range.\n- The AP-reported consideration of a 24–26 December pause in strikes is not mentioned at all, and the draft does not account for it as a downside factor.\n\n3. **The distribution is poorly shaped for a discrete 0.5-grid outcome.**\n- The outcome is effectively concentrated on 3.0 and 3.5, with a thin tail on both sides.\n- The draft spreads mass across 2.0 to 4.5 almost evenly, which looks like a continuous guess.\n- A 2.0–2.5 lower end is plausible only through repairs, mild weather or a ceasefire. A true 0 is a separate low-probability branch.\n- Compared with the evidence, the upside is overstated and the downside is not clearly articulated.\n\n4. **The status quo is not anchored explicitly.**\n- The last 7 or more announcements were all 3 or 3.5, with 3.5 on about 6 of 9 listed days.\n- Eleven days is long, but the draft's fallback reasoning (3.5 as the \"latest figure\") is mostly irrelevant. The fallback only applies if no post for 25 December gives a number, which …[truncated]\n\n\n\n# METHOD\n3 independent chains of forecaster (openrouter/openai/gpt-6.2-sol) → critic (openrouter/anthropic/claude-sonnet-5.5) → revision; final = median across chains, then calibration guard-rails.\n\nCalibration applied to the final forecast:\n- No adjustment needed.",
+  "submitted": true,
+  "cost_usd": 0.48662,
+  "seconds": 76.4
+}
