@@ -1,0 +1,234 @@
+{
+  "question_id": 47202,
+  "post_id": 46948,
+  "url": "https://www.metaculus.com/questions/46948",
+  "type": "DiscreteQuestion",
+  "title": "How many days will Colorado City experience rain during the last 10 days of 2026?",
+  "background": "Weather Channel: [Colorado City Daily Forecast](https://weather.com/us/arizona/colorado-city/postcode/86021/tenday)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"6ed076ad350d37dc\", \"sheet_id\": \"176\"}}`",
+  "resolution_criteria": "This question will resolve as the number of days between 22-31 December 2026 (inclusive) which experience any precipitation as recorded by [National Weather Service's Colorado City weather station](https://mesonet.agron.iastate.edu/sites/hist.phtml?station=AZC&network=AZ_ASOS&year=2026&month=12).",
+  "fine_print": "For purposes of this question, days with a recording of 0.00 inches, Trace, and M (missing) will all be considered to have had no precipitation.",
+  "close_time": "2026-12-14T15:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-14T12:01:29.294931+00:00",
+  "bounds": {
+    "lower": "-0.5",
+    "upper": "10.5",
+    "open_lower": false,
+    "open_upper": false,
+    "unit": "days"
+  },
+  "previous_failures": 0,
+  "research_sources": {
+    "Web search": "## Briefing — Colorado City precipitation, Dec. 22–31, 2026  \n*As of Dec. 14, 2026*\n\n1. **Resolution source / latest status.** The specified [Iowa Environmental Mesonet (IEM) AZC December 2026 calendar](https://mesonet.agron.iastate.edu/sites/hist.phtml?station=AZC&network=AZ_ASOS&year=2026&month=12) is reachable, but its observation grid is dynamically loaded and I could not read its latest daily precipitation value. The target dates, Dec. 22–31, are still in the future, so **there is no resolution-period observation yet**. The NWS page for Colorado City Municipal Airport (KAZC) showed clear conditions at its latest displayed update, **Dec. 13 at 3:15 p.m. MST**; that is a current-conditions report, not the IEM daily precipitation value. ([mesonet.agron.iastate.edu](https://mesonet.agron.iastate.edu/sites/hist.phtml?month=12&network=AZ_ASOS&station=AZC&year=2026))\n\n2. **Resolved?** No. None of the ten dates in the resolution window has occurred as of Dec. 14. The current daily NWS point forecast is valid only through **Dec. 20**, before the target window. ([cpc.ncep.noaa.gov](https://www.cpc.ncep.noaa.gov/products/predictions/6-10_day/fxus06.html))\n\n3. **Recent outlooks and scheduled updates.** Latest first: on **Dec. 13**, NOAA’s Climate Prediction Center (CPC) issued an 8–14-day outlook valid **Dec. 21–27**; its state-level table favors above-normal precipitation for Arizona. The Dec. 19–23 outlook issued the same day also favors above-normal precipitation for Arizona. These are regional precipitation-category outlooks—not day-by-day rain forecasts for the AZC station. ([cpc.ncep.noaa.gov](https://www.cpc.ncep.noaa.gov/products/predictions/6-10_day/fxus06.html)) CPC’s Dec. outlook favors above-normal monthly precipitation across much of Arizona, while noting heavy precipitation forecast early in the month as part of the basis. ([cpc.ncep.noaa.gov](https://www.cpc.ncep.noaa.gov/products/predictions/monthly_climate/fxus07.html)) CPC’s next monthly/seasonal outlook release is scheduled for **Dec. 17**; no relevant local vote, meeting, or other scheduled event was identified. ([cpc.ncep.noaa.gov](https://www.cpc.ncep.noaa.gov/products/predictions/6-10_day/fxus06.html))\n\n4. **Base rate.** NOAA 1991–2020 normals for its Colorado City climate station give December **5.1 days with at least 0.01 inch** of precipitation and 1.13 inches mean monthly precipitation. That monthly frequency is useful context, but is not specific to Dec. 22–31 or necessarily identical to the airport station’s record. ([ncei.noaa.gov](https://www.ncei.noaa.gov/access/services/data/v1?dataTypes=MLY-TMAX-NORMAL%2CMLY-TMIN-NORMAL%2CMLY-TAVG-NORMAL%2CMLY-PRCP-NORMAL%2CMLY-SNOW-NORMAL&dataset=normals-monthly-1991-2020&format=pdf&stations=USC00021920#page=2))\n\n5. **Markets / expert expectations.** I found no prediction market or expert estimate for this exact ten-day, station-specific count. CPC’s outlooks are the relevant official expert guidance; they indicate a wetter-than-normal regional pattern, not a count of precipitation days.\n\n**Bottom line:** The question is not determined. Regional outlooks and monthly climatology provide context, but no reliable day-specific forecast yet covers the full resolution window.\n\n**Sources:**\n- [1](https://mesonet.agron.iastate.edu/sites/hist.phtml?month=12&network=AZ_ASOS&station=AZC&year=2026)\n- [2](https://www.cpc.ncep.noaa.gov/products/predictions/6-10_day/fxus06.html)\n- [3](https://www.cpc.ncep.noaa.gov/products/predictions/monthly_climate/fxus07.html)\n- [4](https://www.ncei.noaa.gov/access/services/data/v1?dataTypes=MLY-TMAX-NORMAL%2CMLY-TMIN-NORMAL%2CMLY-TAVG-NORMAL%2CMLY-PRCP-NORMAL%2CMLY-SNOW-NORMAL&dataset=normals-monthly-1991-2020&format=pdf&stations=USC00021920#page=2)"
+  },
+  "chains": [
+    {
+      "mode": "debate",
+      "draft": "My forecast is **2 days with measurable precipitation**, with a 10th–90th percentile range of **0–4 days**. Measurable snow counts as well as rain; trace and missing readings do not count.\n\nThe window starts eight days after the forecast date, and the available local daily forecast ends before it starts. Without a meaningful weather signal, the December normal of 5.1 measurable precipitation days implies about 1.6 days per ten-day period. If the clear pattern persisted throughout the window, the count would be zero, but current conditions are too far removed to extrapolate that confidently.\n\nNOAA’s above-normal precipitation outlook for Arizona overlaps the first six days of the window, so I shift the estimate modestly upward. The outlook predicts regional precipitation totals, not the number of wet days at this station, and there is no station-specific market estimate in the supplied research. Storms can also cluster: a track that misses Colorado City could leave all ten days dry, while two slow-moving systems could produce five or more measurable days.\n\nI assign roughly one chance in four to zero days. The 0.1-day entry keeps the requested percentiles strictly increasing even though both lower percentiles fall in the zero-day outcome.\n\nPercentile 10: 0\nPercentile 20: 0.1\nPercentile 40: 1\nPercentile 60: 2\nPercentile 80: 3\nPercentile 90: 4",
+      "critique": "1. **Data-quality risk is ignored.** The fine print counts \"M\" (missing) and Trace as dry days. The draft excludes them in its wording but does not account for them in the numbers. Small ASOS/AWOS stations like KAZC often have gappy or undercounted precipitation, especially for snow, freezing precipitation, and light events. The 5.1 days/month normal comes from a different NOAA cooperative climate station (USC00021920), and the research itself flags that it is \"not necessarily identical to the airport station.\" The draft treats 1.6 days per 10 days as an unbiased prior for the IEM airport record. The real prior for the resolving record is probably lower. That would put the chance of zero days above the draft's roughly 25%, perhaps nearer 30–40%.\n\n2. **The upward shift from the CPC outlook is weakly justified.** The outlooks are state-level for Arizona, and Arizona is very large. Colorado City is in the far northwest, on the Arizona Strip near Utah. Above-normal categories usually carry only modest probability shifts and little skill at 8–14 days. The research also says the monthly outlook's wet signal was based on early-month heavy precipitation, not late December. The draft's own reasoning says the outlook \"predicts regional totals, not wet days,\" yet it still nudges the median up. If the data-quality issue lowers the prior, the net adjustment should arguably be flat or down, not up.\n\n3. **Smaller issues.**\n   - The tail is slightly generous for a station with this base rate. A P80 of 3 and P90 of 4 is plausible but not well supported, since no clustering analysis was done.\n   - The P20 = 0.1 hack is harmless for scoring. It does reflect that the zero-day mass is probably larger than 20%, so P20 could sit squarely at 0.\n\nDIRECTION: lower",
+      "final_text": "My central forecast is **1 day with measurable precipitation** at Colorado City’s airport station. Measurable snow counts as well as rain; 0.00 inches, trace, and missing entries count as dry.\n\n1. **Station mismatch: partly correct.** The nearby climate station’s December normal of 5.1 measurable days scales to about 1.6 per ten days, but it is not a direct estimate for the airport record. Missing or under-recorded precipitation could lower the count. Without an airport record comparison, I make a modest adjustment and raise the chance of zero days from about 25% to about 30%.\n2. **CPC outlook: correct that it deserves little weight.** The Dec. 21–27 outlook overlaps six target days, but the Arizona-wide signal does not establish that this far-northwestern station will see more wet days. The monthly outlook also partly reflects precipitation expected earlier in December. I no longer use the outlook to lift the median to two days.\n3. **Upper tail and formatting: retain both.** Three or four measurable days remain plausible if a storm lasts several days or multiple systems pass through. There is no station-specific clustering analysis to justify narrowing that tail. Both lower quantiles correspond to zero days; 0.1 keeps the required entries strictly increasing.\n\nPercentile 10: 0\nPercentile 20: 0.1\nPercentile 40: 1\nPercentile 60: 1.1\nPercentile 80: 3\nPercentile 90: 4",
+      "parsed": [
+        [
+          0.1,
+          0.0
+        ],
+        [
+          0.2,
+          0.1
+        ],
+        [
+          0.4,
+          1.0
+        ],
+        [
+          0.6,
+          1.1
+        ],
+        [
+          0.8,
+          3.0
+        ],
+        [
+          0.9,
+          4.0
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "I expect about **2 days with measurable precipitation**. The December normal of 5.1 measurable days implies about 1.6 days in a typical 10-day window. If there were no useful forecast signal, I’d stay near that baseline. NOAA’s wetter-than-normal outlook for Dec. 21–27 nudges my estimate upward, but it predicts regional precipitation totals, not the number of wet days at the airport.\n\nThe window starts eight days after the forecast date and ends 17 days after it. The available local forecast does not reach Dec. 22, and I found no station-specific expert or market estimate. A storm that misses the airport or produces only trace amounts could leave the count at zero. Two slow-moving systems could produce five or more measurable days, including snow. The percentiles below are interpolated; the resolved count will be a whole number.\n\nPercentile 10: 0.2\nPercentile 20: 0.4\nPercentile 40: 1.2\nPercentile 60: 2.1\nPercentile 80: 3.3\nPercentile 90: 4.3",
+      "critique": "1. **Station mismatch in the base rate (the most important problem).** The 5.1 days and 1.13 inches come from NOAA's COOP normals station (USC00021920). The question resolves on the IEM AZC ASOS/AWOS record, which is a different instrument. Small automated airport stations often undercount light precipitation and frozen precipitation, and they often report trace or M. The fine print scores trace and M as zero. The draft mentions trace once but never discounts the 1.6-day baseline for this. The research also says the IEM page could not be read, so the data completeness at AZC is unknown. This argues for a lower center than the draft's roughly 1.65–2 days.\n\n2. **The lower tail is mis-specified for a discrete count.** Wet days cluster in storms, and the Dec 22–31 window is short. With a mean near 1.6, P(0 days) is plausibly 25–35%. That risk is higher still once trace and M count as zero. The draft's P10 of 0.2 and P20 of 0.4 imply a smaller probability of zero than the clustering and data-quality risks suggest. Those percentiles should probably be 0, or at least 0 through the P20–P30 range. The P40 of 1.2 and P60 of 2.1 therefore look somewhat high.\n\n3. **The CPC upward nudge is overweighted or inconsistently used.** The wetter-than-normal signal covers only Dec 21–27 and gives a modest tilt in odds. The draft itself admits it says nothing about wet-day counts. Dec 2026 is also not shown to be wetter at this station. The research notes that the monthly wet signal was partly based on early-December heavy precipitation. Moving the median above the climatological 1.6 does not follow from this evidence.\n\n4. **Minor points.** The draft's arithmetic is correct: 5.1 × 10/31 ≈ 1.6. The date window is correct. The upper tail (P90 4.3) is reasonable, though a 4-day-plus outcome is unlikely given station undercounting.\n\nDIRECTION: lower",
+      "final_text": "I forecast **about 1.7 measurable precipitation days** at AZC during Dec. 22–31. Rain and snow both count if recorded as measurable precipitation; 0.00 inches, trace, and missing reports count as dry.\n\n1. **Station mismatch: correct; a downward correction isn’t established.** The COOP normal is a proxy for AZC, not a station-specific baseline. The 0.01-inch threshold already excludes trace, and an unreadable web grid is not evidence that AZC reports are missing. Without a comparison of the station records, I would widen uncertainty rather than assume a systematic discount.\n2. **Lower tail: correct.** Storms can produce several wet days in a row, leaving many ten-day windows entirely dry. I put roughly 25–30% probability on zero. The 20th percentile is also zero for the actual count; 0.01 below is only to satisfy the strictly increasing format.\n3. **CPC signal: partly correct.** The Dec. 21–27 outlook overlaps only six target days and favors above-normal regional totals, not more wet days at AZC. I retain only a small upward adjustment to the mean and give the monthly outlook little weight.\n4. **Arithmetic and dates: correct.** The December normal scales to \\(5.1\\times10/31=1.65\\) days. Four or more remains plausible if storms linger; there’s no station-specific evidence for trimming that tail further.\n\nPercentile 10: 0\nPercentile 20: 0.01\nPercentile 40: 1\nPercentile 60: 2\nPercentile 80: 3\nPercentile 90: 4",
+      "parsed": [
+        [
+          0.1,
+          0.0
+        ],
+        [
+          0.2,
+          0.01
+        ],
+        [
+          0.4,
+          1.0
+        ],
+        [
+          0.6,
+          2.0
+        ],
+        [
+          0.8,
+          3.0
+        ],
+        [
+          0.9,
+          4.0
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "My forecast is **2 days with measurable precipitation**. The station count includes measurable snow or mixed precipitation, not just rain; trace, zero, and missing readings do not count.\n\nThe window starts eight days after the forecast cutoff, and the available local forecast ends before it begins. If December’s historical rate holds, the baseline is about 1.6 days out of 10. NOAA’s regional outlook favors above-normal precipitation through December 27, so I raise the expected count to about 2 days. The adjustment is modest: one strong storm can produce above-normal totals without adding many wet days. There’s no market estimate or station-specific guidance to justify a larger shift.\n\nZero days remains plausible if storms miss the station or produce only trace amounts. Five or more could occur if several fronts pass through or a slow-moving storm produces measurable precipitation on multiple dates. The percentiles interpolate between whole-day outcomes to express that uncertainty.\n\nPercentile 10: 0.29\nPercentile 20: 0.62\nPercentile 40: 1.42\nPercentile 60: 2.23\nPercentile 80: 3.32\nPercentile 90: 4.28",
+      "critique": "1. **Missing and trace data risk is underweighted.** The fine print counts \"M\" and Trace as no precipitation. KAZC is a small airport station whose precipitation sensor can fail or go missing, especially in cold or snowy weather, and the draft never raises this. The research also says the IEM page could not be read, so the station's reporting reliability is unverified. This pushes the expected count down, not up.\n\n2. **Probability of zero days is too low for a clustered, dry-climate series.**\n   - Precipitation days cluster in storm systems, so the variance is higher than a simple Poisson count.\n   - A mean of about 1.6 days over 10 days in an arid Arizona/Utah-border location implies roughly a 25–35% chance of zero wet days.\n   - The draft's percentiles imply P(0) of only about 10–15%. The 10th percentile is 0.29 and the 20th is 0.62, so both sit above zero.\n   - If the true P(0) is above 20%, both the 10th and 20th percentiles should be 0 or very near 0.\n   - The 40th percentile of 1.42 and the 60th of 2.23 also look high relative to a skewed distribution with a median of about 1 to 2.\n\n3. **The upward adjustment from the baseline is weakly justified.**\n   - The CPC 8–14 day signal is a tercile-probability outlook, usually only slightly tilted, and it covers only Dec. 21–27. The window runs through Dec. 31.\n   - The research says the monthly outlook's above-normal basis was heavy precipitation early in the month, which is not relevant to Dec. 22–31.\n   - The draft treats this as meaningful evidence and lifts the mean by about 25%. It also says \"one strong storm… without adding many wet days\", which argues for little change in the count, so the adjustment is internally inconsistent.\n   - The baseline should stay near or below 1.6 days.\n\n4. **Base-rate mismatch.** The 5.1 days comes from the COOP normals station USC00021920, not the AZC ASOS, and the research flags this. The draft does not discount for it.\n   - It also does not account for ASOS or AWOS behavior, such as 0.01 reporting thresholds and snow undercatch, which typically lowers recorded wet days relative to a COOP gauge.\n   - The 1991–2020 normal also counts days at 0.01 inch or more, which includes some days that ASOS would log as Trace.\n\n5. **The right tail is probably fine, but the whole distribution is shifted too high.** Percentiles 80 and 90 of 3.32 and 4.28 are plausible. The lower and middle quantiles are the ones overstated.\n\nDIRECTION: lower",
+      "final_text": "**Updated forecast: 1.6 days on average, with a median of 1 day.** The count is for December 22–31 at AZC and includes measurable snow or mixed precipitation, not just rain. Zero, trace, and missing readings do not count.\n\n1. **Missing and trace readings:** The rule matters, but the draft already excluded both. The unreadable web table is not evidence of station outages, so I won’t apply a separate missing-data penalty without a reporting history.\n2. **Zero days:** I raise the probability to about 27%. Storms can produce several wet days in a single episode, making a dry stretch more plausible than under an independent-day model. The mean alone doesn’t establish the zero-day probability, and positive interpolated percentiles don’t rule out a substantial chance of zero.\n3. **Regional outlook:** I remove most of the upward adjustment. The CPC outlook favors above-normal regional totals for only part of the window, and the monthly outlook partly reflects weather earlier in December. A wetter outlook can justify a small nudge, but not a 25% increase in the expected count.\n4. **Station mismatch:** The COOP normal of 5.1 measurable days per December gives a rough 10-day baseline of 1.65. Gauge differences add uncertainty, but both counts use a measurable threshold; there’s no station comparison here to quantify a downward correction.\n5. **Upper tail:** I lower the upper percentiles modestly while retaining the possibility of several measurable days from one or more storms. The percentiles interpolate within whole-day outcome bins to meet the strictly increasing format.\n\nPercentile 10: 0.19\nPercentile 20: 0.37\nPercentile 40: 0.95\nPercentile 60: 1.70\nPercentile 80: 2.83\nPercentile 90: 3.79",
+      "parsed": [
+        [
+          0.1,
+          0.19
+        ],
+        [
+          0.2,
+          0.37
+        ],
+        [
+          0.4,
+          0.95
+        ],
+        [
+          0.6,
+          1.7
+        ],
+        [
+          0.8,
+          2.83
+        ],
+        [
+          0.9,
+          3.79
+        ]
+      ]
+    }
+  ],
+  "calibration_notes": [],
+  "aggregation": {
+    "declared_percentiles": [
+      [
+        0.0,
+        -0.5
+      ],
+      [
+        0.2869090909,
+        0.5
+      ],
+      [
+        0.5430181818,
+        1.5
+      ],
+      [
+        0.7369042639,
+        2.5
+      ],
+      [
+        0.8451363636,
+        3.5
+      ],
+      [
+        0.9031608392,
+        4.5
+      ],
+      [
+        0.9193006993,
+        5.5
+      ],
+      [
+        0.9354405594,
+        6.5
+      ],
+      [
+        0.9515804196,
+        7.5
+      ],
+      [
+        0.9677202797,
+        8.5
+      ],
+      [
+        0.9838601399,
+        9.5
+      ],
+      [
+        1.0,
+        10.5
+      ]
+    ]
+  },
+  "final_prediction": {
+    "declared_percentiles": [
+      [
+        0.0,
+        -0.5
+      ],
+      [
+        0.2869090909,
+        0.5
+      ],
+      [
+        0.5430181818,
+        1.5
+      ],
+      [
+        0.7369042639,
+        2.5
+      ],
+      [
+        0.8451363636,
+        3.5
+      ],
+      [
+        0.9031608392,
+        4.5
+      ],
+      [
+        0.9193006993,
+        5.5
+      ],
+      [
+        0.9354405594,
+        6.5
+      ],
+      [
+        0.9515804196,
+        7.5
+      ],
+      [
+        0.9677202797,
+        8.5
+      ],
+      [
+        0.9838601399,
+        9.5
+      ],
+      [
+        1.0,
+        10.5
+      ]
+    ]
+  },
+  "comment": "\n# SUMMARY\n*Question*: How many days will Colorado City experience rain during the last 10 days of 2026?\n*Final Prediction*: Probability distribution:\n- 10.00% chance of value below -0.151458\n- 20.00% chance of value below 0.197085\n- 40.00% chance of value below 0.941573\n- 60.00% chance of value below 1.793893\n- 80.00% chance of value below 3.082967\n- 90.00% chance of value below 4.445526\n\n*Total Cost*: $0.463 (estimated)\n*Time Spent*: 1.35 minutes\n*LLMs*: `{'default': {'original_model': 'openrouter/openai/gpt-6.2-sol', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/openai/gpt-6.2-sol', 'temperature': 0.3, 'timeout': 180}, 'critic': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.3, 'timeout': 180}, 'parser': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 6, 'max_tokens': 4000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.0, 'timeout': 90}, 'summarizer': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 2, 'max_tokens': 2000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.0, 'timeout': 60}, 'researcher': {'original_model': 'openrouter/openai/gpt-6-luna', 'allowed_tries': 6, 'max_tokens': 8000, 'extra_body': {'plugins': [{'id': 'web', 'engine': 'native'}], 'web_search_options': {'search_context_size': 'high'}}, 'model': 'openrouter/openai/gpt-6-luna', 'temperature': 0.3, 'timeout': 180}}`\n*Bot Name*: DebateBot\n\n\n## Report 1 Summary\n### Forecasts\n*Forecaster 1*: Probability distribution:\n- 10.00% chance of value below 0.0\n- 20.00% chance of value below 0.01\n- 40.00% chance of value below 1.0\n- 60.00% chance of value below 2.0\n- 80.00% chance of value below 3.0\n- 90.00% chance of value below 4.0\n\n*Forecaster 2*: Probability distribution:\n- 10.00% chance of value below 0.19\n- 20.00% chance of value below 0.37\n- 40.00% chance of value below 0.95\n- 60.00% chance of value below 1.7\n- 80.00% chance of value below 2.83\n- 90.00% chance of value below 3.79\n\n*Forecaster 3*: Probability distribution:\n- 10.00% chance of value below 0.0\n- 20.00% chance of value below 0.1\n- 40.00% chance of value below 1.0\n- 60.00% chance of value below 1.1\n- 80.00% chance of value below 3.0\n- 90.00% chance of value below 4.0\n\n\n\n### Research Summary\nSummarize research was disabled for this run\n\n\n# RESEARCH\n## Report 1 Research\n### Web search\n### Briefing — Colorado City precipitation, Dec. 22–31, 2026  \n*As of Dec. 14, 2026*\n\n1. **Resolution source / latest status.** The specified [Iowa Environmental Mesonet (IEM) AZC December 2026 calendar](https://mesonet.agron.iastate.edu/sites/hist.phtml?station=AZC&network=AZ_ASOS&year=2026&month=12) is reachable, but its observation grid is dynamically loaded and I could not read its latest daily precipitation value. The target dates, Dec. 22–31, are still in the future, so **there is no resolution-period observation yet**. The NWS page for Colorado City Municipal Airport (KAZC) showed clear conditions at its latest displayed update, **Dec. 13 at 3:15 p.m. MST**; that is a current-conditions report, not the IEM daily precipitation value. ([mesonet.agron.iastate.edu](https://mesonet.agron.iastate.edu/sites/hist.phtml?month=12&network=AZ_ASOS&station=AZC&year=2026))\n\n2. **Resolved?** No. None of the ten dates in the resolution window has occurred as of Dec. 14. The current daily NWS point forecast is valid only through **Dec. 20**, before the target window. ([cpc.ncep.noaa.gov](https://www.cpc.ncep.noaa.gov/products/predictions/6-10_day/fxus06.html))\n\n3. **Recent outlooks and scheduled updates.** Latest first: on **Dec. 13**, NOAA’s Climate Prediction Center (CPC) issued an 8–14-day outlook valid **Dec. 21–27**; its state-level table favors above-normal precipitation for Arizona. The Dec. 19–23 outlook issued the same day also favors above-normal precipitation for Arizona. These are regional precipitation-category outlooks—not day-by-day rain forecasts for the AZC station. ([cpc.ncep.noaa.gov](https://www.cpc.ncep.noaa.gov/products/predictions/6-10_day/fxus06.html)) CPC’s Dec. outlook favors above-normal monthly precipitation across much of Arizona, while noting heavy precipitation forecast early in the month as part of the basis. ([cpc.ncep.noaa.gov](https://www.cpc.ncep.noaa.gov/products/predictions/monthly_climate/fxus07.html)) CPC’s next monthly/seasonal outlook release is scheduled for **Dec. 17**; no relevant local vote, meeting, or other scheduled event was identified. ([cpc.ncep.noaa.gov](https://www.cpc.ncep.noaa.gov/products/predictions/6-10_day/fxus06.html))\n\n4. **Base rate.** NOAA 1991–2020 normals for its Colorado City climate station give December **5.1 days with at least 0.01 inch** of precipitation and 1.13 inches mean monthly precipitation. That monthly frequency is useful context, but is not specific to Dec. 22–31 or necessarily identical to the airport station’s record. ([ncei.noaa.gov](https://www.ncei.noaa.gov/access/services/data/v1?dataTypes=MLY-TMAX-NORMAL%2CMLY-TMIN-NORMAL%2CMLY-TAVG-NORMAL%2CMLY-PRCP-NORMAL%2CMLY-SNOW-NORMAL&dataset=normals-monthly-1991-2020&format=pdf&stations=USC00021920#page=2))\n\n5. **Markets / expert expectations.** I found no prediction market or expert estimate for this exact ten-day, station-specific count. CPC’s outlooks are the relevant official expert guidance; they indicate a wetter-than-normal regional pattern, not a count of precipitation days.\n\n**Bottom line:** The question is not determined. Regional outlooks and monthly climatology provide context, but no reliable day-specific forecast yet covers the full resolution window.\n\n**Sources:**\n- [1](https://mesonet.agron.iastate.edu/sites/hist.phtml?month=12&network=AZ_ASOS&station=AZC&year=2026)\n- [2](https://www.cpc.ncep.noaa.gov/products/predictions/6-10_day/fxus06.html)\n- [3](https://www.cpc.ncep.noaa.gov/products/predictions/monthly_climate/fxus07.html)\n- [4](https://www.ncei.noaa.gov/access/services/data/v1?dataTypes=MLY-TMAX-NORMAL%2CMLY-TMIN-NORMAL%2CMLY-TAVG-NORMAL%2CMLY-PRCP-NORMAL%2CMLY-SNOW-NORMAL&dataset=normals-monthly-1991-2020&format=pdf&stations=USC00021920#page=2)\n\n# FORECASTS\n\n## R1: Forecaster 1 Reasoning\nI forecast **about 1.7 measurable precipitation days** at AZC during Dec. 22–31. Rain and snow both count if recorded as measurable precipitation; 0.00 inches, trace, and missing reports count as dry.\n\n1. **Station mismatch: correct; a downward correction isn’t established.** The COOP normal is a proxy for AZC, not a station-specific baseline. The 0.01-inch threshold already excludes trace, and an unreadable web grid is not evidence that AZC reports are missing. Without a comparison of the station records, I would widen uncertainty rather than assume a systematic discount.\n2. **Lower tail: correct.** Storms can produce several wet days in a row, leaving many ten-day windows entirely dry. I put roughly 25–30% probability on zero. The 20th percentile is also zero for the actual count; 0.01 below is only to satisfy the strictly increasing format.\n3. **CPC signal: partly correct.** The Dec. 21–27 outlook overlaps only six target days and favors above-normal regional totals, not more wet days at AZC. I retain only a small upward adjustment to the mean and give the monthly outlook little weight.\n4. **Arithmetic and dates: correct.** The December normal scales to \\(5.1\\times10/31=1.65\\) days. Four or more remains plausible if storms linger; there’s no station-specific evidence for trimming that tail further.\n\nPercentile 10: 0\nPercentile 20: 0.01\nPercentile 40: 1\nPercentile 60: 2\nPercentile 80: 3\nPercentile 90: 4\n\n**Reviewer critique considered before the final answer:**\n1. **Station mismatch in the base rate (the most important problem).** The 5.1 days and 1.13 inches come from NOAA's COOP normals station (USC00021920). The question resolves on the IEM AZC ASOS/AWOS record, which is a different instrument. Small automated airport stations often undercount light precipitation and frozen precipitation, and they often report trace or M. The fine print scores trace and M as zero. The draft mentions trace once but never discounts the 1.6-day baseline for this. The research also says the IEM page could not be read, so the data completeness at AZC is unknown. This argues for a lower center than the draft's roughly 1.65–2 days.\n\n2. **The lower tail is mis-specified for a discrete count.** Wet days cluster in storms, and the Dec 22–31 window is short. With a mean near 1.6, P(0 days) is plausibly 25–35%. That risk is higher still once trace and M count as zero. The draft's P10 of 0.2 and P20 of 0.4 imply a smaller probability of zero than the clustering and data-quality risks suggest. Those percentiles should probably be 0, or at least 0 through the P20–P30 range. The P40 of 1.2 and P60 of 2.1 therefore look somewhat high.\n\n3. **The CPC upward nudge is overweighted or inconsistently used.** The wetter-than-normal signal covers only Dec 21–27 and gives a modest tilt in odds. The draft itself admits it says nothing about wet-day counts. Dec 2026 is also not shown to be wetter at this station. The research notes that the monthly wet signal was partly based on early-December heavy precipitation. Moving the median above the climatological 1.6 does not follow from this evidence.\n\n4. **Minor points.** The draft's arithmetic is correct: 5.1 × 10/31 ≈ 1.6. The date window is correct. The upper tail (P90 4.3) is reasonable, though a 4-day-plus outcome is unlikely given station undercounting.\n\nDIRECTION: lower\n\n\n## R1: Forecaster 2 Reasoning\n**Updated forecast: 1.6 days on average, with a median of 1 day.** The count is for December 22–31 at AZC and includes measurable snow or mixed precipitation, not just rain. Zero, trace, and missing readings do not count.\n\n1. **Missing and trace readings:** The rule matters, but the draft already excluded both. The unreadable web table is not evidence of station outages, so I won’t apply a separate missing-data penalty without a reporting history.\n2. **Zero days:** I raise the probability to about 27%. Storms can produce several wet days in a single episode, making a dry stretch more plausible than under an independent-day model. The mean alone doesn’t establish the zero-day probability, and positive interpolated percentiles don’t rule out a substantial chance of zero.\n3. **Regional outlook:** I remove most of the upward adjustment. The CPC outlook favors above-normal regional totals for only part of the window, and the monthly outlook partly reflects weather earlier in December. A wetter outlook can justify a small nudge, but not a 25% increase in the expected count.\n4. **Station mismatch:** The COOP normal of 5.1 measurable days per December gives a rough 10-day baseline of 1.65. Gauge differences add uncertainty, but both counts use a measurable threshold; there’s no station comparison here to quantify a downward correction.\n5. **Upper tail:** I lower the upper percentiles modestly while retaining the possibility of several measurable days from one or more storms. The percentiles interpolate within whole-day outcome bins to meet the strictly increasing format.\n\nPercentile 10: 0.19\nPercentile 20: 0.37\nPercentile 40: 0.95\nPercentile 60: 1.70\nPercentile 80: 2.83\nPercentile 90: 3.79\n\n**Reviewer critique considered before the final answer:**\n1. **Missing and trace data risk is underweighted.** The fine print counts \"M\" and Trace as no precipitation. KAZC is a small airport station whose precipitation sensor can fail or go missing, especially in cold or snowy weather, and the draft never raises this. The research also says the IEM page could not be read, so the station's reporting reliability is unverified. This pushes the expected count down, not up.\n\n2. **Probability of zero days is too low for a clustered, dry-climate series.**\n- Precipitation days cluster in storm systems, so the variance is higher than a simple Poisson count.\n- A mean of about 1.6 days over 10 days in an arid Arizona/Utah-border location implies roughly a 25–35% chance of zero wet days.\n- The draft's percentiles imply P(0) of only about 10–15%. The 10th percentile is 0.29 and the 20th is 0.62, so both sit above zero.\n- If the true P(0) is above 20%, both the 10th and 20th percentiles should be 0 or very near 0.\n- The 40th percentile of 1.42 and the 60th of 2.23 also look high relative to a skewed distribution with a median of about 1 to 2.\n\n3. **The upward adjustment from the baseline is weakly justified.**\n- The CPC 8–14 day signal is a tercile-probability outlook, usually only slightly tilted, and it covers only Dec. 21–27. The window runs through Dec. 31.\n- The research says the monthly outlook's above-normal basis was heavy precipitation early in the month, which is not relevant to Dec. 22–31.\n- The draft treats this as meaningful evidence and lifts the mean by about 25%. It also says \"one strong storm… without adding many wet days\", which argues for little change in the count, so the adjustment is internally inconsistent.\n- The baseline should stay near or below 1.6 days.\n\n4. **Base-rate mismatch.** The 5.1 days comes from the COOP normals station USC00021920, not the AZC ASOS, and the research flags this. The draft does not discount for it.\n- It also does not account for ASOS or AWOS behavior, suc …[truncated]\n\n\n## R1: Forecaster 3 Reasoning\nMy central forecast is **1 day with measurable precipitation** at Colorado City’s airport station. Measurable snow counts as well as rain; 0.00 inches, trace, and missing entries count as dry.\n\n1. **Station mismatch: partly correct.** The nearby climate station’s December normal of 5.1 measurable days scales to about 1.6 per ten days, but it is not a direct estimate for the airport record. Missing or under-recorded precipitation could lower the count. Without an airport record comparison, I make a modest adjustment and raise the chance of zero days from about 25% to about 30%.\n2. **CPC outlook: correct that it deserves little weight.** The Dec. 21–27 outlook overlaps six target days, but the Arizona-wide signal does not establish that this far-northwestern station will see more wet days. The monthly outlook also partly reflects precipitation expected earlier in December. I no longer use the outlook to lift the median to two days.\n3. **Upper tail and formatting: retain both.** Three or four measurable days remain plausible if a storm lasts several days or multiple systems pass through. There is no station-specific clustering analysis to justify narrowing that tail. Both lower quantiles correspond to zero days; 0.1 keeps the required entries strictly increasing.\n\nPercentile 10: 0\nPercentile 20: 0.1\nPercentile 40: 1\nPercentile 60: 1.1\nPercentile 80: 3\nPercentile 90: 4\n\n**Reviewer critique considered before the final answer:**\n1. **Data-quality risk is ignored.** The fine print counts \"M\" (missing) and Trace as dry days. The draft excludes them in its wording but does not account for them in the numbers. Small ASOS/AWOS stations like KAZC often have gappy or undercounted precipitation, especially for snow, freezing precipitation, and light events. The 5.1 days/month normal comes from a different NOAA cooperative climate station (USC00021920), and the research itself flags that it is \"not necessarily identical to the airport station.\" The draft treats 1.6 days per 10 days as an unbiased prior for the IEM airport record. The real prior for the resolving record is probably lower. That would put the chance of zero days above the draft's roughly 25%, perhaps nearer 30–40%.\n\n2. **The upward shift from the CPC outlook is weakly justified.** The outlooks are state-level for Arizona, and Arizona is very large. Colorado City is in the far northwest, on the Arizona Strip near Utah. Above-normal categories usually carry only modest probability shifts and little skill at 8–14 days. The research also says the monthly outlook's wet signal was based on early-month heavy precipitation, not late December. The draft's own reasoning says the outlook \"predicts regional totals, not wet days,\" yet it still nudges the median up. If the data-quality issue lowers the prior, the net adjustment should arguably be flat or down, not up.\n\n3. **Smaller issues.**\n- The tail is slightly generous for a station with this base rate. A P80 of 3 and P90 of 4 is plausible but not well supported, since no clustering analysis was done.\n- The P20 = 0.1 hack is harmless for scoring. It does reflect that the zero-day mass is probably larger than 20%, so P20 could sit squarely at 0.\n\nDIRECTION: lower\n\n\n\n# METHOD\n3 independent chains of forecaster (openrouter/openai/gpt-6.2-sol) → critic (openrouter/anthropic/claude-sonnet-5.5) → revision; final = median across chains, then calibration guard-rails.\n\nCalibration applied to the final forecast:\n- No adjustment needed.",
+  "submitted": true,
+  "cost_usd": 0.46301,
+  "seconds": 89.0
+}
