@@ -1,0 +1,274 @@
+{
+  "question_id": 47347,
+  "post_id": 47096,
+  "url": "https://www.metaculus.com/questions/47096",
+  "type": "DiscreteQuestion",
+  "title": "How many poultry-farm HPAI cases will Japan have reported in the 2026–27 season by 25 December 2026?",
+  "background": "Highly pathogenic avian influenza (HPAI) A(H5) viruses cause recurrent winter epidemics in Japanese poultry: 84 poultry-farm cases in the 2022–23 season, 51 in 2024–25 and 24 in 2025–26 (about 5.76 million birds culled, alongside 171 HPAI-positive wild birds). Under the Act on Domestic Animal Infectious Diseases Control, a farm report triggers an on-site inspection and rapid testing; a positive genetic test makes the flock a \"suspected case\" (疑似患畜), which MAFF announces the same day as the season's 国内N例目, followed by culling and 3 km movement-restriction / 3–10 km shipping-restriction zones. The national reference laboratory later confirms the case as 患畜 and determines the NA subtype. MAFF confirms and announces cases on weekends and holidays — cases were confirmed on 24 and 25 December 2025.\n\nThe 2026–27 season (令和8年シーズン) began with wild-bird detections (Akita Prefecture, 6 November 2026) and HPAI in environmental samples at Izumi, Kagoshima. As of 10 December 2026 MAFF counts 7 poultry-farm cases in six prefectures, with roughly 460,000 birds earmarked for culling: 12 Nov, Kameoka, Kyoto (≈200,000 layers, H5N9); 13 Nov, Asahi, Chiba (≈40,000 layers, H5N9); 23 Nov, Toyohashi, Aichi (≈80,000 layers, H5N9); 30 Nov, Toyohashi, Aichi (≈3,700 ducks, H5N9); 1 Dec, Aga, Niigata (≈50,000 broilers, H5N9, plus a related facility in Shibata, ≈20,000 birds); 1 Dec, Sugito, Saitama (≈18,000 layers, H5N1); 5 Dec, Miyakonojo, Miyazaki (≈53,000 broilers, H5). About 58 HPAI-positive wild birds have been recorded this season (about 25 in Hokkaido), indicating wide virus circulation.\n\nThe pace so far is roughly 0.3 farm cases per day (7 in 24 days), and no further farm case was confirmed from 6 to 10 December 2026. For comparison, the 2025–26 season had 5 farm cases by 2 December and 8 by 23 December 2025, after which cases on 24, 25, 29 and 30 December took the count to 12 by year-end; that season reached 24 cases by 22 April 2026. Japanese seasons typically accelerate from December into January as migratory waterfowl peak and temperatures fall, and new cases often cluster within restriction zones around earlier outbreaks. Christmas is not a public holiday in Japan, so 24–25 December 2026 (Thursday and Friday) are ordinary operational days for MAFF and prefectural livestock hygiene offices. Useful forecasting inputs include the recent cadence, farms still under restriction and epidemiological investigation, the trend in wild-bird detections, regional weather, and the shape of the 2024–25 and 2025–26 season curves.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "resolution_criteria": "This question resolves to the highest \"国内N例目\" number (N = 1, 2, 3, …) among highly pathogenic avian influenza (HPAI) suspected cases (疑似患畜) at poultry farms (家きん農場) that Japan's Ministry of Agriculture, Forestry and Fisheries (MAFF) has announced for the 令和8年 (2026–27) season on or before 25 December 2026, Japan Standard Time (UTC+9). MAFF publishes each new case in a press release at https://www.maff.go.jp/j/press/syouan/douei/YYMMDD.html (for example, https://www.maff.go.jp/j/press/syouan/douei/261205.html announced 国内7例目 on 5 December 2026) and tabulates the season's cases on https://www.maff.go.jp/j/syouan/douei/tori/r8_hpai_kokunai.html.\n\nThe publication date of the MAFF announcement (JST) governs: a case whose confirmation date is on or before 25 December 2026 but which MAFF announces only after 25 December 2026 does not count. An answer of 11, for example, means MAFF had announced cases 国内1例目 through 国内11例目 by 25 December 2026.",
+  "fine_print": "Only cases that MAFF numbers in its domestic poultry-farm (家きん) series count. HPAI detections in wild birds, captive or kept birds, or environmental samples, facilities that MAFF lists as related to an existing case (関連施設), and low-pathogenic avian influenza cases do not count. If MAFF's pages are unavailable, [credible sources](https://www.metaculus.com/faq/#definitions) will be used.",
+  "close_time": "2026-12-14T23:37:24+00:00",
+  "scheduled_resolution_time": "2026-12-25T15:00:00+00:00",
+  "tournaments": [
+    "minibench"
+  ],
+  "run_started_utc": "2026-12-14T20:41:27.337199+00:00",
+  "bounds": {
+    "lower": "6.5",
+    "upper": "22.5",
+    "open_lower": false,
+    "open_upper": true,
+    "unit": "cases"
+  },
+  "previous_failures": 0,
+  "research_sources": {
+    "Web search": "## Japan HPAI — briefing for the 25 December 2026 cutoff\n\n**Resolution source and current status.** MAFF’s [2026-season page](https://www.maff.go.jp/j/syouan/douei/tori/r8_hpai_kokunai.html) links its latest status table, dated **14 December 2026, 15:00 JST**. That table lists **seven poultry-farm cases**; related facilities are identified separately. MAFF’s 5 December release numbers Miyazaki as domestic case 7, and its 11 December release confirms the lab result for that same case—not a new farm case. ([maff.go.jp](https://www.maff.go.jp/j/syouan/douei/tori/r8_hpai_kokunai.html))\n\n**Already resolved?** No. The count is seven as of 14 December; the inclusive resolution cutoff is **25 December, Japan Standard Time**. The additional window after the question closes is 15–25 December. MAFF’s press archive shows poultry-case announcements can follow new detections, but I found no fixed date for the next case announcement. ([maff.go.jp](https://www.maff.go.jp/j/press/))\n\n**Recent developments, latest first.**\n- **14 Dec:** MAFF’s latest table records seven poultry cases and 63 wild-bird/environmental detections. The latter indicate broad virus presence but do not count toward resolution. ([maff.go.jp](https://www.maff.go.jp/j/syouan/douei/tori/attach/pdf/r8_hpai_kokunai-54.pdf#page=1))\n- **12 Dec:** Aichi reported all tested nearby farms negative and lifted the outbound-shipping restriction around its two Toyohashi outbreaks; its movement-restriction zone was still scheduled for review on 23 December. ([news.livedoor.com](https://news.livedoor.com/article/detail/33046392/?utm_source=openai))\n- **11 Dec:** MAFF confirmed the 5 December Miyazaki case as HPAI H5N1. ([maff.go.jp](https://www.maff.go.jp/j/press/syouan/douei/261211.html))\n\n**Base rates / context.** By **24 December 2024**, the comparable 2024–25 season had reached **15 cases**; by **25 December 2025**, the 2025–26 season had reached **10**. In the latter season, MAFF later recorded 24 cases in total. These show substantial variation in early-season pace; neither is a direct projection for this season. ([maff.go.jp](https://www.maff.go.jp/j/council/seisaku/tikusan/attach/pdf/241225-6.pdf?utm_source=openai#page=5))\n\n**Scheduled events and expectations.** I found no fixed outbreak-related release, vote, or meeting scheduled before the cutoff, and no relevant prediction-market or expert expectation. MAFF’s case announcements are event-driven. Christmas Eve and Christmas Day are ordinary working days in Japan; the resolution depends on MAFF’s announcement date, not just a detection or confirmation date.\n\n**Sources:**\n- [1](https://www.maff.go.jp/j/syouan/douei/tori/r8_hpai_kokunai.html)\n- [2](https://www.maff.go.jp/j/press/)\n- [3](https://www.maff.go.jp/j/syouan/douei/tori/attach/pdf/r8_hpai_kokunai-54.pdf#page=1)\n- [4](https://news.livedoor.com/article/detail/33046392/?utm_source=openai)\n- [5](https://www.maff.go.jp/j/press/syouan/douei/261211.html)\n- [6](https://www.maff.go.jp/j/council/seisaku/tikusan/attach/pdf/241225-6.pdf?utm_source=openai#page=5)"
+  },
+  "chains": [
+    {
+      "mode": "debate",
+      "draft": "My central forecast is **9–10 poultry-farm cases**. MAFF’s 14 December update still lists seven numbered cases, leaving 11 full reporting days, 15–25 December JST. If no new cases are announced, the total stays at **7**.\n\nThe season-to-date pace, including the nine-day gap since the last new case, projects about **2–3 more cases**. The faster pace through 5 December would project about three more. Negative tests around the Toyohashi outbreaks reduce the chance of an immediate local cluster there, but widespread wild-bird detections leave room for new outbreaks elsewhere. I found no expert or market forecast; the comparable late-December totals of 10 in 2025 and 15 in 2024 are useful context, not direct projections.\n\nA quiet finish at **7** is plausible given the recent lull. A cluster or several independent outbreaks could take the count to **13 or more**, so I allow more upper-tail risk than a constant-rate model would. The forecast counts only newly numbered MAFF poultry-farm announcements, not wild-bird detections, related facilities, or lab confirmations of existing cases.\n\nPercentile 10: 7\nPercentile 20: 8\nPercentile 40: 9\nPercentile 60: 10\nPercentile 80: 11\nPercentile 90: 12",
+      "critique": "1. **The upper tail is too narrow and contradicts the draft's own text.** The draft says a cluster could take the count to \"13 or more\" and that it is allowing extra upper-tail risk. Yet P90 is 12, which is only 5 new cases in 11 days. Cases are strongly clustered and overdispersed:\n   - In 2025–26, four cases fell in the 7 days from 24 to 30 December.\n   - In 2024–25, 15 cases had been announced by 24 December.\n   - Seasons usually accelerate in late December.\n\n   The wild-bird signal is also strong, with 63 detections, about 25 of them in Hokkaido. A Poisson-like spread around a mean of about 2.5 additional cases, as the draft implies, understates this. P80 of 11 and P90 of 12 look too tight. A P90 near 14–15 would be more consistent with the draft's stated reasoning and with the question creator's \"likely ≤22\" framing.\n\n2. **The lower tail may be too thin.** P10 of 7 means at most a 10% chance of no new case in 11 days. The 9-day lull since 5 December and the lifting of Aichi's shipping restrictions after negative tests both point to a quiet spell. If the rate is about 0.15–0.2 per day, P(0) is roughly 10–20%. Both-sided overdispersion, with a fat zero and a fat right tail, argues for P10 = 7 and P20 = 7 or 8 alongside a much higher P90. The draft instead compresses the whole distribution toward 9–10.\n\n3. **The base-rate use is loose.** The draft cites 10 by 25 December 2025 and 15 by 24 December 2024 as \"context\" but does not use them. The 2025–26 analogue implies roughly +2 to +5 from a similar early-December position. The draft's median of 9–10 sits between the analogues, but it does not say how it weighed them. The two prior seasons had very different December paces, which supports a wider interval rather than a tight 7–12 band.\n\n4. **Minor: the pace arithmetic is inconsistent.** \"2–3 more\" at a pace of 0.3 per day over 11 days is about 3.3 cases, not 2–3. The draft discounts this for the lull, but it does not state the discount, and its median of 9–10 is internally loose.\n\nDIRECTION: wider",
+      "final_text": "**Central forecast: 9–10 cases.** MAFF’s 14 December update lists seven numbered poultry-farm cases, with 11 full reporting days left through 25 December JST. Only newly numbered MAFF poultry-farm announcements count—not wild-bird detections, related facilities, or lab confirmations of existing cases.\n\n1. **Upper tail: widen modestly.** P90 of 12 did not rule out 13 or more. Still, four announcements in seven days in late December 2025 show how quickly the count can rise, and widespread wild-bird detections support the possibility of outbreaks elsewhere. I raise P90 to 13. Neither the historical counts nor the creator’s likely ceiling of 22 establishes a P90 of 14–15.\n2. **Lower tail: keep it.** P10 of 7 means **at least** a 10% chance of no new announcements, not at most 10%. The nine-day lull and negative tests around Toyohashi support a meaningful chance of staying at seven, but do not persuade me it reaches 20%.\n3. **Historical comparisons: clarify their role.** I give more weight to the current count and pace than to either historical total. The 2025 finish at 10 is a useful cross-check; the 2024 count of 15 by 24 December shows between-season variation, not how many cases to expect from today’s starting point.\n4. **Pace: clarify the denominator.** The early pace of about 0.3 per day projects 3.3 more cases. Including the lull, seven cases over 33 calendar days projects about 2.3 more over 11 days, supporting the unchanged central forecast.\n\nPercentile 10: 7\nPercentile 20: 8\nPercentile 40: 9\nPercentile 60: 10\nPercentile 80: 11\nPercentile 90: 13",
+      "parsed": [
+        [
+          0.1,
+          7.0
+        ],
+        [
+          0.2,
+          8.0
+        ],
+        [
+          0.4,
+          9.0
+        ],
+        [
+          0.6,
+          10.0
+        ],
+        [
+          0.8,
+          11.0
+        ],
+        [
+          0.9,
+          13.0
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "**Forecast: 9 cases**, with a 10th–90th percentile range of **7–12 cases**.\n\n- **Time remaining:** About 11 days remain from MAFF’s 14 December update to the end of 25 December JST. The cutoff is based on when MAFF announces each numbered poultry-farm case.\n- **If nothing changes:** The count stays at **7**. Nine days without a new numbered case and negative tests at nearby Toyohashi farms make a further quiet stretch plausible.\n- **If the trend continues:** The season-to-date pace implies about **2–3 additional cases**, while the faster pace through 5 December implies about **3**. I forecast an average of **2.7 additional cases**, giving weight to both the recent lull and the potential for December outbreaks to cluster.\n- **External expectations:** The supplied research found no expert or market forecast. The comparable counts of **10 in 2025** and **15 in 2024** show how much December totals can vary.\n- **Surprises:** No new cases would leave the total at **7**, which I give roughly a one-in-nine chance. Several outbreaks close together could push the count to **13 or more**. Wild-bird detections indicate continued exposure risk but do not themselves count.\n\nPercentile 10: 7\nPercentile 20: 8\nPercentile 40: 9\nPercentile 60: 10\nPercentile 80: 11\nPercentile 90: 12",
+      "critique": "1. **The upper tail is probably too narrow.** The 10th–90th range of 7–12 means at most 5 new cases in 11 days.\n   - Japanese poultry counts are overdispersed and cluster. In 2024–25 the count reached 15 by 24 December, with a strong late-December push.\n   - This season has 63 wild-bird or environmental detections by 14 December, already well ahead of the usual pace for the date. It also involves a novel H5N9 subtype across several regions.\n   - Several farms are still within restriction zones, so a 6–8 case jump is plausible and a 13+ outcome is not remote. The draft itself says \"13 or more\" is possible, yet its P90 of 12 leaves almost no mass there.\n   - The question creator's \"likely not higher than 22\" is a weak signal, but it suggests the creator expected a fatter right tail.\n\n2. **The rate arithmetic is loose and leans low.**\n   - \"7 in 24 days\" gives about 0.29/day, which over 11 days is about 3.2 additional cases, not \"2–3\".\n   - The draft averages that down to 2.7 because of the lull. It never states the rate it actually uses, and it does not justify discounting the clustering and December-acceleration evidence it cites itself.\n   - A median of about 9.5 therefore rests on an implicit rate near 0.2/day without saying so.\n\n3. **The base-rate use is selective.** The draft cites 10 (2025) and 15 (2024) at about 25 December as \"variation\" but does not use them.\n   - Both seasons accelerated in the second half of December. For example, 2025–26 went from 5 on 2 December to 8 on 23 December and then 12 by 30 December.\n   - A quiet 9 days is real evidence of a lull, but Japanese outbreaks are bursty, and the draft's own cited curves show lulls ending abruptly. The draft overweights the lull relative to the seasonal acceleration into late December and January.\n\n4. **The \"no new cases\" probability (about 11%) is stated without a model.** A Poisson rate of 0.2/day gives about 11%. With overdispersion, a quiet stretch could last longer, so the probability could be higher. The draft's percentiles (P10 = 7, P20 = 8) are only loosely consistent with that figure and are not derived from anything.\n\n5. **The text is not carefully tied to the resolution mechanics.**\n   - It never says that suspected cases are announced the same day, so the lag between detection and announcement is negligible and the window is effectively 15–25 December. This is not an error, but it is not exploited.\n   - It also does not note that the weekday status of 24–25 December supports normal announcement flow.\n\nDIRECTION: wider",
+      "final_text": "**Forecast: 9 poultry-farm cases, with a 10th–90th percentile range of 7–13.** I’m widening the upper tail without raising the median.\n\n1. **Upper tail — widen.** Outbreaks can cluster, but P90 of 12 was never a cap: it allowed up to 10% probability above 12. The 63 wild-bird and environmental detections indicate continued exposure, but the briefing does not establish an unusually fast pace, greater farm risk from H5N9, or imminent cases in restriction zones. The creator’s 22 is not a cap.\n2. **Rate — clarify, not raise.** Seven in 24 days projects 3.2 more cases in 11 days; seven over the roughly 33 days through 14 December projects 2.3. My mean of 2.7 balances the lull against the chance of a burst.\n3. **Base rates — use, but don’t extrapolate.** The 2025 season added two cases on 24–25 December, so the current lull is not decisive. Its later cases fall outside this cutoff. The 2024 count of 15 shows a higher total is possible, not that this season is on that trajectory.\n4. **No new cases — make the model explicit.** An illustrative mixture for additional cases—80% Poisson with mean 2, 20% Poisson with mean 5.5—gives about 11% each to staying at 7 and reaching 13 or more.\n5. **Resolution — clarify.** Only numbered MAFF suspected-case announcements through 25 December JST count. MAFF normally announces on the day of a positive genetic test, and 24–25 December are ordinary workdays. The 11 December lab confirmation did not add a case.\n\nPercentile 10: 7\nPercentile 20: 8\nPercentile 40: 9\nPercentile 60: 10\nPercentile 80: 11\nPercentile 90: 13",
+      "parsed": [
+        [
+          0.1,
+          7.0
+        ],
+        [
+          0.2,
+          8.0
+        ],
+        [
+          0.4,
+          9.0
+        ],
+        [
+          0.6,
+          10.0
+        ],
+        [
+          0.8,
+          11.0
+        ],
+        [
+          0.9,
+          13.0
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "I forecast a median of **10 MAFF-numbered poultry-farm cases** by the end of 25 December JST, with a 10th–90th percentile range of **7–13 cases**.\n\n- **Time remaining and baseline:** MAFF’s 14 December update still lists seven cases, leaving 11 calendar days after question close. If no new numbered case is announced, the outcome is 7. The laboratory confirmation of case 7 does not add to the count.\n- **Trend:** The earlier pace of roughly 0.3 cases per day would add about three cases. The lull since 5 December tempers that projection, but case announcements can cluster, and widespread wild-bird detections indicate continued exposure.\n- **Outside view:** No relevant expert or market forecast was found. The comparable cutoff counts were 10 last season and 15 the season before. This season’s recent lull makes 10 the stronger anchor.\n- **Low and high scenarios:** The lull could persist through Christmas, leaving the count at 7. At the high end, several new outbreaks across poultry-producing regions could bring the count to 14 or more. Only new numbered poultry-farm announcements count, not wild-bird detections or related facilities.\n\nPercentile 10: 7\nPercentile 20: 8\nPercentile 40: 9\nPercentile 60: 10\nPercentile 80: 12\nPercentile 90: 13",
+      "critique": "1. **Absolute counts are used as the anchor when the increment is what matters.** The draft says \"10 last season and 15 the season before\" make 10 the stronger anchor. This season already stands at 7 on 14 December. The relevant quantity is the number of cases added between 15 and 25 December, not the end-of-window totals of other seasons.\n   - From the background, 2025–26 went from 8 on 23 December to 10 on 25 December. It had about 5 by 2 December, so it added roughly 2–3 cases over a comparable late-season window.\n   - 2024–25 was far ahead, so its total is a poor guide to this season's increment.\n   - The draft never converts these into increments or checks whether its implied +3 median is consistent with them. It is probably fine, but the reasoning is weak.\n\n2. **The upper tail looks too narrow and is internally inconsistent.** The text says several new outbreaks could push the count to 14 or more, yet the 90th percentile is 13, which is only +6. Japanese HPAI cases cluster, especially within restriction zones and during the December–January acceleration. Wild-bird detections are still rising (58 to 63) and the virus is circulating widely. The base-rate quantities (about 0.3 per day, 11 days) give a mean near 3, but with overdispersion, a +7 to +9 outcome (14–16) has more than 10% probability. The question creator's own \"likely not higher than 22\" suggests a fatter right tail than this.\n\n3. **The lull is overweighted and its length is vague.** \"No new case since 5 December\" is about 9 days, a normal gap early in a season. Cases in 2025–26 also came in bursts with gaps of days to weeks. Treating the lull as grounds to shade down is weakly supported. Meanwhile, P(no new case at all in 11 days) is implied at about 10%, which seems a bit high given continuing wild-bird positives and the seasonal ramp. The low end may be slightly too heavy, though this is a minor point.\n\n4. **The draft does not use the weekday and cadence detail.** 24–25 December are working days and MAFF announces same-day, so there is no timing-based reason to discount late-window cases. The draft mentions this only in passing and does not factor it into the upper tail. The Aichi restriction review on 23 December is also not discussed as a signal either way.\n\nDIRECTION: wider",
+      "final_text": "My median forecast remains **10 MAFF-numbered poultry-farm cases** by the end of 25 December JST. I’ve widened the 10th–90th percentile range to **7–14**.\n\n1. **Anchor on new cases.** The reviewer is right: with seven cases already announced, the forecast is for additions, not a repeat of another season’s total. Last season went from five on 2 December to eight on 23 December and ten on 25 December. That shows how uneven the pace was, but it does not establish the increment for the exact 15–25 December window. I keep a median of three additions, close to the season-to-date pace projected over the roughly 11 days remaining.\n2. **Widen the upper tail modestly.** A 90th percentile of 13 did not rule out 14 or higher. Still, clustered announcements justify allowing more variation than a constant-rate model would. An illustrative overdispersed count model averaging 3.3 additions puts the 90th percentile at 14. Neither the rise from 58 to 63 wild-bird and environmental detections nor the creator’s 22-case guide reliably quantifies that tail.\n3. **Keep the lower tail.** The nine-day gap from 5 to 14 December is a reason not to assume acceleration, but not strong evidence that risk has fallen. A 10th percentile of seven does not imply exactly a 10% chance of no additions; the same model puts it at about 14%.\n4. **Apply no Christmas reporting discount.** Both days are ordinary working days. Negative nearby tests in Toyohashi ease concern about that cluster; the 23 December restriction review itself does not count. Only newly numbered MAFF poultry-farm announcements published by the JST cutoff count.\n\nPercentile 10: 7\nPercentile 20: 8\nPercentile 40: 9\nPercentile 60: 10\nPercentile 80: 12\nPercentile 90: 14",
+      "parsed": [
+        [
+          0.1,
+          7.0
+        ],
+        [
+          0.2,
+          8.0
+        ],
+        [
+          0.4,
+          9.0
+        ],
+        [
+          0.6,
+          10.0
+        ],
+        [
+          0.8,
+          12.0
+        ],
+        [
+          0.9,
+          14.0
+        ]
+      ]
+    }
+  ],
+  "calibration_notes": [],
+  "aggregation": {
+    "declared_percentiles": [
+      [
+        0.0,
+        6.5
+      ],
+      [
+        0.148975,
+        7.5
+      ],
+      [
+        0.29795,
+        8.5
+      ],
+      [
+        0.496375,
+        9.5
+      ],
+      [
+        0.6948,
+        10.5
+      ],
+      [
+        0.81905,
+        11.5
+      ],
+      [
+        0.869125,
+        12.5
+      ],
+      [
+        0.8970776316,
+        13.5
+      ],
+      [
+        0.9029078947,
+        14.5
+      ],
+      [
+        0.9087381579,
+        15.5
+      ],
+      [
+        0.9145684211,
+        16.5
+      ],
+      [
+        0.9203986842,
+        17.5
+      ],
+      [
+        0.9262289474,
+        18.5
+      ],
+      [
+        0.9320592105,
+        19.5
+      ],
+      [
+        0.9378894737,
+        20.5
+      ],
+      [
+        0.9437197368,
+        21.5
+      ],
+      [
+        0.94955,
+        22.5
+      ]
+    ]
+  },
+  "final_prediction": {
+    "declared_percentiles": [
+      [
+        0.0,
+        6.5
+      ],
+      [
+        0.148975,
+        7.5
+      ],
+      [
+        0.29795,
+        8.5
+      ],
+      [
+        0.496375,
+        9.5
+      ],
+      [
+        0.6948,
+        10.5
+      ],
+      [
+        0.81905,
+        11.5
+      ],
+      [
+        0.869125,
+        12.5
+      ],
+      [
+        0.8970776316,
+        13.5
+      ],
+      [
+        0.9029078947,
+        14.5
+      ],
+      [
+        0.9087381579,
+        15.5
+      ],
+      [
+        0.9145684211,
+        16.5
+      ],
+      [
+        0.9203986842,
+        17.5
+      ],
+      [
+        0.9262289474,
+        18.5
+      ],
+      [
+        0.9320592105,
+        19.5
+      ],
+      [
+        0.9378894737,
+        20.5
+      ],
+      [
+        0.9437197368,
+        21.5
+      ],
+      [
+        0.94955,
+        22.5
+      ]
+    ]
+  },
+  "comment": "\n# SUMMARY\n*Question*: How many poultry-farm HPAI cases will Japan have reported in the 2026–27 season by 25 December 2026?\n*Final Prediction*: Probability distribution:\n- 10.00% chance of value below 7.171254\n- 20.00% chance of value below 7.842507\n- 40.00% chance of value below 9.0143\n- 60.00% chance of value below 10.022238\n- 80.00% chance of value below 11.34668\n- 90.00% chance of value below 14.001241\n\n*Total Cost*: $0.6069 (estimated)\n*Time Spent*: 1.79 minutes\n*LLMs*: `{'default': {'original_model': 'openrouter/openai/gpt-6.2-sol', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/openai/gpt-6.2-sol', 'temperature': 0.3, 'timeout': 180}, 'critic': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.3, 'timeout': 180}, 'parser': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 6, 'max_tokens': 4000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.0, 'timeout': 90}, 'summarizer': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 2, 'max_tokens': 2000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.0, 'timeout': 60}, 'researcher': {'original_model': 'openrouter/openai/gpt-6-luna', 'allowed_tries': 6, 'max_tokens': 8000, 'extra_body': {'plugins': [{'id': 'web', 'engine': 'native'}], 'web_search_options': {'search_context_size': 'high'}}, 'model': 'openrouter/openai/gpt-6-luna', 'temperature': 0.3, 'timeout': 180}}`\n*Bot Name*: DebateBot\n\n\n## Report 1 Summary\n### Forecasts\n*Forecaster 1*: Probability distribution:\n- 10.00% chance of value below 7.0\n- 20.00% chance of value below 8.0\n- 40.00% chance of value below 9.0\n- 60.00% chance of value below 10.0\n- 80.00% chance of value below 12.0\n- 90.00% chance of value below 14.0\n\n*Forecaster 2*: Probability distribution:\n- 10.00% chance of value below 7.0\n- 20.00% chance of value below 8.0\n- 40.00% chance of value below 9.0\n- 60.00% chance of value below 10.0\n- 80.00% chance of value below 11.0\n- 90.00% chance of value below 13.0\n\n*Forecaster 3*: Probability distribution:\n- 10.00% chance of value below 7.0\n- 20.00% chance of value below 8.0\n- 40.00% chance of value below 9.0\n- 60.00% chance of value below 10.0\n- 80.00% chance of value below 11.0\n- 90.00% chance of value below 13.0\n\n\n\n### Research Summary\nSummarize research was disabled for this run\n\n\n# RESEARCH\n## Report 1 Research\n### Web search\n### Japan HPAI — briefing for the 25 December 2026 cutoff\n\n**Resolution source and current status.** MAFF’s [2026-season page](https://www.maff.go.jp/j/syouan/douei/tori/r8_hpai_kokunai.html) links its latest status table, dated **14 December 2026, 15:00 JST**. That table lists **seven poultry-farm cases**; related facilities are identified separately. MAFF’s 5 December release numbers Miyazaki as domestic case 7, and its 11 December release confirms the lab result for that same case—not a new farm case. ([maff.go.jp](https://www.maff.go.jp/j/syouan/douei/tori/r8_hpai_kokunai.html))\n\n**Already resolved?** No. The count is seven as of 14 December; the inclusive resolution cutoff is **25 December, Japan Standard Time**. The additional window after the question closes is 15–25 December. MAFF’s press archive shows poultry-case announcements can follow new detections, but I found no fixed date for the next case announcement. ([maff.go.jp](https://www.maff.go.jp/j/press/))\n\n**Recent developments, latest first.**\n- **14 Dec:** MAFF’s latest table records seven poultry cases and 63 wild-bird/environmental detections. The latter indicate broad virus presence but do not count toward resolution. ([maff.go.jp](https://www.maff.go.jp/j/syouan/douei/tori/attach/pdf/r8_hpai_kokunai-54.pdf#page=1))\n- **12 Dec:** Aichi reported all tested nearby farms negative and lifted the outbound-shipping restriction around its two Toyohashi outbreaks; its movement-restriction zone was still scheduled for review on 23 December. ([news.livedoor.com](https://news.livedoor.com/article/detail/33046392/?utm_source=openai))\n- **11 Dec:** MAFF confirmed the 5 December Miyazaki case as HPAI H5N1. ([maff.go.jp](https://www.maff.go.jp/j/press/syouan/douei/261211.html))\n\n**Base rates / context.** By **24 December 2024**, the comparable 2024–25 season had reached **15 cases**; by **25 December 2025**, the 2025–26 season had reached **10**. In the latter season, MAFF later recorded 24 cases in total. These show substantial variation in early-season pace; neither is a direct projection for this season. ([maff.go.jp](https://www.maff.go.jp/j/council/seisaku/tikusan/attach/pdf/241225-6.pdf?utm_source=openai#page=5))\n\n**Scheduled events and expectations.** I found no fixed outbreak-related release, vote, or meeting scheduled before the cutoff, and no relevant prediction-market or expert expectation. MAFF’s case announcements are event-driven. Christmas Eve and Christmas Day are ordinary working days in Japan; the resolution depends on MAFF’s announcement date, not just a detection or confirmation date.\n\n**Sources:**\n- [1](https://www.maff.go.jp/j/syouan/douei/tori/r8_hpai_kokunai.html)\n- [2](https://www.maff.go.jp/j/press/)\n- [3](https://www.maff.go.jp/j/syouan/douei/tori/attach/pdf/r8_hpai_kokunai-54.pdf#page=1)\n- [4](https://news.livedoor.com/article/detail/33046392/?utm_source=openai)\n- [5](https://www.maff.go.jp/j/press/syouan/douei/261211.html)\n- [6](https://www.maff.go.jp/j/council/seisaku/tikusan/attach/pdf/241225-6.pdf?utm_source=openai#page=5)\n\n# FORECASTS\n\n## R1: Forecaster 1 Reasoning\nMy median forecast remains **10 MAFF-numbered poultry-farm cases** by the end of 25 December JST. I’ve widened the 10th–90th percentile range to **7–14**.\n\n1. **Anchor on new cases.** The reviewer is right: with seven cases already announced, the forecast is for additions, not a repeat of another season’s total. Last season went from five on 2 December to eight on 23 December and ten on 25 December. That shows how uneven the pace was, but it does not establish the increment for the exact 15–25 December window. I keep a median of three additions, close to the season-to-date pace projected over the roughly 11 days remaining.\n2. **Widen the upper tail modestly.** A 90th percentile of 13 did not rule out 14 or higher. Still, clustered announcements justify allowing more variation than a constant-rate model would. An illustrative overdispersed count model averaging 3.3 additions puts the 90th percentile at 14. Neither the rise from 58 to 63 wild-bird and environmental detections nor the creator’s 22-case guide reliably quantifies that tail.\n3. **Keep the lower tail.** The nine-day gap from 5 to 14 December is a reason not to assume acceleration, but not strong evidence that risk has fallen. A 10th percentile of seven does not imply exactly a 10% chance of no additions; the same model puts it at about 14%.\n4. **Apply no Christmas reporting discount.** Both days are ordinary working days. Negative nearby tests in Toyohashi ease concern about that cluster; the 23 December restriction review itself does not count. Only newly numbered MAFF poultry-farm announcements published by the JST cutoff count.\n\nPercentile 10: 7\nPercentile 20: 8\nPercentile 40: 9\nPercentile 60: 10\nPercentile 80: 12\nPercentile 90: 14\n\n**Reviewer critique considered before the final answer:**\n1. **Absolute counts are used as the anchor when the increment is what matters.** The draft says \"10 last season and 15 the season before\" make 10 the stronger anchor. This season already stands at 7 on 14 December. The relevant quantity is the number of cases added between 15 and 25 December, not the end-of-window totals of other seasons.\n- From the background, 2025–26 went from 8 on 23 December to 10 on 25 December. It had about 5 by 2 December, so it added roughly 2–3 cases over a comparable late-season window.\n- 2024–25 was far ahead, so its total is a poor guide to this season's increment.\n- The draft never converts these into increments or checks whether its implied +3 median is consistent with them. It is probably fine, but the reasoning is weak.\n\n2. **The upper tail looks too narrow and is internally inconsistent.** The text says several new outbreaks could push the count to 14 or more, yet the 90th percentile is 13, which is only +6. Japanese HPAI cases cluster, especially within restriction zones and during the December–January acceleration. Wild-bird detections are still rising (58 to 63) and the virus is circulating widely. The base-rate quantities (about 0.3 per day, 11 days) give a mean near 3, but with overdispersion, a +7 to +9 outcome (14–16) has more than 10% probability. The question creator's own \"likely not higher than 22\" suggests a fatter right tail than this.\n\n3. **The lull is overweighted and its length is vague.** \"No new case since 5 December\" is about 9 days, a normal gap early in a season. Cases in 2025–26 also came in bursts with gaps of days to weeks. Treating the lull as grounds to shade down is weakly supported. Meanwhile, P(no new case at all in 11 days) is implied at about 10%, which seems a bit high given continuing wild-bird positives and the seasonal ramp. The low end may be slightly too heavy, though this is a minor point.\n\n4. **The draft does not use the weekday and cadence detail.** 24–25 December are working days an …[truncated]\n\n\n## R1: Forecaster 2 Reasoning\n**Forecast: 9 poultry-farm cases, with a 10th–90th percentile range of 7–13.** I’m widening the upper tail without raising the median.\n\n1. **Upper tail — widen.** Outbreaks can cluster, but P90 of 12 was never a cap: it allowed up to 10% probability above 12. The 63 wild-bird and environmental detections indicate continued exposure, but the briefing does not establish an unusually fast pace, greater farm risk from H5N9, or imminent cases in restriction zones. The creator’s 22 is not a cap.\n2. **Rate — clarify, not raise.** Seven in 24 days projects 3.2 more cases in 11 days; seven over the roughly 33 days through 14 December projects 2.3. My mean of 2.7 balances the lull against the chance of a burst.\n3. **Base rates — use, but don’t extrapolate.** The 2025 season added two cases on 24–25 December, so the current lull is not decisive. Its later cases fall outside this cutoff. The 2024 count of 15 shows a higher total is possible, not that this season is on that trajectory.\n4. **No new cases — make the model explicit.** An illustrative mixture for additional cases—80% Poisson with mean 2, 20% Poisson with mean 5.5—gives about 11% each to staying at 7 and reaching 13 or more.\n5. **Resolution — clarify.** Only numbered MAFF suspected-case announcements through 25 December JST count. MAFF normally announces on the day of a positive genetic test, and 24–25 December are ordinary workdays. The 11 December lab confirmation did not add a case.\n\nPercentile 10: 7\nPercentile 20: 8\nPercentile 40: 9\nPercentile 60: 10\nPercentile 80: 11\nPercentile 90: 13\n\n**Reviewer critique considered before the final answer:**\n1. **The upper tail is probably too narrow.** The 10th–90th range of 7–12 means at most 5 new cases in 11 days.\n- Japanese poultry counts are overdispersed and cluster. In 2024–25 the count reached 15 by 24 December, with a strong late-December push.\n- This season has 63 wild-bird or environmental detections by 14 December, already well ahead of the usual pace for the date. It also involves a novel H5N9 subtype across several regions.\n- Several farms are still within restriction zones, so a 6–8 case jump is plausible and a 13+ outcome is not remote. The draft itself says \"13 or more\" is possible, yet its P90 of 12 leaves almost no mass there.\n- The question creator's \"likely not higher than 22\" is a weak signal, but it suggests the creator expected a fatter right tail.\n\n2. **The rate arithmetic is loose and leans low.**\n- \"7 in 24 days\" gives about 0.29/day, which over 11 days is about 3.2 additional cases, not \"2–3\".\n- The draft averages that down to 2.7 because of the lull. It never states the rate it actually uses, and it does not justify discounting the clustering and December-acceleration evidence it cites itself.\n- A median of about 9.5 therefore rests on an implicit rate near 0.2/day without saying so.\n\n3. **The base-rate use is selective.** The draft cites 10 (2025) and 15 (2024) at about 25 December as \"variation\" but does not use them.\n- Both seasons accelerated in the second half of December. For example, 2025–26 went from 5 on 2 December to 8 on 23 December and then 12 by 30 December.\n- A quiet 9 days is real evidence of a lull, but Japanese outbreaks are bursty, and the draft's own cited curves show lulls ending abruptly. The draft overweights the lull relative to the seasonal acceleration into late December and January.\n\n4. **The \"no new cases\" probability (about 11%) is stated without a model.** A Poisson rate of 0.2/day gives about 11%. With overdispersion, a quiet stretch could last longer, so the probability could be high …[truncated]\n\n\n## R1: Forecaster 3 Reasoning\n**Central forecast: 9–10 cases.** MAFF’s 14 December update lists seven numbered poultry-farm cases, with 11 full reporting days left through 25 December JST. Only newly numbered MAFF poultry-farm announcements count—not wild-bird detections, related facilities, or lab confirmations of existing cases.\n\n1. **Upper tail: widen modestly.** P90 of 12 did not rule out 13 or more. Still, four announcements in seven days in late December 2025 show how quickly the count can rise, and widespread wild-bird detections support the possibility of outbreaks elsewhere. I raise P90 to 13. Neither the historical counts nor the creator’s likely ceiling of 22 establishes a P90 of 14–15.\n2. **Lower tail: keep it.** P10 of 7 means **at least** a 10% chance of no new announcements, not at most 10%. The nine-day lull and negative tests around Toyohashi support a meaningful chance of staying at seven, but do not persuade me it reaches 20%.\n3. **Historical comparisons: clarify their role.** I give more weight to the current count and pace than to either historical total. The 2025 finish at 10 is a useful cross-check; the 2024 count of 15 by 24 December shows between-season variation, not how many cases to expect from today’s starting point.\n4. **Pace: clarify the denominator.** The early pace of about 0.3 per day projects 3.3 more cases. Including the lull, seven cases over 33 calendar days projects about 2.3 more over 11 days, supporting the unchanged central forecast.\n\nPercentile 10: 7\nPercentile 20: 8\nPercentile 40: 9\nPercentile 60: 10\nPercentile 80: 11\nPercentile 90: 13\n\n**Reviewer critique considered before the final answer:**\n1. **The upper tail is too narrow and contradicts the draft's own text.** The draft says a cluster could take the count to \"13 or more\" and that it is allowing extra upper-tail risk. Yet P90 is 12, which is only 5 new cases in 11 days. Cases are strongly clustered and overdispersed:\n- In 2025–26, four cases fell in the 7 days from 24 to 30 December.\n- In 2024–25, 15 cases had been announced by 24 December.\n- Seasons usually accelerate in late December.\n\nThe wild-bird signal is also strong, with 63 detections, about 25 of them in Hokkaido. A Poisson-like spread around a mean of about 2.5 additional cases, as the draft implies, understates this. P80 of 11 and P90 of 12 look too tight. A P90 near 14–15 would be more consistent with the draft's stated reasoning and with the question creator's \"likely ≤22\" framing.\n\n2. **The lower tail may be too thin.** P10 of 7 means at most a 10% chance of no new case in 11 days. The 9-day lull since 5 December and the lifting of Aichi's shipping restrictions after negative tests both point to a quiet spell. If the rate is about 0.15–0.2 per day, P(0) is roughly 10–20%. Both-sided overdispersion, with a fat zero and a fat right tail, argues for P10 = 7 and P20 = 7 or 8 alongside a much higher P90. The draft instead compresses the whole distribution toward 9–10.\n\n3. **The base-rate use is loose.** The draft cites 10 by 25 December 2025 and 15 by 24 December 2024 as \"context\" but does not use them. The 2025–26 analogue implies roughly +2 to +5 from a similar early-December position. The draft's median of 9–10 sits between the analogues, but it does not say how it weighed them. The two prior seasons had very different December paces, which supports a wider interval rather than a tight 7–12 band.\n\n4. **Minor: the pace arithmetic is inconsistent.** \"2–3 more\" at a pace of 0.3 per day over 11 days is about 3.3 cases, not 2–3. The draft discounts this for the lull, but it does not state the discount, and its median of 9–10 is int …[truncated]\n\n\n\n# METHOD\n3 independent chains of forecaster (openrouter/openai/gpt-6.2-sol) → critic (openrouter/anthropic/claude-sonnet-5.5) → revision; final = median across chains, then calibration guard-rails.\n\nCalibration applied to the final forecast:\n- No adjustment needed.",
+  "submitted": true,
+  "cost_usd": 0.6069,
+  "seconds": 116.8
+}
