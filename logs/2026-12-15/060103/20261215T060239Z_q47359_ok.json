@@ -1,0 +1,314 @@
+{
+  "question_id": 47359,
+  "post_id": 47108,
+  "url": "https://www.metaculus.com/questions/47108",
+  "type": "DiscreteQuestion",
+  "title": "How many Sheveluch volcanic ash advisories will Tokyo VAAC itself issue between 00:00 UTC on 24 December and 23:59 UTC on 25 December 2026?",
+  "background": "Sheveluch (Shiveluch) is a volcano in northern Kamchatka, Russia (56.64° N, 161.32° E; summit 3,283 m; CAVW #300270; see http://kvert.febras.net/volc?lang=en&name=Sheveluch). It has been in a sustained explosive-extrusive eruption with lava-dome growth. As of 10–11 December 2026 KVERT kept its aviation colour code at ORANGE, warning that ash explosions up to 12 km a.s.l. could occur at any time; satellite data showed explosions sending ash up to 11 km a.s.l. on 4, 7, 8 and 10 December and up to 8 km on 6 December, with plumes extending up to 1,400 km from the volcano.\n\nBecause Kamchatka lies in Tokyo's area of responsibility, the Tokyo VAAC (run by JMA) issues Volcanic Ash Advisories (VAA) for Sheveluch, and the adjacent Anchorage VAAC also issues advisories when ash drifts east/north across its area. Tokyo re-transmits Anchorage's Sheveluch advisories on its own list; those relayed entries are flagged \"_AN_\" in the text-file name and read \"VAAC: ANCHORAGE\", and they carry Anchorage's own advisory numbers rather than Tokyo's.\n\nRecent Tokyo-originated Sheveluch advisories (advisory numbers 2026/xxx, all times UTC): 2026/364 on 31 October; 2026/375–377 on 16 November; 2026/378 on 18 November; 2026/379 on 19 November; then 2026/389 and 2026/390 on 4 December; 2026/395 (04:05Z) and 2026/398 (11:50Z) on 6 December; 2026/399–400 on 7 December; 2026/401, 403 and 404 (21:00Z) on 8 December; and 2026/405 (12:34Z), 406 (15:00Z) and 407 (16:46Z) on 10 December. That is roughly 2–3 Tokyo advisories on an active day, versus about 1 per day in mid-November. Tokyo issued none of its own advisories on 5, 9 or 11 December, when the list showed only relayed Anchorage entries (Anchorage numbers 2026/286 on 5 December, 295–296 on 8 December, 297–300 on 9 December, 305 on 10 December, 306–307 on 11 December). Tokyo advisory 2026/407 (10 December 16:46Z) ended with \"NXT ADVISORY: NO FURTHER ADVISORIES\" and noted that Tokyo had transferred responsibility for that event to VAAC Anchorage, so the Tokyo-originated count depends on new explosive activity producing fresh ash in Tokyo's area of responsibility.\n\nThe Tokyo VAAC list page shows each advisory's issuance Date Time, volcano, area and advisory number with a link to the advisory text, and retains at least the current month of entries. Counts are therefore directly checkable from a single page, with the annual archive as a backup.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "resolution_criteria": "This question resolves using the Tokyo VAAC (Japan Meteorological Agency) \"Volcanic Ash Advisories\" list at https://www.data.jma.go.jp/vaac/data/vaac_list.html. The resolved value is the number of entries on that list for which the Volcano is SHEVELUCH, the listed Date Time is from 00:00 UTC on 24 December 2026 up to but not including 00:00 UTC on 26 December 2026, and the linked VAA text lists \"VAAC: TOKYO\" in its VAAC field. Entries for SHEVELUCH whose text-file name contains \"_AN_\" and whose VAAC field reads \"VAAC: ANCHORAGE\" — Tokyo's re-transmission of advisories issued by VAAC Anchorage — do not count. Each distinct Tokyo advisory number counts once, and a corrected or amended advisory issued under a new advisory number counts as an additional advisory. The answer is that count (e.g., if four qualifying Tokyo advisories appear in the window, the question resolves as 4).",
+  "fine_print": "If the relevant entries are no longer displayed on the rolling list at resolution time, the count is taken instead from the Tokyo VAAC 2026 archive at https://www.data.jma.go.jp/vaac/data/Archives/2026_vaac_list.html once that page includes the 24–25 December 2026 entries, and resolution waits until it does.",
+  "close_time": "2026-12-15T08:56:13+00:00",
+  "scheduled_resolution_time": "2026-12-26T12:00:00+00:00",
+  "tournaments": [
+    "minibench"
+  ],
+  "run_started_utc": "2026-12-15T06:01:28.953108+00:00",
+  "bounds": {
+    "lower": "-0.5",
+    "upper": "20.5",
+    "open_lower": false,
+    "open_upper": true,
+    "unit": "advisories"
+  },
+  "previous_failures": 0,
+  "research_sources": {
+    "Web search": "## Briefing — Sheveluch / Tokyo VAAC\n\n- **Resolution source, latest status (14 December 2026):** The JMA Tokyo VAAC list was updated at **11:54 UTC on 14 December**. Its latest Sheveluch entry is advisory **2026/415**, issued at 11:50 UTC; the text identifies **VAAC: TOKYO**. It says ash was not identifiable in satellite imagery and “NO FURTHER ADVISORIES.” ([data.jma.go.jp](https://www.data.jma.go.jp/vaac/data/vaac_list.html))\n- **Resolved?** No. The specified counting window—**00:00 UTC 24 December through 23:59 UTC 25 December 2026**—is still in the future as of 15 December. The list currently cannot determine the answer.\n- **Recent activity, latest first:** Tokyo issued three Sheveluch advisories on 14 December (2026/413–415), one on 13 December (2026/412), and four on 12 December (2026/408–411). The 14 December 00:00 and 06:00 texts reported continuing ash emissions; the 11:50 text ended that event with no further advisories. ([data.jma.go.jp](https://www.data.jma.go.jp/vaac/data/vaac_list.html))\n- **Recent eruption reporting:** The latest Smithsonian/USGS weekly report located covers **3–9 December**. It reports continuing lava effusion and explosive activity, including ash plumes to 11 km on 4 and 7 December and 10.3 km on 8 December. KVERT briefly raised the aviation colour code to Red on 4 December, then lowered it to Orange that day. ([volcano.si.edu](https://volcano.si.edu/showreport.cfm?gvpvar=GVP.WVAR20261203-300270&utm_source=openai))\n- **Base-rate context:** The recent JMA list shows **eight Tokyo-originated advisories over 12–14 December**, with daily counts of 4, 1, and 3. Those few active days are a useful near-term reference, not a stable long-run rate; advisories can also be issued when ash is no longer identifiable, as 2026/415 illustrates. ([data.jma.go.jp](https://www.data.jma.go.jp/vaac/data/vaac_list.html))\n- **Scheduled events / expectations:** I found no specific scheduled event before resolution that would determine the count, and no relevant public prediction-market or expert count expectation. The VAAC list and subsequent advisory texts are the direct resolution records.\n\n**Sources:**\n- [1](https://www.data.jma.go.jp/vaac/data/vaac_list.html)\n- [2](https://volcano.si.edu/showreport.cfm?gvpvar=GVP.WVAR20261203-300270&utm_source=openai)"
+  },
+  "chains": [
+    {
+      "mode": "debate",
+      "draft": "My central forecast is **3–4 Tokyo-issued advisories**. The window starts about nine days after the forecast closes and runs for 48 hours. If the quiet state at the end of the 14 December advisory persists, the count is zero. If the broader 4–14 December pace persists, 20 advisories over 11 days implies about 4 in the window; the faster 12–14 December pace implies about 5.\n\nKVERT’s Orange alert supports the possibility of renewed ash emissions but does not predict their timing. There is no specific expert or market count forecast in the briefing. The main downside is a lull or ash that mostly generates Anchorage advisories, which do not count. The upside is several fresh explosions or a persistent plume that requires repeated Tokyo updates, making 8 or more plausible.\n\nPercentile 10: 0\nPercentile 20: 1\nPercentile 40: 2\nPercentile 60: 4\nPercentile 80: 6\nPercentile 90: 8",
+      "critique": "1. **Cherry-picked base rate (most important).** The draft's \"about 4\" comes from 4–14 December, which is the most active stretch in the data. The briefing's longer record is much sparser.\n   - From 31 October to 14 December there are about 26 Tokyo advisories in 45 days, roughly 0.6 per day. That implies about 1 to 1.5 in a 48-hour window.\n   - Within that record, 31 October, 16–19 November and early December are separate bursts with long gaps. One advisory per day in mid-November was typical.\n   - Eruptive activity is clustered, so the 4–14 December pace should not be projected 9–11 days ahead without heavy discounting.\n\n2. **P(0) is too low for a clustered process.** The draft puts P(0) at about 10–15%.\n   - Tokyo issued zero advisories on 5, 9 and 11 December even inside the active burst.\n   - It issued none on most days in November.\n   - If activity is in a lull on 24–25 December, the count is zero. If an event is handled by Anchorage, the count is also zero, because Tokyo transfers responsibility on some events, as it did with 2026/407.\n   - A zero probability of around 25–35% looks more defensible than 10–15%.\n\n3. **Mixture structure not modelled.** The outcome is effectively a mix of a \"quiet\" regime (0–1 advisories) and an \"active\" regime (3–8).\n   - The draft's smooth percentiles (0, 1, 2, 4, 6, 8) sit mostly in the active regime and ignore the quiet one.\n   - The 40th percentile of 2 and 60th of 4 imply a median of about 3, which looks high given the long-run rate.\n\n4. **Minor.** The \"20 in 11 days\" arithmetic checks out. The upper tail (8 at the 90th percentile) is reasonable, since four advisories on a single day (12 December) has already happened. The issue is the lower and middle mass, not the tail.\n\nDIRECTION: lower",
+      "final_text": "1. **Base rate — partly right.** The listed October–December examples total 26, but the briefing does not establish that the earlier record is complete. I would not treat 26 in 45 days as a measured long-run rate. Still, 20 in 11 days reflects an active stretch, so I’m discounting that pace for a window starting nine days after close.\n2. **Zero advisories — right to raise the probability.** Tokyo had three zero days even during 4–14 December. Given the clustering, I put roughly 25–30% on zero. Anchorage relays do not count, but a handoff does not erase any qualifying Tokyo advisories already issued in the window.\n3. **Quiet versus active periods — right in substance.** I’m shifting the middle forecast down to about 2 advisories. A lull can yield 0–1, while sustained emissions can prompt several Tokyo updates. The original percentile spacing alone did not rule out such a mixture.\n4. **Arithmetic and upper tail — agree.** The December tally is 20 in 11 days. Eight remains plausible if two active days coincide, though four advisories on one day does not establish how often that happens.\n\nBoth exact lower quantiles are zero; the fractional 20th percentile is a display convention to satisfy the strictly increasing format, not a possible count.\n\nPercentile 10: 0\nPercentile 20: 0.5\nPercentile 40: 1\nPercentile 60: 3\nPercentile 80: 5\nPercentile 90: 8",
+      "parsed": [
+        [
+          0.1,
+          0.0
+        ],
+        [
+          0.2,
+          0.5
+        ],
+        [
+          0.4,
+          1.0
+        ],
+        [
+          0.6,
+          3.0
+        ],
+        [
+          0.8,
+          5.0
+        ],
+        [
+          0.9,
+          8.0
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "My median forecast is **3 Tokyo-issued advisories**. The 48-hour window starts about nine days after the forecast closes, so the recent advisory rate is more informative than the status of any one ash plume.\n\nIf no fresh ash requires a Tokyo advisory, the count is **0**: the latest Tokyo advisory closed its episode, and Anchorage relays do not count. If the recent pace continues, the 20 Tokyo advisories over 4–14 December imply about **4** in 48 hours; the more active 12–14 December stretch implies about **5**. I put the median below those rates because activity is episodic and earlier weeks were quieter.\n\nThe KVERT warning supports continued explosive activity but does not predict the timing or number of advisories. The supplied research identifies no market forecast or expert count estimate. A quiet two-day stretch, or rapid handoffs to Anchorage, would produce a low count; repeated explosions or a persistent plume requiring frequent Tokyo updates could push the count to **8 or more**.\n\nPercentile 10: 0\nPercentile 20: 1\nPercentile 40: 2\nPercentile 60: 3\nPercentile 80: 5\nPercentile 90: 7",
+      "critique": "1. **The draft underweights the chance of zero.** The research shows Tokyo advisories are bursty.\n   - From 31 Oct to 14 Dec (about 45 days), Tokyo issued Sheveluch advisories on only about 12 days: 31 Oct; 16, 18 and 19 Nov; 4, 6, 7, 8, 10, 12, 13 and 14 Dec.\n   - There were long gaps with none: 19 Nov to 4 Dec, and 31 Oct to 16 Nov.\n   - Even within the active December stretch, 5, 9 and 11 Dec had zero Tokyo advisories.\n   - The window is 9–10 days out, so persistence of the current active spell is weak evidence. The probability of at least one Tokyo advisory in a 48-hour window looks closer to 50–65% than to the roughly 85–90% implied by the draft's p10 = 0 and p20 = 1. A P(0) of about 30% or more seems more defensible.\n\n2. **The median of 3 leans on the hottest recent days.** The 20 advisories over 4–14 Dec (about 3.6 per 48 hours) come from a short, intense eruptive phase. Over the longer window the per-day rate is much lower, closer to 0.5 per day. The draft says it discounted for this, but p40 = 2, p60 = 3 and p80 = 5 barely do so. Conditional on activity, 2–4 is plausible. Unconditionally, though, the distribution is bimodal, with a large mass at 0–1 and a long tail.\n\n3. **The handoff-to-Anchorage mechanism is mentioned but not used.** Advisories 407 and 415 both ended with \"NO FURTHER ADVISORIES\", and Tokyo hands events off to Anchorage. A single event therefore often yields only 1–4 Tokyo advisories and then stops. That supports a lumpy count rather than a smooth rate. Several of the 12 Dec–14 Dec advisories may belong to just 2–3 events, so counting per event is more appropriate than per day.\n\n4. **The upper tail is reasonable.** p90 = 7 is fine given 4 advisories in one day on 12 Dec. I see no problem with the dates, units or entity counting, and the 20-advisory arithmetic checks out.\n\nDIRECTION: lower",
+      "final_text": "**Updated median: 2 Tokyo-issued advisories.**\n\n1. **Zero was underweighted.** I raise its probability to about 30%. Advisories cluster, and the latest episode ended nine days before the forecast window. But the October–November examples are not a complete daily record, so gaps between listed advisories do not establish that Tokyo issued none.\n2. **The median comes down from 3 to 2.** The 20 listed Tokyo advisories over 4–14 December imply about 3.6 per 48 hours. That active stretch is useful evidence, but a quiet window is more likely than the draft allowed.\n3. **Handoffs matter, but not every closure is a handoff.** Advisory 407 explicitly transferred responsibility to Anchorage; 415 ended after ash was no longer identifiable in satellite imagery. Both show how a run of Tokyo updates can end. Only distinct Tokyo advisory numbers issued in the window count; Anchorage relays do not.\n4. **I retain 7 at the 90th percentile.** Four advisories on 12 December show how quickly updates can accumulate, even though most two-day windows should have fewer.\n\nThe exact 10th and 20th percentiles are both 0. The 0.1 below is solely a formatting adjustment to make the lines strictly increasing.\n\nPercentile 10: 0\nPercentile 20: 0.1\nPercentile 40: 1\nPercentile 60: 2\nPercentile 80: 4\nPercentile 90: 7",
+      "parsed": [
+        [
+          0.1,
+          0.0
+        ],
+        [
+          0.2,
+          0.1
+        ],
+        [
+          0.4,
+          1.0
+        ],
+        [
+          0.6,
+          2.0
+        ],
+        [
+          0.8,
+          4.0
+        ],
+        [
+          0.9,
+          7.0
+        ]
+      ]
+    },
+    {
+      "mode": "debate",
+      "draft": "My central forecast is **3–4 Tokyo-issued advisories** over the 48-hour window. Only distinct advisory numbers issued by Tokyo count; Anchorage relays do not.\n\n- **Time remaining and no-change case:** The window starts about nine days after the forecast closes. Tokyo ended its latest advisory sequence on 14 December. If no fresh ash prompts another Tokyo advisory before or during the window, the count will be **0**.\n- **If recent activity continues:** Tokyo issued eight advisories on 12–14 December, a pace that would yield about **5** in 48 hours. That was an active stretch, though, and the earlier December record includes several days with no Tokyo advisories. I put the central forecast below that recent pace.\n- **Expert and market expectations:** KVERT’s Orange alert supports the possibility of renewed explosions, but it does not predict their timing. The supplied research identifies no market or expert forecast for the count.\n- **Low and high scenarios:** An erupting volcano can still yield **0–1** Tokyo advisories if it produces little fresh ash during the window or responsibility passes quickly to Anchorage. Sustained emissions or several distinct explosions could instead generate **8 or more** through repeated updates.\n\nPercentile 10: 0\nPercentile 20: 1\nPercentile 40: 2\nPercentile 60: 4\nPercentile 80: 6\nPercentile 90: 8",
+      "critique": "1. **P(0) looks understated.** The window opens 9 days after the question closes, and Tokyo's last sequence ended on 14 December with \"NO FURTHER ADVISORIES.\" The draft itself says the no-fresh-ash case gives 0, yet its percentiles put P(0) at only about 10–20%. The list history shows strong clustering:\n   - Between 31 Oct and 3 Dec, Tokyo issued advisories on only 4 days (31 Oct, 16, 18 and 19 Nov).\n   - Roughly 14 days passed without any Tokyo advisory (1–15 Nov, 20 Nov–3 Dec).\n   - Even in the busy 4–14 Dec stretch, 5, 9 and 11 Dec had none.\n   \n   Whether the current active phase will persist 9–10 days out is uncertain. I think P(0) is closer to 25–35%, so p10 = 0 and p20 = 1 are probably too high at the low end.\n\n2. **The draft treats the recent pace as the active-case rate without checking it against the data.** During the active phase, 2-day Tokyo counts ran about 3–5. That supports a conditional median of 3–5, but the draft blends this with the zero case unclearly.\n   - The \"3–4 central\" does not match its own percentiles, where p40–p60 is 2–4.\n   - The draft never says what probability it assigns to the active versus quiescent regime. That mixture drives the answer, and the draft treats it as a smooth distribution.\n\n3. **Minor: the draft over-reads the relay mechanism.** It says responsibility \"passes quickly to Anchorage\" as a low-count scenario. The research shows Tokyo can reissue its own advisories within a day or two of such a hand-off (407 on 10 Dec, then 408–411 on 12 Dec). The hand-off therefore does not suppress later Tokyo counts. The draft's reasoning here is loose, but the effect on the forecast is small.\n\n4. **Upper tail is fine.** p90 = 8 is consistent with the maximum of about 4 per day and the question creator's \"likely ≤20.\" I found no overconfidence problem there.\n\nDIRECTION: lower",
+      "final_text": "My best single-number forecast is **3 Tokyo-issued advisories**. Only distinct SHEVELUCH advisory numbers with `VAAC: TOKYO` and a listed issuance time inside the 24–25 December UTC window count; Anchorage relays do not.\n\n1. **Zero was understated.** The earlier two-week gaps and the three zero days even during 4–14 December support raising my probability of zero to about **30%**. The 14 December “NO FURTHER ADVISORIES” ended that sequence; it is not itself strong evidence about the target window nine days after close.\n2. **The active case needed to be separated out.** Rolling two-day totals within 4–14 December were **2–5**, mostly **3–5**. I put about **70%** on at least one qualifying advisory, with a conditional median around **4**. Including the zero case lowers the overall median to about **3**.\n3. **The handoff argument was too broad.** A transfer can end Tokyo updates for that event, but it does not prevent new Tokyo advisories. Tokyo issued four on 12 December after the 10 December handoff.\n4. **I retain 8 at the 90th percentile.** It is a plausible high-end outcome if activity prompts frequent updates across both days. Four in one recent day is an observation, not a cap, and 20 is not a resolution limit.\n\nWith about 30% probability at zero, the literal 10th and 20th percentiles are both zero. I report 1 at the 20th solely to satisfy the required strictly increasing whole-count format.\n\nPercentile 10: 0\nPercentile 20: 1\nPercentile 40: 2\nPercentile 60: 3\nPercentile 80: 5\nPercentile 90: 8",
+      "parsed": [
+        [
+          0.1,
+          0.0
+        ],
+        [
+          0.2,
+          1.0
+        ],
+        [
+          0.4,
+          2.0
+        ],
+        [
+          0.6,
+          3.0
+        ],
+        [
+          0.8,
+          5.0
+        ],
+        [
+          0.9,
+          8.0
+        ]
+      ]
+    }
+  ],
+  "calibration_notes": [],
+  "aggregation": {
+    "declared_percentiles": [
+      [
+        0.0,
+        -0.5
+      ],
+      [
+        0.1982761905,
+        0.5
+      ],
+      [
+        0.446002381,
+        1.5
+      ],
+      [
+        0.5453785714,
+        2.5
+      ],
+      [
+        0.6447547619,
+        3.5
+      ],
+      [
+        0.7441309524,
+        4.5
+      ],
+      [
+        0.8105404762,
+        5.5
+      ],
+      [
+        0.8439833333,
+        6.5
+      ],
+      [
+        0.8774261905,
+        7.5
+      ],
+      [
+        0.8963637143,
+        8.5
+      ],
+      [
+        0.9007959048,
+        9.5
+      ],
+      [
+        0.9052280952,
+        10.5
+      ],
+      [
+        0.9096602857,
+        11.5
+      ],
+      [
+        0.9140924762,
+        12.5
+      ],
+      [
+        0.9185246667,
+        13.5
+      ],
+      [
+        0.9229568571,
+        14.5
+      ],
+      [
+        0.9273890476,
+        15.5
+      ],
+      [
+        0.9318212381,
+        16.5
+      ],
+      [
+        0.9362534286,
+        17.5
+      ],
+      [
+        0.940685619,
+        18.5
+      ],
+      [
+        0.9451178095,
+        19.5
+      ],
+      [
+        0.94955,
+        20.5
+      ]
+    ]
+  },
+  "final_prediction": {
+    "declared_percentiles": [
+      [
+        0.0,
+        -0.5
+      ],
+      [
+        0.1982761905,
+        0.5
+      ],
+      [
+        0.446002381,
+        1.5
+      ],
+      [
+        0.5453785714,
+        2.5
+      ],
+      [
+        0.6447547619,
+        3.5
+      ],
+      [
+        0.7441309524,
+        4.5
+      ],
+      [
+        0.8105404762,
+        5.5
+      ],
+      [
+        0.8439833333,
+        6.5
+      ],
+      [
+        0.8774261905,
+        7.5
+      ],
+      [
+        0.8963637143,
+        8.5
+      ],
+      [
+        0.9007959048,
+        9.5
+      ],
+      [
+        0.9052280952,
+        10.5
+      ],
+      [
+        0.9096602857,
+        11.5
+      ],
+      [
+        0.9140924762,
+        12.5
+      ],
+      [
+        0.9185246667,
+        13.5
+      ],
+      [
+        0.9229568571,
+        14.5
+      ],
+      [
+        0.9273890476,
+        15.5
+      ],
+      [
+        0.9318212381,
+        16.5
+      ],
+      [
+        0.9362534286,
+        17.5
+      ],
+      [
+        0.940685619,
+        18.5
+      ],
+      [
+        0.9451178095,
+        19.5
+      ],
+      [
+        0.94955,
+        20.5
+      ]
+    ]
+  },
+  "comment": "\n# SUMMARY\n*Question*: How many Sheveluch volcanic ash advisories will Tokyo VAAC itself issue between 00:00 UTC on 24 December and 23:59 UTC on 25 December 2026?\n*Final Prediction*: Probability distribution:\n- 10.00% chance of value below 0.004347\n- 20.00% chance of value below 0.506959\n- 40.00% chance of value below 1.314302\n- 60.00% chance of value below 3.049643\n- 80.00% chance of value below 5.341281\n- 90.00% chance of value below 9.320426\n\n*Total Cost*: $0.4256 (estimated)\n*Time Spent*: 1.05 minutes\n*LLMs*: `{'default': {'original_model': 'openrouter/openai/gpt-6.2-sol', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/openai/gpt-6.2-sol', 'temperature': 0.3, 'timeout': 180}, 'critic': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 6, 'max_tokens': 8000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.3, 'timeout': 180}, 'parser': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 6, 'max_tokens': 4000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.0, 'timeout': 90}, 'summarizer': {'original_model': 'openrouter/anthropic/claude-sonnet-5.5', 'allowed_tries': 2, 'max_tokens': 2000, 'model': 'openrouter/anthropic/claude-sonnet-5.5', 'temperature': 0.0, 'timeout': 60}, 'researcher': {'original_model': 'openrouter/openai/gpt-6-luna', 'allowed_tries': 6, 'max_tokens': 8000, 'extra_body': {'plugins': [{'id': 'web', 'engine': 'native'}], 'web_search_options': {'search_context_size': 'high'}}, 'model': 'openrouter/openai/gpt-6-luna', 'temperature': 0.3, 'timeout': 180}}`\n*Bot Name*: DebateBot\n\n\n## Report 1 Summary\n### Forecasts\n*Forecaster 1*: Probability distribution:\n- 10.00% chance of value below 0.0\n- 20.00% chance of value below 1.0\n- 40.00% chance of value below 2.0\n- 60.00% chance of value below 3.0\n- 80.00% chance of value below 5.0\n- 90.00% chance of value below 8.0\n\n*Forecaster 2*: Probability distribution:\n- 10.00% chance of value below 0.0\n- 20.00% chance of value below 0.1\n- 40.00% chance of value below 1.0\n- 60.00% chance of value below 2.0\n- 80.00% chance of value below 4.0\n- 90.00% chance of value below 7.0\n\n*Forecaster 3*: Probability distribution:\n- 10.00% chance of value below 0.0\n- 20.00% chance of value below 0.5\n- 40.00% chance of value below 1.0\n- 60.00% chance of value below 3.0\n- 80.00% chance of value below 5.0\n- 90.00% chance of value below 8.0\n\n\n\n### Research Summary\nSummarize research was disabled for this run\n\n\n# RESEARCH\n## Report 1 Research\n### Web search\n### Briefing — Sheveluch / Tokyo VAAC\n\n- **Resolution source, latest status (14 December 2026):** The JMA Tokyo VAAC list was updated at **11:54 UTC on 14 December**. Its latest Sheveluch entry is advisory **2026/415**, issued at 11:50 UTC; the text identifies **VAAC: TOKYO**. It says ash was not identifiable in satellite imagery and “NO FURTHER ADVISORIES.” ([data.jma.go.jp](https://www.data.jma.go.jp/vaac/data/vaac_list.html))\n- **Resolved?** No. The specified counting window—**00:00 UTC 24 December through 23:59 UTC 25 December 2026**—is still in the future as of 15 December. The list currently cannot determine the answer.\n- **Recent activity, latest first:** Tokyo issued three Sheveluch advisories on 14 December (2026/413–415), one on 13 December (2026/412), and four on 12 December (2026/408–411). The 14 December 00:00 and 06:00 texts reported continuing ash emissions; the 11:50 text ended that event with no further advisories. ([data.jma.go.jp](https://www.data.jma.go.jp/vaac/data/vaac_list.html))\n- **Recent eruption reporting:** The latest Smithsonian/USGS weekly report located covers **3–9 December**. It reports continuing lava effusion and explosive activity, including ash plumes to 11 km on 4 and 7 December and 10.3 km on 8 December. KVERT briefly raised the aviation colour code to Red on 4 December, then lowered it to Orange that day. ([volcano.si.edu](https://volcano.si.edu/showreport.cfm?gvpvar=GVP.WVAR20261203-300270&utm_source=openai))\n- **Base-rate context:** The recent JMA list shows **eight Tokyo-originated advisories over 12–14 December**, with daily counts of 4, 1, and 3. Those few active days are a useful near-term reference, not a stable long-run rate; advisories can also be issued when ash is no longer identifiable, as 2026/415 illustrates. ([data.jma.go.jp](https://www.data.jma.go.jp/vaac/data/vaac_list.html))\n- **Scheduled events / expectations:** I found no specific scheduled event before resolution that would determine the count, and no relevant public prediction-market or expert count expectation. The VAAC list and subsequent advisory texts are the direct resolution records.\n\n**Sources:**\n- [1](https://www.data.jma.go.jp/vaac/data/vaac_list.html)\n- [2](https://volcano.si.edu/showreport.cfm?gvpvar=GVP.WVAR20261203-300270&utm_source=openai)\n\n# FORECASTS\n\n## R1: Forecaster 1 Reasoning\nMy best single-number forecast is **3 Tokyo-issued advisories**. Only distinct SHEVELUCH advisory numbers with `VAAC: TOKYO` and a listed issuance time inside the 24–25 December UTC window count; Anchorage relays do not.\n\n1. **Zero was understated.** The earlier two-week gaps and the three zero days even during 4–14 December support raising my probability of zero to about **30%**. The 14 December “NO FURTHER ADVISORIES” ended that sequence; it is not itself strong evidence about the target window nine days after close.\n2. **The active case needed to be separated out.** Rolling two-day totals within 4–14 December were **2–5**, mostly **3–5**. I put about **70%** on at least one qualifying advisory, with a conditional median around **4**. Including the zero case lowers the overall median to about **3**.\n3. **The handoff argument was too broad.** A transfer can end Tokyo updates for that event, but it does not prevent new Tokyo advisories. Tokyo issued four on 12 December after the 10 December handoff.\n4. **I retain 8 at the 90th percentile.** It is a plausible high-end outcome if activity prompts frequent updates across both days. Four in one recent day is an observation, not a cap, and 20 is not a resolution limit.\n\nWith about 30% probability at zero, the literal 10th and 20th percentiles are both zero. I report 1 at the 20th solely to satisfy the required strictly increasing whole-count format.\n\nPercentile 10: 0\nPercentile 20: 1\nPercentile 40: 2\nPercentile 60: 3\nPercentile 80: 5\nPercentile 90: 8\n\n**Reviewer critique considered before the final answer:**\n1. **P(0) looks understated.** The window opens 9 days after the question closes, and Tokyo's last sequence ended on 14 December with \"NO FURTHER ADVISORIES.\" The draft itself says the no-fresh-ash case gives 0, yet its percentiles put P(0) at only about 10–20%. The list history shows strong clustering:\n- Between 31 Oct and 3 Dec, Tokyo issued advisories on only 4 days (31 Oct, 16, 18 and 19 Nov).\n- Roughly 14 days passed without any Tokyo advisory (1–15 Nov, 20 Nov–3 Dec).\n- Even in the busy 4–14 Dec stretch, 5, 9 and 11 Dec had none.\n\nWhether the current active phase will persist 9–10 days out is uncertain. I think P(0) is closer to 25–35%, so p10 = 0 and p20 = 1 are probably too high at the low end.\n\n2. **The draft treats the recent pace as the active-case rate without checking it against the data.** During the active phase, 2-day Tokyo counts ran about 3–5. That supports a conditional median of 3–5, but the draft blends this with the zero case unclearly.\n- The \"3–4 central\" does not match its own percentiles, where p40–p60 is 2–4.\n- The draft never says what probability it assigns to the active versus quiescent regime. That mixture drives the answer, and the draft treats it as a smooth distribution.\n\n3. **Minor: the draft over-reads the relay mechanism.** It says responsibility \"passes quickly to Anchorage\" as a low-count scenario. The research shows Tokyo can reissue its own advisories within a day or two of such a hand-off (407 on 10 Dec, then 408–411 on 12 Dec). The hand-off therefore does not suppress later Tokyo counts. The draft's reasoning here is loose, but the effect on the forecast is small.\n\n4. **Upper tail is fine.** p90 = 8 is consistent with the maximum of about 4 per day and the question creator's \"likely ≤20.\" I found no overconfidence problem there.\n\nDIRECTION: lower\n\n\n## R1: Forecaster 2 Reasoning\n**Updated median: 2 Tokyo-issued advisories.**\n\n1. **Zero was underweighted.** I raise its probability to about 30%. Advisories cluster, and the latest episode ended nine days before the forecast window. But the October–November examples are not a complete daily record, so gaps between listed advisories do not establish that Tokyo issued none.\n2. **The median comes down from 3 to 2.** The 20 listed Tokyo advisories over 4–14 December imply about 3.6 per 48 hours. That active stretch is useful evidence, but a quiet window is more likely than the draft allowed.\n3. **Handoffs matter, but not every closure is a handoff.** Advisory 407 explicitly transferred responsibility to Anchorage; 415 ended after ash was no longer identifiable in satellite imagery. Both show how a run of Tokyo updates can end. Only distinct Tokyo advisory numbers issued in the window count; Anchorage relays do not.\n4. **I retain 7 at the 90th percentile.** Four advisories on 12 December show how quickly updates can accumulate, even though most two-day windows should have fewer.\n\nThe exact 10th and 20th percentiles are both 0. The 0.1 below is solely a formatting adjustment to make the lines strictly increasing.\n\nPercentile 10: 0\nPercentile 20: 0.1\nPercentile 40: 1\nPercentile 60: 2\nPercentile 80: 4\nPercentile 90: 7\n\n**Reviewer critique considered before the final answer:**\n1. **The draft underweights the chance of zero.** The research shows Tokyo advisories are bursty.\n- From 31 Oct to 14 Dec (about 45 days), Tokyo issued Sheveluch advisories on only about 12 days: 31 Oct; 16, 18 and 19 Nov; 4, 6, 7, 8, 10, 12, 13 and 14 Dec.\n- There were long gaps with none: 19 Nov to 4 Dec, and 31 Oct to 16 Nov.\n- Even within the active December stretch, 5, 9 and 11 Dec had zero Tokyo advisories.\n- The window is 9–10 days out, so persistence of the current active spell is weak evidence. The probability of at least one Tokyo advisory in a 48-hour window looks closer to 50–65% than to the roughly 85–90% implied by the draft's p10 = 0 and p20 = 1. A P(0) of about 30% or more seems more defensible.\n\n2. **The median of 3 leans on the hottest recent days.** The 20 advisories over 4–14 Dec (about 3.6 per 48 hours) come from a short, intense eruptive phase. Over the longer window the per-day rate is much lower, closer to 0.5 per day. The draft says it discounted for this, but p40 = 2, p60 = 3 and p80 = 5 barely do so. Conditional on activity, 2–4 is plausible. Unconditionally, though, the distribution is bimodal, with a large mass at 0–1 and a long tail.\n\n3. **The handoff-to-Anchorage mechanism is mentioned but not used.** Advisories 407 and 415 both ended with \"NO FURTHER ADVISORIES\", and Tokyo hands events off to Anchorage. A single event therefore often yields only 1–4 Tokyo advisories and then stops. That supports a lumpy count rather than a smooth rate. Several of the 12 Dec–14 Dec advisories may belong to just 2–3 events, so counting per event is more appropriate than per day.\n\n4. **The upper tail is reasonable.** p90 = 7 is fine given 4 advisories in one day on 12 Dec. I see no problem with the dates, units or entity counting, and the 20-advisory arithmetic checks out.\n\nDIRECTION: lower\n\n\n## R1: Forecaster 3 Reasoning\n1. **Base rate — partly right.** The listed October–December examples total 26, but the briefing does not establish that the earlier record is complete. I would not treat 26 in 45 days as a measured long-run rate. Still, 20 in 11 days reflects an active stretch, so I’m discounting that pace for a window starting nine days after close.\n2. **Zero advisories — right to raise the probability.** Tokyo had three zero days even during 4–14 December. Given the clustering, I put roughly 25–30% on zero. Anchorage relays do not count, but a handoff does not erase any qualifying Tokyo advisories already issued in the window.\n3. **Quiet versus active periods — right in substance.** I’m shifting the middle forecast down to about 2 advisories. A lull can yield 0–1, while sustained emissions can prompt several Tokyo updates. The original percentile spacing alone did not rule out such a mixture.\n4. **Arithmetic and upper tail — agree.** The December tally is 20 in 11 days. Eight remains plausible if two active days coincide, though four advisories on one day does not establish how often that happens.\n\nBoth exact lower quantiles are zero; the fractional 20th percentile is a display convention to satisfy the strictly increasing format, not a possible count.\n\nPercentile 10: 0\nPercentile 20: 0.5\nPercentile 40: 1\nPercentile 60: 3\nPercentile 80: 5\nPercentile 90: 8\n\n**Reviewer critique considered before the final answer:**\n1. **Cherry-picked base rate (most important).** The draft's \"about 4\" comes from 4–14 December, which is the most active stretch in the data. The briefing's longer record is much sparser.\n- From 31 October to 14 December there are about 26 Tokyo advisories in 45 days, roughly 0.6 per day. That implies about 1 to 1.5 in a 48-hour window.\n- Within that record, 31 October, 16–19 November and early December are separate bursts with long gaps. One advisory per day in mid-November was typical.\n- Eruptive activity is clustered, so the 4–14 December pace should not be projected 9–11 days ahead without heavy discounting.\n\n2. **P(0) is too low for a clustered process.** The draft puts P(0) at about 10–15%.\n- Tokyo issued zero advisories on 5, 9 and 11 December even inside the active burst.\n- It issued none on most days in November.\n- If activity is in a lull on 24–25 December, the count is zero. If an event is handled by Anchorage, the count is also zero, because Tokyo transfers responsibility on some events, as it did with 2026/407.\n- A zero probability of around 25–35% looks more defensible than 10–15%.\n\n3. **Mixture structure not modelled.** The outcome is effectively a mix of a \"quiet\" regime (0–1 advisories) and an \"active\" regime (3–8).\n- The draft's smooth percentiles (0, 1, 2, 4, 6, 8) sit mostly in the active regime and ignore the quiet one.\n- The 40th percentile of 2 and 60th of 4 imply a median of about 3, which looks high given the long-run rate.\n\n4. **Minor.** The \"20 in 11 days\" arithmetic checks out. The upper tail (8 at the 90th percentile) is reasonable, since four advisories on a single day (12 December) has already happened. The issue is the lower and middle mass, not the tail.\n\nDIRECTION: lower\n\n\n\n# METHOD\n3 independent chains of forecaster (openrouter/openai/gpt-6.2-sol) → critic (openrouter/anthropic/claude-sonnet-5.5) → revision; final = median across chains, then calibration guard-rails.\n\nCalibration applied to the final forecast:\n- No adjustment needed.",
+  "submitted": true,
+  "cost_usd": 0.42558,
+  "seconds": 71.0
+}
