@@ -40,11 +40,13 @@ class SubResult:
 
 
 def _cp_cdf(q: dict) -> list[float] | None:
-    try:
-        latest = q["aggregations"]["recency_weighted"]["latest"]
-        return latest.get("forecast_values")
-    except (KeyError, TypeError):
-        return None
+    """Revealed Community Prediction CDF, or None. Before cp_reveal_time the API sends
+    the aggregation keys with null values (seen 2026-12-14), so check every level."""
+    aggs = q.get("aggregations") or {}
+    rw = aggs.get("recency_weighted") or {} if isinstance(aggs, dict) else {}
+    latest = rw.get("latest") or {} if isinstance(rw, dict) else {}
+    fv = latest.get("forecast_values") if isinstance(latest, dict) else None
+    return fv if isinstance(fv, list) and fv else None
 
 
 def model_cdf(md: MarketData, spec, q: dict, cfg: MPSettings, earnings) -> tuple[list[float], dict, str]:

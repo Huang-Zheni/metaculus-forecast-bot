@@ -351,3 +351,18 @@ def test_parse_binary_and_numeric_mixed():
     assert got[1] == {"p_yes": 0.2} and got[2][0.5] == 2.0
     avg = average_percentiles([{"p_yes": 0.1}, {"p_yes": 0.9}])
     assert abs(avg["p_yes"] - 0.5) < 1e-9
+
+
+@pytest.mark.parametrize("aggs", [
+    None, {}, {"recency_weighted": None}, {"recency_weighted": {"latest": None}},
+    {"recency_weighted": {"latest": {"forecast_values": None}}},
+])
+def test_unrevealed_cp_does_not_break_the_model(cfg, aggs):
+    """2026-12-14 live: aggregations present but null before CP reveal → model must still run."""
+    import copy
+    from market_pulse.runner import model_cdf
+    spec = build_spec(_post(46007))
+    q = copy.deepcopy(_q(_post(46007), 46204))
+    q["aggregations"] = aggs
+    cdf, info, _ = model_cdf(FakeMD(), spec, q, cfg, {})
+    assert "cp_blend" not in info and len(cdf) == 201
