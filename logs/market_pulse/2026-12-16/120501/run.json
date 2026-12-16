@@ -1,0 +1,151 @@
+{
+ "now": "2026-12-16T12:05:01.588716+00:00",
+ "submit": true,
+ "groups": [
+  {
+   "post_id": 46015,
+   "title": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026?",
+   "kind": "vixmax",
+   "subs": [
+    {
+     "qid": 46247,
+     "label": "Dec 21 - Jan 1",
+     "decision": "unchanged (111.9 h to spot)",
+     "p10_p50_p90": [
+      23.341267215343898,
+      27.233433096804312,
+      34.63138017629163
+     ],
+     "info": {
+      "model": "VIX analogs since 1990",
+      "ref_level": 24.58,
+      "live": true,
+      "data_through": "2026-12-15",
+      "days_ahead": [
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      "observed_max": null,
+      "effective_analogs": 2254
+     }
+    }
+   ]
+  },
+  {
+   "post_id": 46014,
+   "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of Q4 2026?",
+   "kind": "level",
+   "subs": [
+    {
+     "qid": 46241,
+     "label": "Dec 21 - Jan 1",
+     "decision": "unchanged (111.9 h to spot)",
+     "p10_p50_p90": [
+      4.619507648588046,
+      4.85732153392822,
+      5.102337045971686
+     ],
+     "info": {
+      "model": "FHS on daily changes",
+      "series": "DGS10",
+      "level0": 4.84,
+      "fred_through": "2026-12-14",
+      "target_date": "2026-12-31",
+      "sim_days": 12,
+      "daily_sd_pp": 0.0537,
+      "proxy": "^TNX",
+      "adj_pp": -0.02,
+      "proxy_through": "2026-12-14"
+     }
+    }
+   ]
+  },
+  {
+   "post_id": 46013,
+   "title": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly periods of Q4 2026?",
+   "kind": "spread",
+   "subs": [
+    {
+     "qid": 46235,
+     "error": "AttributeError(\"'NoneType' object has no attribute 'get'\")"
+    }
+   ]
+  },
+  {
+   "post_id": 46012,
+   "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026?",
+   "kind": "spread",
+   "subs": [
+    {
+     "qid": 46229,
+     "error": "AttributeError(\"'NoneType' object has no attribute 'get'\")"
+    }
+   ]
+  },
+  {
+   "post_id": 46011,
+   "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "kind": "spread",
+   "subs": [
+    {
+     "qid": 46223,
+     "error": "AttributeError(\"'NoneType' object has no attribute 'get'\")"
+    }
+   ]
+  },
+  {
+   "post_id": 46010,
+   "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026?",
+   "kind": "level",
+   "subs": [
+    {
+     "qid": 47222,
+     "label": "Dec 21 - Jan 1 (wider range)",
+     "decision": "unchanged (48.9 h to spot)",
+     "p10_p50_p90": [
+      3.546193732599109,
+      3.852959878368958,
+      4.267140995857189
+     ],
+     "info": {
+      "model": "FHS on daily changes",
+      "series": "BAMLH0A0HYM2",
+      "level0": 3.85,
+      "fred_through": "2026-12-14",
+      "target_date": "2026-12-31",
+      "sim_days": 12,
+      "daily_sd_pp": 0.0738
+     }
+    }
+   ]
+  },
+  {
+   "post_id": 46008,
+   "title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "kind": "spread",
+   "subs": [
+    {
+     "qid": 46211,
+     "error": "AttributeError(\"'NoneType' object has no attribute 'get'\")"
+    }
+   ]
+  },
+  {
+   "post_id": 46007,
+   "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026?",
+   "kind": "spread",
+   "subs": [
+    {
+     "qid": 46205,
+     "error": "AttributeError(\"'NoneType' object has no attribute 'get'\")"
+    }
+   ]
+  }
+ ]
+}
