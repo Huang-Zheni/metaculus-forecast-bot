@@ -1,0 +1,26 @@
+{
+  "question_id": 47291,
+  "post_id": 47040,
+  "url": "https://www.metaculus.com/questions/47040",
+  "type": "BinaryQuestion",
+  "title": "Will Radomir Saičić win the 2026 Serbian Presidential Election in the 1st round?",
+  "background": "AP:[Serbia sets presidential election for Dec. 27 after students won parliamentary vote](https://apnews.com/article/serbia-presidential-election-students-vucic-b069d30d098006f9d4ed21e6b82731c4)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"2d0e9a50725c412d\", \"sheet_id\": \"210\"}}`",
+  "resolution_criteria": "This question will resolve as Yes if Radomir Saičić wins the 2026 Serbian Presidential Election in the 1st round, according to Serbia’s Republic Electoral Commission or credible sources.",
+  "fine_print": "If the election is cancelled or delayed beyond December 31, 2026, this question will be annulled.",
+  "close_time": "2026-12-17T00:00:00+00:00",
+  "scheduled_resolution_time": "2026-12-28T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-16T22:01:29.417590+00:00",
+  "previous_failures": 3,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 191.9
+}
