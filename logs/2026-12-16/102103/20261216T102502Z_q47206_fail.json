@@ -1,0 +1,26 @@
+{
+  "question_id": 47206,
+  "post_id": 46952,
+  "url": "https://www.metaculus.com/questions/46952",
+  "type": "BinaryQuestion",
+  "title": "Will the highest score in the Fall 2026 FutureEval Bot Tournament be higher than in the previous tournament?",
+  "background": "Metaculus: [FutureEval: Measuring the forecasting accuracy of AI](https://www.metaculus.com/futureeval/)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"95473ea4baa5c44b\", \"sheet_id\": \"175\"}}`",
+  "resolution_criteria": "This question will resolve as Yes if the highest Total Score achieved by any bot in the Metaculus Fall 2026 FutureEval Bot Tournament (excluding this question) is >5803.",
+  "fine_print": "This question will resolve after all other questions in the Fall 2026 FutureEval Bot Tournament.",
+  "close_time": "2026-12-16T12:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-08T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-16T10:21:25.817266+00:00",
+  "previous_failures": 4,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 216.4
+}
