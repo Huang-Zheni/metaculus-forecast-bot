@@ -1,0 +1,26 @@
+{
+  "question_id": 47375,
+  "post_id": 47124,
+  "url": "https://www.metaculus.com/questions/47124",
+  "type": "BinaryQuestion",
+  "title": "Will Anthropic publish at least one Claude changelog entry dated December 24 or 25, 2026?",
+  "background": "Anthropic maintains a public Claude changelog (https://claude.com/changelog) that records product, API and platform changes across Claude, with an RSS feed at https://claude.com/changelog/rss.xml. The channel has recently been very active: more than 40 entries appeared between December 1 and December 11, 2026, including a Saturday entry on December 5 and a two-day lull on December 6-7.\n\nAnthropic is in an unusual period. It completed its IPO on November 19, 2026 (Nasdaq: ANT; priced at $83.00 per share, first-day close $97.17). Its current model line-up is Claude Opus 5.5 (September 22, 2026), Claude Sonnet 5.5 (September 28, 2026), Claude Haiku 5.5, and Claude Fable 5.2 / Claude Mythos 5.2 (November 9, 2026). No new Claude model has shipped since November 9: CEO Dario Amodei wrote in late November 2026 that general release of new frontier models is on hold pending safeguards, with next-generation pretraining pushed to January 2027 at the earliest, while community trackers report \"Opus Next\"/\"Sonnet Next\" gray testing and prediction markets price roughly even odds of an Opus 5.6-class launch before December 31, 2026.\n\nHistorically, Anthropic's release machinery slows sharply over the year-end holidays: in 2025 its newsroom carried no item dated between December 20 and January 10, and its Claude Platform release notes had no entries between December 19, 2025 and January 5, 2026. Whether the newer, much higher-frequency changelog keeps publishing on Christmas Eve and Christmas Day is therefore genuinely open — and because any new Claude model launch would itself generate changelog entries, this question captures whether Anthropic ships anything at all across the holiday.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
+  "resolution_criteria": "This question resolves Yes if the Claude changelog at https://claude.com/changelog shows at least one entry labeled with a date of December 24, 2026 or December 25, 2026, and No otherwise. An entry's date is the date label displayed next to it in that page's default (unfiltered) listing; entries that appear only in filtered views or in the separate Claude Code release notes do not count. Resolution is based on the page as it appears on December 26, 2026 (UTC): entries that first appear on the page after that date do not count, even if labeled with a date inside the window. If the page cannot be loaded, the changelog RSS feed (https://claude.com/changelog/rss.xml) will be used instead, with an entry counted if the date of its pubDate falls on December 24 or December 25, 2026.",
+  "fine_print": "Entries of any type count — feature launches, betas, general availability, retirements, pricing, compliance or documentation updates — from any Claude product or surface. Entries labeled December 23, 2026 or earlier, or December 26, 2026 or later, do not count.",
+  "close_time": "2026-12-16T06:10:08+00:00",
+  "scheduled_resolution_time": "2026-12-26T12:00:00+00:00",
+  "tournaments": [
+    "minibench"
+  ],
+  "run_started_utc": "2026-12-16T04:01:26.391694+00:00",
+  "previous_failures": 3,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 220.2
+}
