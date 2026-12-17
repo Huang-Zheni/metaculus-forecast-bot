@@ -1,0 +1,33 @@
+{
+  "question_id": 47292,
+  "post_id": 47041,
+  "url": "https://www.metaculus.com/questions/47041",
+  "type": "MultipleChoiceQuestion",
+  "title": "What federal sentence will Luigi Mangione receive before January 7, 2027?",
+  "background": "Mangione entered an open guilty plea, with no plea agreement, to two stalking counts resulting in death. Each count carries a maximum of life. Judge Margaret Garnett is scheduled to sentence him on December 18, 2026. Prosecutors are seeking life, the defense is asking for 25 years, and Probation recommended 365 months (the top of the 292–365 month advisory Guidelines range).\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"1591dc0c4e05c241\", \"sheet_id\": \"196\"}}`",
+  "resolution_criteria": "This question resolves to the total prison term first pronounced in United States v. Mangione (S.D.N.Y., No. 1:25-cr-00176), as reported in the court record or by the U.S. Attorney’s Office. Add consecutive terms and count overlapping time only once. If the court has not pronounced sentence before 12:00 a.m. ET on January 7, 2027, the question resolves to No sentence.",
+  "fine_print": "",
+  "close_time": "2026-12-17T15:00:00+00:00",
+  "scheduled_resolution_time": "2026-12-21T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-17T13:01:25.048268+00:00",
+  "options": [
+    "Life imprisonment",
+    "30 years or more, short of life",
+    "25 years to under 30 years",
+    "Under 25 years",
+    "No sentence"
+  ],
+  "previous_failures": 3,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 243.7
+}
