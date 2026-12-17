@@ -1,0 +1,32 @@
+{
+  "question_id": 47293,
+  "post_id": 47042,
+  "url": "https://www.metaculus.com/questions/47042",
+  "type": "DiscreteQuestion",
+  "title": "What will Turkey's Consumer Confidence Index be for December 2026?",
+  "background": "Daily Sabah: [Turkish consumer confidence rebounds 2.4% in November](https://www.dailysabah.com/business/economy/turkish-consumer-confidence-rebounds-24-in-november)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"94e84ddf6a21672f\", \"sheet_id\": \"197\"}}`",
+  "resolution_criteria": "This question resolves as Turkey's headline Consumer Confidence Index value for December 2026 as first published by the [Turkish Statistical Institute](https://veriportali.tuik.gov.tr). If the TURKSTAT bulletin cannot be accessed, the question may resolve using [credible sources](https://www.metaculus.com/faq/#definitions).",
+  "fine_print": "",
+  "close_time": "2026-12-17T21:00:00+00:00",
+  "scheduled_resolution_time": "2026-12-21T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-17T18:01:24.892850+00:00",
+  "bounds": {
+    "lower": "77.95",
+    "upper": "96.05",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "index points"
+  },
+  "previous_failures": 0,
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 233.1
+}
