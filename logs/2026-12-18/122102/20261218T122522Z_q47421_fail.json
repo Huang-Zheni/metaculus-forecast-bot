@@ -1,0 +1,33 @@
+{
+  "question_id": 47421,
+  "post_id": 47174,
+  "url": "https://www.metaculus.com/questions/47174",
+  "type": "NumericQuestion",
+  "title": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly periods of Q4 2026? (Dec 21 - Jan 1)",
+  "background": "As of October 7, 2026, Nvidia and Microsoft are the [1st and 4th most valuable companies in the world](https://companiesmarketcap.com/) respectively. Nvidia's market cap has seen a rise of 7% year-to-date, while Microsoft's stock has fallen by 21%.\n\nA spreadsheet with previous question resolutions can be found [here](https://docs.google.com/spreadsheets/d/1C_AmOdivYdNuCnEn-I_ps2TJkCAVQkyKOirvhK2jZ2I/edit?gid=0#gid=0).&#x20;\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 46013, \"question_id\": 46235}}`",
+  "resolution_criteria": "This question is a subquestion of a group question. This subquestion specifically pertains to (and resolves according to) the option 'Dec 21 - Jan 1'. The resolution criteria for the parent question is below. \n\nEach subquestion will resolve as the difference between the percent stock price return of [NVDA](https://finance.yahoo.com/quote/NVDA/history/) and that of [MSFT](https://finance.yahoo.com/quote/MSFT/history/) for the corresponding biweekly period, according to Yahoo Finance data.\n\nSpecifically, each subquestion will resolve as NVDA\\_return - MSFT\\_return.\n\nReturns will be calculated as follows: If P₀ is the Adj Close price of a company stock on the last trading day or half-day *before* the start of the period and P₁ is the Adj Close price of the stock on the last trading day *of* the designated period, the percentage return will be calculated as:\n\n$$\n \\text{return} = 100 \\times \\frac{P1 - P0}{P0}\n$$",
+  "fine_print": "* If Microsoft outperforms Nvidia, the corresponding subquestion will resolve as a negative number.\n* If Yahoo Finance delays or ceases reporting these data or if it reports them in error, Metaculus might use alternative credible sources to resolve this question.\n* Resolutions are based on the prices at the market close on the last trading day of the designated period. Further adjustments to Adj Close prices after that will not cause subquestions to re-resolve.\n\n***\n\nFor example, for the period Jun 9, 2025 - Jun 20, 2025, the subquestion would resolve based on the following calculations:\n\nNVDA\\_P₀ \\= 141.71 (the Adj Close price on Jun 6)\n\nNVDA\\_P₁ \\= 143.85 (the Close price on Jun 20)\n\nNVDA\\_return \\= 100 × (143.85 - 141.71) / 141.71 \\= 1.510\n\nMSFT\\_P₀ \\= 470.38 (the Adj Close price on Jun 6)\n\nMSFT\\_P₁ \\= 477.40 (the Close price on Jun 20)\n\nMSFT\\_return \\= 100 × (477.40 - 470.38) / 470.38 \\= 1.4924\n\nAnd the resolution would be 1.510 - 1.494 \\= **0.016** percentage points (pp).\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/46013) which opened on 2026-12-14 17:00:00.",
+  "close_time": "2026-12-18T14:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-01T21:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-18T12:21:24.850614+00:00",
+  "bounds": {
+    "lower": "-15.0",
+    "upper": "15.0",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "pp"
+  },
+  "previous_failures": 4,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 237.7
+}
