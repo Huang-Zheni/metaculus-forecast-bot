@@ -1,0 +1,33 @@
+{
+  "question_id": 47294,
+  "post_id": 47043,
+  "url": "https://www.metaculus.com/questions/47043",
+  "type": "DiscreteQuestion",
+  "title": "What will US seasonally-adjusted initial jobless claims be for the week of December 26, 2026?",
+  "background": "CNBC:[Jobless claims near the lowest since the 1960s as low-fire trend continues](https://www.cnbc.com/2026/10/22/jobless-claims-record-low-weekly.html)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"8331535f18a4dc79\", \"sheet_id\": \"194\"}}`",
+  "resolution_criteria": "This question will resolve as the US seasonally-adjusted initial jobless claims for the week of December 26, 2026, in thousands, as reported by the [U.S. Department of Labor's Unemployment Insurance Weekly Claims Report](https://www.dol.gov/newsroom/releases/eta).",
+  "fine_print": "This question will resolve based upon the initial report, subsequent revisions will have no impact on this question.",
+  "close_time": "2026-12-18T06:00:00+00:00",
+  "scheduled_resolution_time": "2026-12-31T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-18T03:41:54.429553+00:00",
+  "bounds": {
+    "lower": "149.5",
+    "upper": "250.5",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "thousand claims"
+  },
+  "previous_failures": 2,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 183.8
+}
