@@ -1,0 +1,33 @@
+{
+  "question_id": 47422,
+  "post_id": 47175,
+  "url": "https://www.metaculus.com/questions/47175",
+  "type": "NumericQuestion",
+  "title": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026? (Dec 21 - Jan 1)",
+  "background": "The [CBOE Volatility Index (VIX)](https://en.wikipedia.org/wiki/VIX), often referred to as the “fear gauge,” is a real-time market index that represents the market’s expectations for volatility over the coming 30 days. It is derived from the prices of S\\&P 500 index options and is widely viewed as a measure of market risk and investor sentiment.\n\nThe VIX tends to spike during periods of high uncertainty or panic, often driven by earnings reports, economic data releases, Federal Reserve announcements, or geopolitical events. Predicting the maximum intraday value can provide insights into how market participants perceive risk over a short horizon.\n\nHistorical values for the VIX are available from TradingView [here](https://www.tradingview.com/symbols/CBOE-VIX/).\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 46015, \"question_id\": 46247}}`",
+  "resolution_criteria": "This question is a subquestion of a group question. This subquestion specifically pertains to (and resolves according to) the option 'Dec 21 - Jan 1'. The resolution criteria for the parent question is below. \n\nEach subquestion will resolve as the maximum intraday value of the VIX recorded from the market open on the first Monday to the market close on the last Friday of the specified biweekly period. Specifically, it will resolve as the highest HIGH value for the relevant days in the CSV published [on the Cboe website](https://www.cboe.com/tradable_products/vix/vix_historical_data/).",
+  "fine_print": "* If the market is closed on one or more trading days within the period, only the available trading days will be considered.\n* If the resolution source delays or ceases its reporting of these data, Metaculus might use alternative [credible sources](https://www.metaculus.com/faq/#definitions) to resolve this question.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/46015) which opened on 2026-12-14 17:00:00.",
+  "close_time": "2026-12-18T15:30:00+00:00",
+  "scheduled_resolution_time": "2027-01-01T21:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-18T13:21:24.232009+00:00",
+  "bounds": {
+    "lower": "10.0",
+    "upper": "50.0",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "pp"
+  },
+  "previous_failures": 2,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 217.9
+}
