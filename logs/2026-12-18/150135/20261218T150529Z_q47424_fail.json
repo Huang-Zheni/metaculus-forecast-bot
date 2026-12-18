@@ -1,0 +1,33 @@
+{
+  "question_id": 47424,
+  "post_id": 47177,
+  "url": "https://www.metaculus.com/questions/47177",
+  "type": "NumericQuestion",
+  "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 21 - Jan 1)",
+  "background": "Crude Oil Futures (CL) directly reflect global energy demand, transportation costs, and geopolitical tensions affecting oil production. Traders and analysts use these futures to gauge economic health, predict inflation, and understand supply chain dynamics. Significant price movements can signal economic slowdowns, changes in global trade, or disruptions in major oil-producing regions like the Middle East, Russia, and North America.\n\nThe [S\\&P 500](https://en.wikipedia.org/wiki/S%26P_500) (whose E-mini futures are abbreviated ES) represents 500 of the largest publicly traded U.S. companies across diverse sectors. It captures broader market sentiment, including the technology, healthcare, and financial sectors, and it includes mega-caps like Apple, Microsoft, Amazon, JPMorgan Chase, and Alphabet (Google). The index is market-cap weighted, meaning larger companies have a more significant impact on its movement.\n\nA spreadsheet of past returns of can be found [here](https://docs.google.com/spreadsheets/d/14dXbnR2I_hlrRivc-TkNwKsHjRsGeCGFoRMXoGpBbqM/edit?gid=0#gid=0).&#x20;\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 46007, \"question_id\": 46205}}`",
+  "resolution_criteria": "This question is a subquestion of a group question. This subquestion specifically pertains to (and resolves according to) the option 'Dec 21 - Jan 1'. The resolution criteria for the parent question is below. \n\nEach subquestion will resolve as the difference between the percent total price return of [Crude Oil Futures (CL)](https://finance.yahoo.com/quote/CL%3DF/history/) and that of [S\\&P 500 Futures (ES)](https://finance.yahoo.com/quote/ES%3DF/history/) for the corresponding biweekly period, according to Yahoo Finance data.\n\nSpecifically, each subquestion will resolve as CL\\_return - ES\\_return.\n\nReturns will be calculated as follows: If P₀ is the Close price of a company stock on the last trading day or half-day *before* the start of the period and P₁ is the Close price of the stock on the last trading day *of* the designated period, the percentage return will be calculated as:\n\n$$\n \\text{return} = 100 \\times \\frac{P1 - P0}{P0}\n$$",
+  "fine_print": "* If ES outperforms CL, the corresponding subquestion will resolve as a negative number.\n* If Yahoo Finance delays or ceases reporting these data or if it reports them in error, Metaculus might use alternative credible sources to resolve this question.\n\n***\n\nFor example, for the period Jun 9 - Jun 20, the subquestion would resolve based on the following calculations:\n\nCL\\_P₀ \\= 64.58 (the Close price on Jun 6)\n\nCL\\_P₁ \\= 74.93 (the Close price on Jun 20)\n\nCL\\_return \\= 100 × (74.93 - 64.58) / 64.58 \\= 16.0266\n\nES\\_P₀ \\= 6,006.75 (the Close price on Jun 6)\n\nES\\_P₁ \\= 6,010.21 (the Close price on Jun 20)\n\nES\\_return \\= 100 × (6,010.21 - 6,006.75) / 6,006.75 \\= 0.0576\n\nAnd the resolution would be 16.0266 - 0.0576 \\= **15.9690** percentage points (pp).\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/46007) which opened on 2026-12-14 17:00:00.",
+  "close_time": "2026-12-18T17:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-01T21:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-18T15:01:55.213491+00:00",
+  "bounds": {
+    "lower": "-25.0",
+    "upper": "25.0",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "pp"
+  },
+  "previous_failures": 3,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 214.1
+}
