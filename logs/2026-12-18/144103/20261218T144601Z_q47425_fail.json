@@ -1,0 +1,33 @@
+{
+  "question_id": 47425,
+  "post_id": 47178,
+  "url": "https://www.metaculus.com/questions/47178",
+  "type": "DiscreteQuestion",
+  "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of Q4 2026? (Dec 21 - Jan 1)",
+  "background": "The 10-Year Treasury yield, widely used as the \"[risk-free rate](https://www.investopedia.com/articles/investing/100814/why-10-year-us-treasury-rates-matter.asp)\" by investors, is the benchmark interest rate for U.S. government bonds with a ten-year maturity, widely followed as a barometer of financial market expectations for economic growth, inflation, and monetary policy.\n\nThe yield reflects market expectations for economic growth, inflation, and the future path of Federal Reserve policy. Tracking the biweekly closing value enables forecasters to gauge shifts in investor sentiment and macroeconomic outlook.\n\nFRED series: [Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity](https://fred.stlouisfed.org/series/DGS10 \"Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity\")\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 46014, \"question_id\": 46241}}`",
+  "resolution_criteria": "This question is a subquestion of a group question. This subquestion specifically pertains to (and resolves according to) the option 'Dec 21 - Jan 1'. The resolution criteria for the parent question is below. \n\nEach subquestion will resolve as the last available daily value of the U.S. Treasury Securities at 10-Year Constant Maturity published on the [FRED website](https://fred.stlouisfed.org/series/DGS10) for the final calendar day (typically the final Friday) of the corresponding biweekly period.",
+  "fine_print": "* If the FRED data is delayed, the value will be taken as soon as published for the relevant date.\n* If the market is closed on the scheduled ending date or if no value for that date is published by FRED for two weeks, the most recent available value from an earlier day in the period will be used.\n* Only the initially published value for each date will be used (no revisions).\n* The value is reported in percentage points.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/46014) which opened on 2026-12-14 17:00:00.",
+  "close_time": "2026-12-18T17:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-01T21:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-18T14:41:25.021016+00:00",
+  "bounds": {
+    "lower": "4.255",
+    "upper": "6.255",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "pp"
+  },
+  "previous_failures": 2,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 276.8
+}
