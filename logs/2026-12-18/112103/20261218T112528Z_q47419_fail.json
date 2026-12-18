@@ -1,0 +1,33 @@
+{
+  "question_id": 47419,
+  "post_id": 47172,
+  "url": "https://www.metaculus.com/questions/47172",
+  "type": "DiscreteQuestion",
+  "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026? (Dec 21 - Jan 1 (wider range))",
+  "background": "The ICE BofA US High Yield OAS tracks the extra yield investors require to hold below-investment-grade bonds over comparable Treasuries. It is a widely-followed risk indicator in fixed income, often rising in periods of economic uncertainty, market turbulence, or rising default risk. The biweekly closing value helps forecasters track the evolving risk appetite and credit conditions in the U.S. market.\n\nThe OAS represents the average yield spread (in basis points) over Treasuries for U.S. high-yield (junk) bonds, adjusted for embedded options. This metric is widely watched as a gauge of credit market risk and sentiment.\n\nFRED series: [ICE BofA US High Yield OAS (BAMLH0A0HYM2)](https://fred.stlouisfed.org/series/BAMLH0A0HYM2)\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 46010, \"question_id\": 47222}}`",
+  "resolution_criteria": "This question is a subquestion of a group question. This subquestion specifically pertains to (and resolves according to) the option 'Dec 21 - Jan 1 (wider range)'. The resolution criteria for the parent question is below. \n\nEach subquestion will resolve as the last available daily value of the ICE BofA US High Yield OAS published on the [FRED website](https://fred.stlouisfed.org/series/BAMLH0A0HYM2) for the final calendar day (typically the final Friday) of the corresponding biweekly period.",
+  "fine_print": "* If the FRED data is delayed, the value will be taken as soon as published for the relevant date.\n* If the market is closed on the scheduled ending date or if no value for that date is published by FRED for two weeks, the most recent available value from an earlier day in the period will be used.\n* Only the initially published value for each date will be used (no revisions).\n* The value is reported in percentage points.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/46010) which opened on 2026-12-14 16:00:00.",
+  "close_time": "2026-12-18T13:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-01T21:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-18T11:21:26.231906+00:00",
+  "bounds": {
+    "lower": "1.745",
+    "upper": "4.755",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "pp"
+  },
+  "previous_failures": 4,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 242.1
+}
