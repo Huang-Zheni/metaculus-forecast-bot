@@ -1,0 +1,25 @@
+{
+  "question_id": 47295,
+  "post_id": 47044,
+  "url": "https://www.metaculus.com/questions/47044",
+  "type": "BinaryQuestion",
+  "title": "Will the US High Yield Option-Adjusted Spread rise during December 2026?",
+  "background": "Vanguard:[Beyond CCCs, high-yield appears resilient](https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/beyond-ccc-high-yield-appears-resilient.html)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"762ae4b502bdd23c\", \"sheet_id\": \"211\"}}`",
+  "resolution_criteria": "This question will resolve as Yes if the ICE BofA US High Yield Option-Adjusted Spread is higher on December 31, 2026, than on December 1, 2026.",
+  "fine_print": "The primary source for this question will be [FRED](https://fred.stlouisfed.org/series/BAMLH0A0HYM2).",
+  "close_time": "2026-12-19T06:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-19T03:01:25.616104+00:00",
+  "previous_failures": 0,
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 268.5
+}
