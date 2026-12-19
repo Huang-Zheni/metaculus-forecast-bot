@@ -1,0 +1,33 @@
+{
+  "question_id": 47296,
+  "post_id": 47045,
+  "url": "https://www.metaculus.com/questions/47045",
+  "type": "NumericQuestion",
+  "title": "What will Anthropic's (Nasdaq: ANT) closing share price be on December 31, 2026?",
+  "background": "Anthropic is a newly public AI bellwether (IPO November 19, 2026 at $83), so year-end is a natural checkpoint for its first six weeks of trading. The stock is very volatile: up about 36% in a month, it jumped on the news of the safety-driven release pause, and OpenAI's funding troubles and the release pause both move it.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"488cb4ada569623e\", \"sheet_id\": \"202\"}}`",
+  "resolution_criteria": "This resolves to the Nasdaq Official Closing Price, in US dollars per share, for Anthropic Class A common stock (ANT) on December 31, 2026. If Nasdaq sets no official closing price that day, use the most recent preceding official close.",
+  "fine_print": "",
+  "close_time": "2026-12-20T00:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-19T21:41:24.167050+00:00",
+  "bounds": {
+    "lower": "50.0",
+    "upper": "150.0",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "$"
+  },
+  "previous_failures": 2,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 250.5
+}
