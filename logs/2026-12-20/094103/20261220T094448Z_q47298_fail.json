@@ -1,0 +1,26 @@
+{
+  "question_id": 47298,
+  "post_id": 47047,
+  "url": "https://www.metaculus.com/questions/47047",
+  "type": "BinaryQuestion",
+  "title": "Will Nvidia's market capitalization be higher than Alphabet's at the close of trading on December 31, 2026?",
+  "background": "A head-to-head between the two leading AI-exposed megacaps, which have been within about 5% of each other. The date is a natural one: the last trading day of 2026, so it ranks the two at year-end. Neither outcome is a foregone conclusion: Nvidia is down about 16% year over year, and Alphabet's Gemini 4 models lead the leaderboards.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"fc4621082412d04e\", \"sheet_id\": \"201\"}}`",
+  "resolution_criteria": "This resolves as Yes if CompaniesMarketCap reports a higher end-of-day market capitalization for Nvidia than for Alphabet (Google) for December 31, 2026.",
+  "fine_print": "",
+  "close_time": "2026-12-20T12:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-20T09:41:23.962740+00:00",
+  "previous_failures": 2,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 204.0
+}
