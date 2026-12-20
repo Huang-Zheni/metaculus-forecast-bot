@@ -1,0 +1,26 @@
+{
+  "question_id": 47297,
+  "post_id": 47046,
+  "url": "https://www.metaculus.com/questions/47046",
+  "type": "BinaryQuestion",
+  "title": "Will China's Manufacturing PMI rise during December 2026?",
+  "background": "AP:[China’s factory activity slips as new export orders weaken](https://apnews.com/article/china-manufacturing-economy-pmi-exports-f1e0e24004da425a1b3c8935b16a245c)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"095fe21de4a7d547\", \"sheet_id\": \"212\"}}`",
+  "resolution_criteria": "This question will resolve as Yes if China's [Manufacturing Purchasing Managers’ Index](https://www.stats.gov.cn/english/PressRelease/) for December 2026 is >49.4, as initially reported.",
+  "fine_print": "",
+  "close_time": "2026-12-20T06:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-20T03:41:25.963099+00:00",
+  "previous_failures": 2,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 209.7
+}
