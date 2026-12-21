@@ -1,0 +1,36 @@
+{
+ "fetch": [
+  {
+   "tournament_list": 200
+  },
+  {
+   "slug": "market-pulse-26q4",
+   "offset": 0,
+   "http": 200,
+   "raw": 1,
+   "kept": 1
+  },
+  {
+   "slug": "market-pulse-26q4",
+   "offset": 1,
+   "http": 200,
+   "raw": 0,
+   "kept": 1
+  }
+ ],
+ "posts": [
+  {
+   "id": 46009,
+   "title": "The Market Pulse Challenge 26Q4 is Live!",
+   "status": "approved",
+   "kind": "other",
+   "n_sub": 0,
+   "group_rc_len": 0,
+   "sub_status": [],
+   "keys": [],
+   "sub0_rc_len": 0,
+   "resolutions": [],
+   "cp_visible": []
+  }
+ ]
+}
