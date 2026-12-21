@@ -1,0 +1,25 @@
+{
+  "question_id": 47300,
+  "post_id": 47049,
+  "url": "https://www.metaculus.com/questions/47049",
+  "type": "BinaryQuestion",
+  "title": "Will there be 50 or more PLA incursions into Taiwan's ADIZ in the final week of December 2026?",
+  "background": "[Air Defense Identification Zone (Taiwan)](https://en.wikipedia.org/wiki/Air_Defense_Identification_Zone_(Taiwan))\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"509a11420c38440b\", \"sheet_id\": \"199\"}}`",
+  "resolution_criteria": "This question resolves as Yes if the number of PLA sorties for the 7-day period December 25, 2026-December 31, 2026 exceeds 49. The question resolves according to daily reports from Taiwan’s [Ministry of National Defense](https://www.mnd.gov.tw/news/plaactlist) (MND).\n\nFor purposes of this question, the daily count is assigned to the date displayed in the MND report, in Taiwan time (China Standard Time, UTC +8).",
+  "fine_print": "",
+  "close_time": "2026-12-21T15:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-21T12:01:26.026123+00:00",
+  "previous_failures": 0,
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 233.9
+}
