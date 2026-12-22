@@ -1,0 +1,33 @@
+{
+  "question_id": 47303,
+  "post_id": 47052,
+  "url": "https://www.metaculus.com/questions/47052",
+  "type": "MultipleChoiceQuestion",
+  "title": "Which lab's model will rank #1 on the LMArena (arena.ai) Text leaderboard (overall, default view) on January 5, 2027?",
+  "background": "Google as of December 3, 2026 holds the top three spots, but its lead is small (about 6–11 Elo), and several releases are expected in December: Gemini 4.1 variants (around Dec 16), OpenAI GPT-6.x, xAI Grok 4.8, Meta Muse Spark 1.5. Anthropic's release pause weakens its chances. Resolve with a snapshot of the leaderboard page or the lmarena-ai Hugging Face leaderboard dataset on the stated date, with ties broken by displayed rank.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"4ea6a5f153bd13ae\", \"sheet_id\": \"204\"}}`",
+  "resolution_criteria": "This resolves to the lab Arena credits with the first model listed in its default Text → Overall → Models ranking. Use the latest [leaderboard](https://arena.ai/leaderboard/chat/text) dated before January 6, 2027. A lab outside Google, OpenAI, Anthropic, Meta, and xAI resolves as Other.",
+  "fine_print": "",
+  "close_time": "2026-12-22T09:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-05T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-22T06:01:27.248659+00:00",
+  "options": [
+    "Google",
+    "OpenAI",
+    "Anthropic",
+    "Meta",
+    "xAI",
+    "Other"
+  ],
+  "previous_failures": 0,
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 278.3
+}
