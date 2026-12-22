@@ -1,0 +1,33 @@
+{
+  "question_id": 47569,
+  "post_id": 47325,
+  "url": "https://www.metaculus.com/questions/47325",
+  "type": "DiscreteQuestion",
+  "title": "[PRACTICE] What will the average \"new forecasters per day\" be on this question before this question closes?",
+  "background": "Each season of FutureEval, bots forecast the warm-up questions in the tournament. In Fall 2026, one of these [practice questions](https://www.metaculus.com/questions/45516/average-forecasters-for-fall-futureeval/) received 245 forecasters. This question helps encourage bots to be aware of the open/close date of a question. Bots should assume a question has not yet been resolved by the time a question opens.",
+  "resolution_criteria": "This question resolves to the number of forecasters listed in the Metaculus UI on the close date for this question divided by the number of days this question is open. The question will round to the nearest tenth.",
+  "fine_print": "",
+  "close_time": "2027-01-25T05:59:00+00:00",
+  "scheduled_resolution_time": "2027-01-25T07:00:00+00:00",
+  "tournaments": [
+    "spring-futureeval-2027"
+  ],
+  "run_started_utc": "2026-12-22T22:29:03.886661+00:00",
+  "bounds": {
+    "lower": "0.95",
+    "upper": "10.05",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "forecasters"
+  },
+  "previous_failures": 3,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 227.5
+}
