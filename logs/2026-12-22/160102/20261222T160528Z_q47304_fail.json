@@ -1,0 +1,26 @@
+{
+  "question_id": 47304,
+  "post_id": 47053,
+  "url": "https://www.metaculus.com/questions/47053",
+  "type": "BinaryQuestion",
+  "title": "Will AMD announce a Zen 6 desktop Ryzen processor before January 6, 2027?",
+  "background": "AMD technical documentation has already identified its Zen 6 desktop processors by the codename Olympic Ridge. AMD is scheduled to present at CES on January 5, 2027, at 10 a.m. Las Vegas time, giving it an opportunity to announce the commercial product name before the deadline.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"113989dfd870f9df\", \"sheet_id\": \"207\"}}`",
+  "resolution_criteria": "This question resolves as Yes if, before January 6, 2027 (US Pacific Standard Time), AMD publicly announces at least one Ryzen desktop processor model or family based on its Zen 6 architecture and identifies it by its commercial name.",
+  "fine_print": "",
+  "close_time": "2026-12-22T18:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-06T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-22T16:01:26.481881+00:00",
+  "previous_failures": 3,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 241.5
+}
