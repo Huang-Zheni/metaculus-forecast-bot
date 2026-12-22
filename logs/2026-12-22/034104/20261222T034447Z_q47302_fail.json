@@ -1,0 +1,33 @@
+{
+  "question_id": 47302,
+  "post_id": 47051,
+  "url": "https://www.metaculus.com/questions/47051",
+  "type": "MultipleChoiceQuestion",
+  "title": "How many additional US states will enter litigation against Kalshi or Polymarket during December 2026?",
+  "background": "LA Times:[California sues Kalshi, alleging it operates an ‘illegal sports gambling platform’](https://www.latimes.com/business/story/2026-12-02/california-sues-kalshi-alleging-it-operates-illegal-sports-gambling-platform)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"e98586b67a770a10\", \"sheet_id\": \"195\"}}`",
+  "resolution_criteria": "This question will resolve as the number of US states which enter litigation against Kalshi or Polymarket during December 2026.\n\nStates which are already in litigation against either Kalshi or Polymarket (including pending appeals) before December 2026 will not be considered for this question.",
+  "fine_print": "A lawsuit will count regardless of whether the State, or Kalshi/Polymarket file it.\n\nThis question will resolve based upon credible sources. Trackers such as [predictionmarketlaws.com](https://predictionmarketlaws.com/) may be used, but will be supplemented by media sources.",
+  "close_time": "2026-12-22T06:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-22T03:41:27.393578+00:00",
+  "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5+"
+  ],
+  "previous_failures": 2,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 199.7
+}
