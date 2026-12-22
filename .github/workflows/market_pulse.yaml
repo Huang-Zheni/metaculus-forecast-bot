@@ -101,6 +101,7 @@ jobs:
             mkdir -p state
             if git fetch -q --depth 1 origin bot-logs 2>/dev/null; then
               git show FETCH_HEAD:state/market_pulse.json > state/market_pulse.json 2>/dev/null || rm -f state/market_pulse.json
+              git checkout FETCH_HEAD -- state/mp_cache 2>/dev/null || true   # FRED fallback copies
             fi
           }
           # Job timeout is 355 min. Only start an iteration if it can finish

@@ -12,9 +12,11 @@ from __future__ import annotations
 import csv
 import io
 import logging
+import os
 import time
 from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import numpy as np
@@ -69,7 +71,7 @@ class Series:
         return None
 
 
-def _get(url: str, params: dict | None = None, tries: int = 3, timeout: int = 20) -> requests.Response:
+def _get(url: str, params: dict | None = None, tries: int = 3, timeout: int = 20) -> requests.Response:  # noqa: D103
     last: Exception | None = None
     for k in range(tries):
         try:
@@ -79,8 +81,34 @@ def _get(url: str, params: dict | None = None, tries: int = 3, timeout: int = 20
             last = DataError(f"HTTP {r.status_code} for {url}")
         except requests.RequestException as e:
             last = e
-        time.sleep(1.5 * (k + 1))
+        time.sleep(3 * (k + 1))
     raise DataError(f"GET {url} failed: {last}")
+
+
+FRED_CACHE_DIR = Path(os.getenv("MP_CACHE_DIR", "state/mp_cache"))
+FRED_CACHE_MAX_AGE_DAYS = 7
+
+
+def _fred_cache_write(series_id: str, text: str) -> None:
+    try:
+        FRED_CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        (FRED_CACHE_DIR / f"fred_{series_id}.csv").write_text(text)
+    except OSError as e:
+        logger.info(f"could not cache FRED {series_id}: {e}")
+
+
+def _fred_cache_read(series_id: str) -> str | None:
+    p = FRED_CACHE_DIR / f"fred_{series_id}.csv"
+    if not p.exists():
+        return None
+    text = p.read_text()
+    last = text.strip().splitlines()[-1].split(",")[0] if text.strip() else ""
+    try:
+        if (date.today() - date.fromisoformat(last)).days > FRED_CACHE_MAX_AGE_DAYS:
+            return None
+    except ValueError:
+        return None
+    return text
 
 
 class MarketData:
@@ -152,11 +180,18 @@ class MarketData:
             raise self._cache[key]
         if key not in self._cache:
             try:
-                r = _get("https://fred.stlouisfed.org/graph/fredgraph.csv", {"id": series_id})
+                r = _get("https://fred.stlouisfed.org/graph/fredgraph.csv", {"id": series_id}, tries=4)
+                text = r.text
+                _fred_cache_write(series_id, text)
             except DataError as e:
-                self._cache[key] = e
-                raise
-            rows = list(csv.reader(io.StringIO(r.text)))
+                # FRED intermittently returns 403 to GitHub runners (seen 2026-12-19..21):
+                # fall back to the last good download kept in state/ (persisted on bot-logs).
+                text = _fred_cache_read(series_id)
+                if text is None:
+                    self._cache[key] = e
+                    raise
+                logger.warning(f"FRED {series_id} unavailable ({e}); using cached copy")
+            rows = list(csv.reader(io.StringIO(text)))
             dates, vals = [], []
             for row in rows[1:]:
                 if len(row) < 2 or row[1] in ("", "."):

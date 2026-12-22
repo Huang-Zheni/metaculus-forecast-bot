@@ -366,3 +366,31 @@ def test_unrevealed_cp_does_not_break_the_model(cfg, aggs):
     q["aggregations"] = aggs
     cdf, info, _ = model_cdf(FakeMD(), spec, q, cfg, {})
     assert "cp_blend" not in info and len(cdf) == 201
+
+
+def test_fred_falls_back_to_cache(tmp_path, monkeypatch):
+    """FRED 403 (seen 2026-12-19..21 on GitHub runners) → use the last good copy."""
+    from market_pulse import data as mdata
+
+    monkeypatch.setattr(mdata, "FRED_CACHE_DIR", tmp_path)
+    today = date.today()
+    rows = "\n".join(f"{(today - timedelta(days=i)).isoformat()},{4 + i / 100:.2f}" for i in range(200, 0, -1))
+    calls = {"n": 0}
+
+    class R:
+        status_code = 200
+        text = "DATE,DGS10\n" + rows
+
+    def fake_get(url, params=None, tries=3, timeout=20):
+        calls["n"] += 1
+        if calls["n"] == 1:
+            return R()
+        raise mdata.DataError("HTTP 403")
+
+    monkeypatch.setattr(mdata, "_get", fake_get)
+    first = mdata.MarketData().fred("DGS10")       # downloads and caches
+    second = mdata.MarketData().fred("DGS10")      # FRED fails → cached copy
+    assert len(second.dates) == len(first.dates) == 200
+    (tmp_path / "fred_DGS10.csv").write_text("DATE,DGS10\n2020-01-02,1.0\n" * 1)
+    with pytest.raises(mdata.DataError):            # stale cache is not used
+        mdata.MarketData().fred("DGS10")
