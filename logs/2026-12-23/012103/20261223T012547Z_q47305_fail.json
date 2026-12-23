@@ -1,0 +1,26 @@
+{
+  "question_id": 47305,
+  "post_id": 47054,
+  "url": "https://www.metaculus.com/questions/47054",
+  "type": "BinaryQuestion",
+  "title": "Will Anthropic make a successor to Claude Opus 5.5 or Claude Fable 5.2 generally available before January 7, 2027?",
+  "background": "This tests a newly announced, open-ended safety pause; the uncertainty is the event itself. On November 30, Dario Amodei said Anthropic had paused the general release of new frontier models until its misuse classifiers improve, with no end date. Release trackers had expected the next Anthropic model in early-to-mid December, and rumors point to an Opus 5.6.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"129c4499459a805c\", \"sheet_id\": \"203\"}}`",
+  "resolution_criteria": "This resolves as Yes if, after this question opens and before January 7, 2027, Pacific Time, Anthropic makes a successor to Claude Opus 5.5 or Claude Fable 5.2 generally available through Claude.ai or its API, according to [credible sources](https://www.metaculus.com/faq/#definitions).",
+  "fine_print": "",
+  "close_time": "2026-12-23T03:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-07T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-23T01:21:28.180102+00:00",
+  "previous_failures": 4,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 259.7
+}
