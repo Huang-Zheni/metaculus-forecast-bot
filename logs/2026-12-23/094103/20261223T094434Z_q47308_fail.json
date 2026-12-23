@@ -1,0 +1,33 @@
+{
+  "question_id": 47308,
+  "post_id": 47057,
+  "url": "https://www.metaculus.com/questions/47057",
+  "type": "MultipleChoiceQuestion",
+  "title": "How many Democratic members-elect will vote for someone other than Hakeem Jeffries or answer “Present” on the first Speaker ballot of the 120th Congress?",
+  "background": "The House elects its Speaker when the 120th Congress convenes on Jan 3, 2027. Jeffries is almost certain to win because Democrats hold about 260 seats, so the interesting uncertainty is how big the protest is. Eleven Democrats opposed him in the Nov 18 caucus vote, a twelfth said he would have, and some freshmen (e.g. Angela Gonzales-Torres, Don Leonard) have said publicly they will oppose him on the floor. Floor protest votes often shrink once leadership offers concessions, so the count could plausibly be anywhere from 0 to about 15. Count Democrats who vote for someone else, vote \"present,\" per the House Clerk's official roll call.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"6174d2a2f6444f20\", \"sheet_id\": \"209\"}}`",
+  "resolution_criteria": "This question resolves to the number of Democratic members-elect the House Clerk records in the final tally of the first ballot as voting for someone other than Jeffries or answering “Present.” Members listed as “Not Voting” are excluded.",
+  "fine_print": "If no vote takes place before January 7, 2027, the question resolves as 0.",
+  "close_time": "2026-12-23T12:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-08T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-23T09:41:28.504410+00:00",
+  "options": [
+    "0",
+    "1–2",
+    "3–5",
+    "6–10",
+    "11 or more"
+  ],
+  "previous_failures": 2,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 185.5
+}
