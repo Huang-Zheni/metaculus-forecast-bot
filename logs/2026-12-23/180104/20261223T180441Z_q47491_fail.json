@@ -1,0 +1,25 @@
+{
+  "question_id": 47491,
+  "post_id": 47245,
+  "url": "https://www.metaculus.com/questions/47245",
+  "type": "BinaryQuestion",
+  "title": "Will Levent Alpöge's \"anonymous-for-now\" collaborator on the December 2026 abc conjecture proofs be publicly named between December 24, 2026 and January 7, 2027?",
+  "background": "Alpöge announced several results with a colleague he did not name. [Andrew Sutherland’s verification page](https://math.mit.edu/~drew/alpoge-anon-claude/index.html) labels the collaborator Anonymous. This question concerns attribution alone.        \nOn December 12, Alpöge supplied 15 Lean projects (~14.6 million lines) to MIT's Andrew Sutherland, whose verification page — titled \"Verification of the Alpöge–Anonymous–Claude Lean proofs\" (https://math.mit.edu/~drew/alpoge-anon-claude/index.html) — reported on December 14 that all 41 statements pass checks (only standard axioms, kernel-accepted). The proofs' identifiers were deliberately obfuscated (e.g. `w490576.w765667`), drawing criticism such as Daniel Litt's \"anti-scientific behavior.\" Also on December 12, OpenAI posted its own manuscripts and Lean proofs on abc and related problems. As of December 15, 2026, news coverage (Scientific American, Quanta, and others) consistently reports that the collaborator remains unnamed, no human-readable paper has appeared, and Anthropic has not commented publicly on the identity.\n\nKey considerations: \"anonymous-for-now\" implies eventual disclosure, plausibly alongside a paper/arXiv release; but the holiday period, deliberate obfuscation, and Alpöge's slow release pattern could delay it past early January.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"fa99cbe5152aba9d\", \"sheet_id\": \"227\"}}`",
+  "resolution_criteria": "This question resolves Yes if the “anonymous-for-now colleague” in [Levent Alpöge’s December 7 post](https://x.com/__alpoge__/status/2130080183470411888) is first publicly identified by name from December 24, 2026 through January 7, 2027 inclusive, UTC. The disclosure must come from Alpöge, the collaborator or Anthropic. A report by [credible sources](https://www.metaculus.com/faq/#definitions) explicitly confirming the identity with one of those parties also qualifies. If there is no qualifying disclosure by the end of the window, it resolves No.",
+  "fine_print": "The disclosure must unambiguously link the name to that colleague. A byline or repository credit can qualify only if it establishes that link. Guesses and unconfirmed claims do not qualify. A nonhuman collaborator must be specifically identified. Use the earliest qualifying public disclosure, even if documented later. If it precedes December 24, annul the question.",
+  "close_time": "2026-12-23T21:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-08T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-23T18:01:28.970508+00:00",
+  "previous_failures": 0,
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 192.3
+}
