@@ -1,0 +1,25 @@
+{
+  "question_id": 47306,
+  "post_id": 47055,
+  "url": "https://www.metaculus.com/questions/47055",
+  "type": "BinaryQuestion",
+  "title": "Will Nvidia announce a GeForce RTX 50 SUPER desktop graphics card before January 7, 2027?",
+  "background": "January 6 is the first full show-floor day of CES 2027. At CES 2024, Nvidia announced three RTX 40 SUPER cards that went on sale later that month. Reports in November 2026 disagreed about whether a 24 GB RTX 5080 would arrive in early 2027. Under these criteria, that card would qualify only if Nvidia includes “SUPER” in its name.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"bfc3cc9f5a1ab255\", \"sheet_id\": \"208\"}}`",
+  "resolution_criteria": "This question resolves as Yes if, before January 7, 2027, Las Vegas time, Nvidia publicly announces a GeForce RTX 50-series desktop graphics card with “SUPER” in its official model name.",
+  "fine_print": "The card may go on sale later.",
+  "close_time": "2026-12-23T06:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-07T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-23T03:01:28.945590+00:00",
+  "previous_failures": 0,
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 291.5
+}
