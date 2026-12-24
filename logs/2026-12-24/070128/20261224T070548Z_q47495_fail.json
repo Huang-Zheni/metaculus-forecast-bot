@@ -1,0 +1,26 @@
+{
+  "question_id": 47495,
+  "post_id": 47249,
+  "url": "https://www.metaculus.com/questions/47249",
+  "type": "BinaryQuestion",
+  "title": "Will the Case-Shiller home price index for Phoenix fall year over year in October 2026?",
+  "background": "In [September 2026](https://press.spglobal.com/2026-11-24-S-P-Cotality-Case-Shiller-Index-Reports-Annual-Gain-in-September-2026), Phoenix’s annual change was +0.44%. [FRED](https://fred.stlouisfed.org/data/PHXRNSA) showed an October 2025 index level of about 324.68 as of December 17, 2026. S&P can revise prior values.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"15964d123d64d1d7\", \"sheet_id\": \"224\"}}`",
+  "resolution_criteria": "This question resolves Yes if the 1-Year Change (%) shown for Phoenix in the metropolitan-area table of the first [S&P Cotality Case-Shiller release](https://press.spglobal.com/) reporting that city’s October 2026 annual change is less than zero. Otherwise it resolves No.",
+  "fine_print": "Use the displayed annual percentage change for the series without seasonal adjustment. Both 0.00% and −0.00% resolve No. If the figure is missing, wait for its first publication. An exact copy of the S&P table may be used. Do not recompute the change from index levels. Ignore subsequent revisions.",
+  "close_time": "2026-12-24T09:00:00+00:00",
+  "scheduled_resolution_time": "2026-12-29T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-24T07:01:54.319171+00:00",
+  "previous_failures": 3,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 234.0
+}
