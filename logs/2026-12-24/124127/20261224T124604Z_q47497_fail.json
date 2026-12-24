@@ -1,0 +1,26 @@
+{
+  "question_id": 47497,
+  "post_id": 47251,
+  "url": "https://www.metaculus.com/questions/47251",
+  "type": "BinaryQuestion",
+  "title": "Will a Met Office snow or ice warning be in force anywhere in the UK on New Year’s Day 2027?",
+  "background": "The Met Office issues National Severe Weather Warnings (yellow, amber, red) for hazards including rain, wind, snow, ice, fog, thunderstorms and extreme heat; snow and ice can be warned separately or in combination. Warnings are published on the Met Office UK warnings page (https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings), which shows a seven-day outlook.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"e3a6ab8400c35c83\", \"sheet_id\": \"217\"}}`",
+  "resolution_criteria": "This question resolves as Yes if a yellow, amber or red [Met Office warning](https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings) listing snow or ice is in force anywhere in the UK at any point for January 1, 2027. This includes combined hazards and warnings issued earlier. It excludes cancelled warnings that never took effect that day.",
+  "fine_print": "",
+  "close_time": "2026-12-24T15:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-01T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-24T12:42:07.763685+00:00",
+  "previous_failures": 2,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 237.2
+}
