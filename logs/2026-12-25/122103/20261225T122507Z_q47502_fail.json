@@ -1,0 +1,32 @@
+{
+  "question_id": 47502,
+  "post_id": 47256,
+  "url": "https://www.metaculus.com/questions/47256",
+  "type": "NumericQuestion",
+  "title": "What will voter turnout be in the first round of Serbia’s December 2026 presidential election?",
+  "background": "Turnout in the first round of Serbia’s presidential elections was 57.77% in 2012, 54.36% in 2017, and 58.62% in 2022. The October 2026 parliamentary election drew 68.89% of registered voters. On December 3, former president Aleksandar Vučić’s Serbian Progressive Party voted to boycott the December presidential election.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"1c7820eb7dbd23d4\", \"sheet_id\": \"213\"}}`",
+  "resolution_criteria": "This question resolves to the turnout percentage in the first formal decision by Serbia’s [Republic Electoral Commission](https://www.rik.parlament.gov.rs/) adopting preliminary results for the first round scheduled for December 27, 2026. Divide the number of voters who turned out by the number of registered voters covered by that same decision, multiply by 100 and round to two decimal places.",
+  "fine_print": "Use the turnout count even if the commission gives a different number of voters who voted. If it gives only the turnout percentage, use that figure. Ignore live tallies, election-night estimates, subsequent revisions and any runoff. If the commission skips a formal preliminary decision or omits turnout and the necessary counts, use the equivalent figures in its final first-round results.",
+  "close_time": "2026-12-25T15:00:00+00:00",
+  "scheduled_resolution_time": "2027-01-07T00:00:00+00:00",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ],
+  "run_started_utc": "2026-12-25T12:21:29.077872+00:00",
+  "bounds": {
+    "lower": "25.0",
+    "upper": "75.0",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "%"
+  },
+  "previous_failures": 1,
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 218.6
+}
