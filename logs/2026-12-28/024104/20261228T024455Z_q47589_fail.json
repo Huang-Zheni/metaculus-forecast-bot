@@ -1,0 +1,32 @@
+{
+  "question_id": 47589,
+  "post_id": 47344,
+  "url": "https://www.metaculus.com/questions/47344",
+  "type": "DiscreteQuestion",
+  "title": "What will Eurostat's first estimate of euro area annual industrial producer price inflation (domestic market, total industry) for November 2026 be?",
+  "background": "Eurostat's monthly industrial producer price release is the euro area's headline factory-gate price gauge. Its 3 December 2026 release reported that in October 2026 euro area industrial producer prices (domestic market, total industry) rose 1.7% month on month and 13.1% year on year, after September's revised +2.6% m/m and +11.2% y/y. The annual rate has climbed every month since June 2026, when it was 4.6% (August: 8.3%). Annual rates by main industrial grouping in October: energy +36.7% (the highest since December 2022), intermediate goods +7.4%, capital goods +2.8%, durable consumer goods +3.1%, non-durable consumer goods -0.4%; total industry excluding energy +3.9%.\n\nThe mechanical arithmetic matters. November 2025 — the base month now dropping out — saw euro area producer prices rise 0.5% m/m and fall 1.7% y/y. With October 2026 at +13.1% y/y, a November 2026 monthly change of +0.5% would leave the annual rate at about 13.1%, while +1.0% m/m would lift it to roughly 13.7% and +1.7% m/m (a repeat of October's pace) to roughly 14.5%.\n\nNational November 2026 producer price data are already out and are the main input for forecasting the euro area aggregate: Germany +0.4% m/m and +8.5% y/y (energy +19.5% y/y, mineral oil products -1.2% m/m), France +2.4% m/m and +9.6% y/y on all markets (+2.6% m/m and +7.8% y/y on the home market), Italy +0.3% m/m and +15.2% y/y (+19.4% y/y domestic; electricity and gas +4.2% m/m and +50.3% y/y; refined petroleum -11.4% m/m), and Spain +19.6% y/y. Energy markets pulled in opposite directions in November: crude oil prices fell sharply on the month while European wholesale gas and electricity prices remained far above year-earlier levels.\n\nThe wider inflation backdrop is a re-acceleration: euro area HICP inflation was 3.7% in November 2026, and on 17 December 2026 the ECB raised its three key rates by 25 basis points (deposit facility rate 2.75%), with staff projections of 3.1% headline HICP inflation in both 2026 and 2027. The data are drawn from Eurostat dataset sts_inppd_m; the November 2026 figures are scheduled for release on 7 January 2027 at 11:00 CET.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "resolution_criteria": "This question resolves to the annual percentage change in industrial producer prices for the euro area, total industry on the domestic market, in November 2026, as first published by Eurostat in its euro-indicator news release \"Industrial producer prices, domestic market\" on 7 January 2027 at 11:00 CET, accessible via Eurostat's Euro indicators page (https://ec.europa.eu/eurostat/en/news/euro-indicators).\n\nThe value is the euro area figure stated in that release for November 2026 compared with November 2025 (for example, a published value of 13.4% resolves as 13.4). Revisions to this figure published after 7 January 2027 do not affect resolution.",
+  "fine_print": "If the 7 January 2027 release cannot be accessed, the first-published annual rate for November 2026 is taken from the Eurostat dataset sts_inppd_m, \"Producer prices in industry, domestic market - monthly data\" (https://ec.europa.eu/eurostat/databrowser/view/sts_inppd_m/default/table?lang=en): euro area, total industry, rate of change on the same month of the previous year. If that is also unavailable, [credible sources](https://www.metaculus.com/faq/#definitions) will be used.\n\nA delay in publication does not change the resolution value; the question resolves once the first estimate appears.\n\nThe euro area aggregate is the one Eurostat reports in the release; figures for the EU or for individual Member States are not used.",
+  "close_time": "2026-12-28T05:03:09+00:00",
+  "scheduled_resolution_time": "2027-01-07T10:00:00+00:00",
+  "tournaments": [
+    "minibench"
+  ],
+  "run_started_utc": "2026-12-28T02:41:28.808130+00:00",
+  "bounds": {
+    "lower": "10.95",
+    "upper": "15.05",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "%"
+  },
+  "previous_failures": 1,
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 206.5
+}

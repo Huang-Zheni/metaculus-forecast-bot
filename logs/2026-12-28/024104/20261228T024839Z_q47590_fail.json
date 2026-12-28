@@ -1,0 +1,32 @@
+{
+  "question_id": 47590,
+  "post_id": 47345,
+  "url": "https://www.metaculus.com/questions/47345",
+  "type": "DiscreteQuestion",
+  "title": "What will be the advance seasonally adjusted initial unemployment claims figure for the week ending January 2, 2027?",
+  "background": "Initial claims for unemployment insurance are a weekly count of new applications for state unemployment benefits, published by the U.S. Department of Labor's Employment and Training Administration every Thursday at 08:30 ET (shifted when a Thursday is a federal holiday). The seasonally adjusted advance figure is the headline number; each release also carries the four-week moving average, insured (continuing) unemployment, unadjusted totals, state-level breakdowns, a 52-week seasonally adjusted history, and the seasonal factors applied.\n\nStatus as of December 26, 2026: In the release for the week ending December 19, 2026 (published December 23), the advance seasonally adjusted initial claims figure was 181,000, unchanged from the prior week's unrevised 181,000. The four-week moving average fell to 184,500 — reported as the lowest since 1969 — and insured unemployment was 1,652,000 with an insured unemployment rate of 1.1%. Unadjusted initial claims were 218,957, versus 264,566 in the same week a year earlier, and the seasonally adjusted prior-year figure for the comparable week was 215,000. Recent seasonally adjusted weekly readings: 202,000 (week ending November 14), 191,000 (November 21), 181,000 (November 28), 195,000 (December 5), 181,000 (December 12) and 181,000 (December 19).\n\nContext: The labor market has been in a low-hire, low-fire state. The November 2026 Employment Situation report (published December 4) showed nonfarm payrolls falling by 6,000, the unemployment rate at 4.0% (the lowest since January 2025), labor force participation at 61.8%, and average hourly earnings up 0.2% on the month and 3.0% year on year; payroll gains for September and October were revised down by a combined 78,000. Low claims alongside weak hiring have been read by economists as evidence of few layoffs rather than strong demand for workers.\n\nTiming: The release covering the week ending December 26, 2026 is due on Thursday, December 31, 2026 and will already be public before this question opens. This question covers the following release, for the week ending January 2, 2027, scheduled for Thursday, January 7, 2027 at 08:30 ET. That reference week includes New Year's Day (Friday, January 1, 2027), which distorts filing and processing patterns and makes the seasonal adjustment for that week a material source of uncertainty; the DOL publishes the seasonal factors it applies and the full 52-week history in each release, and the state-level advance figures allow forecasters to build up an estimate from state trends.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "resolution_criteria": "This question resolves to the advance seasonally adjusted figure for initial claims for unemployment insurance for the week ending January 2, 2027, measured in thousands of claims, as published by the U.S. Department of Labor's Employment and Training Administration in its weekly Unemployment Insurance Claims news release — the first release reporting the week ending January 2, 2027, scheduled for Thursday, January 7, 2027 at 08:30 ET (13:30 UTC). The release is posted at https://www.dol.gov/ui/data.pdf and archived under https://www.dol.gov/newsroom/releases/eta; the figure appears in the first paragraph, so a reported figure of \"181,000\" resolves as 181. The advance figure in that release governs; any revision to that week's figure published in a later release is not used. If that release is not issued, the question resolves on the advance figure for the week ending January 2, 2027 as reported by [credible sources](https://www.metaculus.com/faq/#definitions).",
+  "fine_print": "The value used is the advance seasonally adjusted initial claims figure, not the four-week moving average, not insured (continuing) unemployment, and not the unadjusted figure.",
+  "close_time": "2026-12-28T05:03:46+00:00",
+  "scheduled_resolution_time": "2027-01-07T14:00:00+00:00",
+  "tournaments": [
+    "minibench"
+  ],
+  "run_started_utc": "2026-12-28T02:41:28.808213+00:00",
+  "bounds": {
+    "lower": "139.5",
+    "upper": "280.5",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "k claims"
+  },
+  "previous_failures": 1,
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 430.3
+}
