@@ -1,0 +1,33 @@
+{
+  "question_id": 47610,
+  "post_id": 47365,
+  "url": "https://www.metaculus.com/questions/47365",
+  "type": "NumericQuestion",
+  "title": "What will NVIDIA's (NVDA) closing share price be on January 8, 2027?",
+  "background": "NVIDIA Corporation (NASDAQ: NVDA) is a semiconductor and AI-computing company. With roughly 24.1 billion shares outstanding, its market capitalisation was about $3.40 trillion at the close on December 24, 2026.\n\nSTATUS QUO. NVDA closed at $141.83 on December 24, 2026 (an early 1:00 p.m. ET close ahead of Christmas), up 0.72% on the day. That is about 24.5% below the December 31, 2025 close and roughly 41% below its all-time closing high of $239.24 on October 6, 2026; its 52-week closing low of $119.22 was set on December 15, 2026. Trailing-twelve-month P/E was about 15x. Recent daily closes: Dec 15 $119.22; Dec 16 $123.28; Dec 17 $137.77 (+11.75%); Dec 18 $141.22; Dec 21 $141.44; Dec 22 $134.93 (−4.60%); Dec 23 $140.81 (+4.36%); Dec 24 $141.83. Single-day moves of 4–12% have been routine in December 2026.\n\nWHY THE VOLATILITY. A scandal broke in late October 2026 over reports of undisclosed personal and business ties between CEO Jensen Huang and Alice Huang, a former executive of Singapore-based Megaspeed, amid questions about Megaspeed's China links. Jensen Huang resigned on November 11, 2026 for violations of the company's Code of Conduct and Conflict of Interest Policy; NVIDIA later disclosed that he forfeited unvested equity worth roughly $189 million and that his annual base salary was cut to $1 through fiscal 2028 (Form 8-K dated December 7, 2026: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm). The board unanimously reinstated him as President, CEO and director, as announced on November 23, 2026 (https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director). NVIDIA's December 2026 quarterly report disclosed SEC, DOJ and state inquiries plus eight related lawsuits, including federal securities class actions covering a class period of December 19, 2024 – November 12, 2026; the lead-plaintiff deadline is January 8, 2027.\n\nCATALYSTS INSIDE THE WINDOW (December 28, 2026 – January 8, 2027). CES 2027 runs January 5–9 in Las Vegas; NVIDIA has a showcase at the Fontainebleau hotel and several sessions on January 6, though no Jensen Huang keynote appears on the official schedule — The Information has reported he plans to appear as a \"featured guest\". On January 8, 2027 at 8:30 a.m. ET the BLS publishes the December 2026 Employment Situation report (prior: −6,000 payrolls, 4.0% unemployment), a market-wide macro catalyst landing on the resolution day itself (https://www.bls.gov/schedule/2027). ISM services PMI (Jan 7) and JOLTS (Jan 5) also fall in the window. NVIDIA's next earnings report is not expected until about February 24, 2027, so no earnings release falls inside the window.\n\nRESOLUTION SOURCE. Yahoo Finance's NVDA historical prices page lists the official Nasdaq daily close for each session; Stock Analysis's history page (data from S&P Global Market Intelligence) is the fallback.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "resolution_criteria": "This question resolves to the closing price of NVIDIA Corporation (NASDAQ: NVDA) common stock for the regular trading session of January 8, 2027, in US dollars, as shown in the \"Close\" column of the historical prices table for NVDA on Yahoo Finance (https://finance.yahoo.com/quote/NVDA/history/). For example, if that table shows a Close of 152.30 for January 8, 2027, the question resolves as 152.30. If the Yahoo Finance table does not display a Close value for January 8, 2027, the \"Close\" value for that date on Stock Analysis (https://stockanalysis.com/stocks/nvda/history/) will be used instead.",
+  "fine_print": "The \"Close\" column is used, not \"Adj Close\". If the Nasdaq Stock Market does not hold a regular trading session on January 8, 2027, the question is annulled.",
+  "close_time": "2026-12-28T13:47:13+00:00",
+  "scheduled_resolution_time": "2027-01-08T23:00:00+00:00",
+  "tournaments": [
+    "minibench"
+  ],
+  "run_started_utc": "2026-12-28T12:21:29.529463+00:00",
+  "bounds": {
+    "lower": "100.0",
+    "upper": "190.0",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "$"
+  },
+  "previous_failures": 4,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 214.2
+}
