@@ -1,0 +1,32 @@
+{
+  "question_id": 47611,
+  "post_id": 47366,
+  "url": "https://www.metaculus.com/questions/47366",
+  "type": "NumericQuestion",
+  "title": "What will India's maximum all-India power demand met be on 7 January 2027, in GW?",
+  "background": "India's \"maximum demand met during the day\" — commonly called all-India peak demand met — is the highest simultaneous electricity load the national grid served on a given day, reported in megawatts (MW) by Grid-India (the National Load Despatch Centre) in its Daily Power Supply Position (PSP) reports, which are published the day after the date they cover. It is the standard headline measure of Indian electricity demand, quoted by the Ministry of Power and the Central Electricity Authority, and the daily series is mirrored by data aggregators such as FactIQ.\n\nDemand has grown rapidly. The all-time high is 270,820 MW, met on 21 May 2026, and India's 2026 annual peak was about 11.7% above 2025. Other 2026 highs include 256.1 GW on 25 April, 264.8 GW in late June, and an unusual 269 GW on 10 September.\n\nWinter demand is well below summer, but this winter is markedly stronger than last. Monthly peak demand met was 237.3 GW in January 2025 and 245.4 GW in January 2026 (daily highs in January 2026: 245 GW on 9 January, 240 GW on 12 January, 243 GW on 13 January). In the current season, November 2026 peaked at 235,562 MW (27 November), while December 2026 climbed from roughly 237 GW in the first days of the month to 246,428 MW on 16 December, 253,068 MW on 18 December (the winter's high so far), 250,258 MW on 19 December and 250,758 MW on 25 December. The corresponding date a year earlier (28 December 2025) stood at 226,172 MW, about 11% lower.\n\nDaily winter peaks are driven mainly by weather — cold waves in northern India lift morning and evening heating load — together with industrial and agricultural demand and weekday effects; the daily maximum usually falls outside afternoon solar hours (on 16 December 2026 it was reached at 09:28 IST). 7 January 2027 is a Thursday. Because year-on-year growth has been strong (about +3.4% in January 2026 and roughly +11% in December 2026), simply repeating last January's level is likely to understate demand; those growth rates point to daily peaks around 250–265 GW in early January 2027.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "resolution_criteria": "This question resolves on India's all-India maximum demand met during the day for 7 January 2027 (Indian Standard Time) — the \"Max Demand Met during the day (MW)\" figure in Grid-India's (NLDC) Daily PSP Report for that date, which is the authoritative source. For convenience the same daily series is displayed on the FactIQ page \"India Maximum demand met during the day - All India\" (https://www.factiq.com/series/mospi%3A%3Amospi-gridindia%3Amax_demand_met_all-india); if the two differ, the Grid-India report governs. The figure is reported in MW and converts to the answer in GW by dividing by 1,000 — a reported value of 250,758 MW resolves as 250.758. The value displayed at the time of resolution is used and later revisions do not change the resolution; if neither source reports a value for 7 January 2027, the figure reported for that date by [credible sources](https://www.metaculus.com/faq/#definitions) will be used.",
+  "fine_print": "",
+  "close_time": "2026-12-28T14:00:45+00:00",
+  "scheduled_resolution_time": "2027-01-08T12:00:00+00:00",
+  "tournaments": [
+    "minibench"
+  ],
+  "run_started_utc": "2026-12-28T11:21:29.902481+00:00",
+  "bounds": {
+    "lower": "235.0",
+    "upper": "280.0",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "GW"
+  },
+  "previous_failures": 1,
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 208.6
+}
