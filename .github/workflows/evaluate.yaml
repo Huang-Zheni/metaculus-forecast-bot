@@ -4,6 +4,8 @@ name: Evaluate past forecasts
 # the bot-logs branch under logs/reports/.
 on:
   workflow_dispatch:
+  push:
+    branches: ["eval/**"]
 
 permissions:
   contents: write
