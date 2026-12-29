@@ -1,0 +1,33 @@
+{
+  "question_id": 47638,
+  "post_id": 47393,
+  "url": "https://www.metaculus.com/questions/47393",
+  "type": "NumericQuestion",
+  "title": "What will the snow depth at Rein i.T. Tristenboden, South Tyrol, be on 8 January 2027?",
+  "background": "Snow depth in South Tyrol is measured by the Province of Bolzano's hydro-meteo network — roughly 85 automatic snow measuring points, from valley floors up to about 3,300 m, reporting snow height on the ground (HS) in centimetres and published under an open licence (CC0). Third parties mirror this network; SnowSure keeps the day-by-day series per station (one value per UTC day, the newest reading of that day), which is the series this question uses.\n\nRein i.T. Tristenboden (station 54100SF, 2,450 m, Ahrntal in the Zillertal Alps) holds the deepest snowpack reported anywhere in the province this season and, as of 26 December 2026, the deepest of any station in SnowSure's Italy list. Its recent daily readings: 156.2 cm on 24 December, 182.1 cm on 25 December (season high, after a three-day gain of about 61 cm), and 168.9 cm on 26 December — the snowpack is now settling after the pre-Christmas storm cycle.\n\nThe regional picture on 26 December 2026 shows a strong north-east/south-west gradient: Pfunders Stutzenalm 124.5 cm, Weissenbach Fadner Alm 119 cm, Gsies Pfinnalm 96.8 cm and Sexten Rotwandwiesen 70 cm, against 168.9 cm at Tristenboden.\n\nOutlook: ECMWF-based two-week guidance to 8 January 2027, as compiled in PeakVisor's South Tyrol snow report, makes the Upper Ahr Valley — Tristenboden's area — the snowiest forecast region with about 49 cm of new snow expected, followed by the Zillertal Alps South (44 cm), Stubai Alps South (41 cm), Durreck Range (40 cm) and Langtaufers (40 cm), with 27 of 29 forecast areas given better-than-even odds of at least 20 cm. Further accumulation at 2,450 m is therefore likely, but the balance between new snowfall and settlement or melt over the following two weeks is what determines the 8 January reading.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
+  "resolution_criteria": "Resolves to the snow depth in centimetres recorded for Rein i.T. Tristenboden (Province of Bolzano hydro-meteo network, station 54100SF, 2,450 m) on 8 January 2027, taken from the station's 2026–27 daily series on SnowSure — JSON at https://snowsure.ai/api/v1/stations/it/bolzano-rein-i-t-tristenboden , human-readable page at https://www.snowsure.ai/stations/it/bolzano-rein-i-t-tristenboden . The value is the series entry dated 2027-01-08 (SnowSure's single value for that UTC day, i.e. the newest reading of that day) as displayed at the time of resolution, with the unrounded JSON figure taking precedence over the rounded figure shown on the station page; a reading of 182.1 cm would resolve as 182.1. If the series has no entry dated 2027-01-08, the most recent entry dated 2027-01-07 or 2027-01-06 is used instead; if it has none of these, the question is annulled.",
+  "fine_print": "If SnowSure permanently ceases publishing, the value used is the newest reading for this station before 00:00 UTC on 2027-01-09 in the Province of Bolzano hydro-meteo network (the upstream source of these readings).",
+  "close_time": "2026-12-29T12:52:18+00:00",
+  "scheduled_resolution_time": "2027-01-09T12:00:00+00:00",
+  "tournaments": [
+    "minibench"
+  ],
+  "run_started_utc": "2026-12-29T11:01:28.387050+00:00",
+  "bounds": {
+    "lower": "100.0",
+    "upper": "280.0",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "cm"
+  },
+  "previous_failures": 3,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 252.4
+}
