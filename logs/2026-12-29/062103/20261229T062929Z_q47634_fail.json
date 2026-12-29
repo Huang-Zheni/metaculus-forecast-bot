@@ -1,0 +1,32 @@
+{
+  "question_id": 47634,
+  "post_id": 47389,
+  "url": "https://www.metaculus.com/questions/47389",
+  "type": "NumericQuestion",
+  "title": "How many deaths will be registered in England and Wales in the week ending 11 December 2026, according to the ONS release of 8 January 2027?",
+  "background": "The Office for National Statistics (ONS) publishes provisional counts of deaths registered in England and Wales by week, normally every two weeks, based on registrations supplied by the General Register Office. The most recent release, on 16 December 2026, covered week 49 of 2026 (week ending 4 December 2026): 11,938 deaths registered, 59 (0.5%) more than the previous week's 11,879, which is 2.5% above the ONS \"expected deaths\" comparator (296 more than expected). The age-standardised mortality rate was 970 per 100,000. England registered 11,217 deaths (2.9% above expected) and Wales 696 (2.2% below expected); the UK total, including Scotland and Northern Ireland, was 13,654. Of the week-49 deaths, 620 were due to influenza or pneumonia (1,754 involving it) and 107 due to COVID-19. The same week a year earlier (week ending 5 December 2025) registered 11,379 deaths, so the latest week is roughly 4.9% higher year-on-year.\n\nThe next release, on 8 January 2027 at 09:30, is titled \"week ending 11 December 2026\" and is expected to publish the week-50 figure (week 50 runs 5–11 December 2026). Because of the holiday publishing break, week 50 is the latest week that will be available on 8 January, so the number is not published anywhere before then.\n\nContext for forecasting: weekly registered deaths in England and Wales have run in the low 12,000s in recent winters, with substantial week-to-week noise and strong seasonality; the highest weekly total on record was 22,351 in the week ending 17 April 2020 during the COVID-19 pandemic. UK Health Security Agency surveillance shows influenza circulating at high levels in England in December 2026, although activity decreased in week 50 (laboratory positivity 22.9%, down from 26.2%; flu hospitalisation 13.92 per 100,000, down from 15.72), and no high-mortality signal above baseline was identified in England for week 48 (week ending 29 November 2026). Registered counts also reflect registration-office opening patterns, coroner referrals and reporting lags, and are provisional.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "resolution_criteria": "This question resolves to the number of deaths registered in England and Wales in week 50 of 2026 (the week ending 11 December 2026), as published by the Office for National Statistics in the release \"Deaths registered weekly in England and Wales, provisional: week ending 11 December 2026\", released at 09:30 UTC on 8 January 2027 (https://www.ons.gov.uk/releases/deathsregisteredweeklyinenglandandwalesprovisionalweekending11december2026). The resolving value is the figure for that week shown on the ONS weekly deaths dashboard (https://www.ons.gov.uk/visualisations/weeklydeathsdashboard) and/or in the accompanying 2026 edition of the \"Deaths registered weekly in England and Wales, provisional\" dataset (https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/weeklyprovisionalfiguresondeathsregisteredinenglandandwales). For scale, the equivalent figure for week 49 (week ending 4 December 2026) was 11,938 deaths; a resolving value of 12,340 deaths is entered as 12340.",
+  "fine_print": "\"England and Wales\" means the ONS headline total for England and Wales, which includes deaths of non-residents (equivalent to the dataset's \"England, Wales and non-residents\" total), not the sum of the England and Wales rows alone. The first published (provisional) value for week 50 is used; later revisions to that week do not change resolution. If the dashboard and the dataset disagree, the value in the 2026 edition dataset takes precedence. If the release is delayed, resolution waits for publication; if week 50 is not included in that release or dataset, the ONS week-50 figure as reported by [credible sources](https://www.metaculus.com/faq/#definitions) is used.",
+  "close_time": "2026-12-29T08:47:38+00:00",
+  "scheduled_resolution_time": "2027-01-08T12:00:00+00:00",
+  "tournaments": [
+    "minibench"
+  ],
+  "run_started_utc": "2026-12-29T06:21:28.814840+00:00",
+  "bounds": {
+    "lower": "10000.0",
+    "upper": "14500.0",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "deaths"
+  },
+  "previous_failures": 1,
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 481.1
+}
