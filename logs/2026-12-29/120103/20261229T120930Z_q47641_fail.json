@@ -1,0 +1,33 @@
+{
+  "question_id": 47641,
+  "post_id": 47396,
+  "url": "https://www.metaculus.com/questions/47396",
+  "type": "NumericQuestion",
+  "title": "What will the snow depth at Prettau Merbalm (Ahrntal, South Tyrol, 2,002 m) be at 07:00 CET on 8 January 2027?",
+  "background": "The Ahrntal (Valle Aurina) in northern South Tyrol received exceptional snowfall in the week before Christmas 2026. On 25 December the observer station at Kasern/Casere (1,590 m) measured 137 cm of snow on the ground — the deepest Christmas snow there since measurements began in 1981 — while Rein in Taufers reported 123 cm and Prettau 93 cm; the South Tyrol avalanche service rated the danger level 4 (\"high\") on 25–26 December. The nearest automatic snow-depth station of the Provincial Meteorological and Avalanche Warning Service is Prettau Merbalm (code 50360SF, 2,002 m), a few hundred metres from Kasern. Its snow depth rose from 36.9 cm at 07:00 CET on 14 December to 87.2 cm on 24 December and 119.0 cm at 07:00 on 25 December; it stood at 131.4 cm at 07:00 CET on 26 December and at 120.1 cm by 18:00 that day as the fresh snow settled. The station reports snow height every 10 minutes through the province's open hydro-meteo time-series service (sensor HS, in cm); an example query for a past window is https://geoservices.buergernetz.bz.it/services/meteo/v1/timeseries?station_code=50360SF&sensor_code=HS&date_from=202612250600&date_to=202612250800. For comparison, on 8 January 2026 the same station reported only about 26–42 cm, so the present snowpack is far above the recent norm. Medium-range outlooks issued around 23–26 December are uncertain: high pressure with sunshine was expected around 30 December–3 January, with a possibly unsettled, snowy spell around New Year (one 14-day model forecast for the Ahrntal mountains suggested roughly 25–30 cm of fresh snow on 31 December–1 January, followed by small daily amounts), and an ECMWF ensemble gave roughly a 50% chance of up to 88 cm of additional snow in the Alta Valle Aurina through 6 January — the highest of any South Tyrol forecast zone. The depth on 8 January will therefore depend mainly on how much snow falls in the first week of January and how much the existing snowpack settles.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "resolution_criteria": "This question resolves to the snow height (Schneehöhe, sensor code HS, in cm) reported for the South Tyrol weather station 50360SF \"Prettau Merbalm\" (2,002 m) by the Province of Bolzano's hydro-meteo time-series service, queried with station_code=50360SF, sensor_code=HS, date_from=202701080600 and date_to=202701080800 at https://geoservices.buergernetz.bz.it/services/meteo/v1/timeseries. The resolving value is the median of all HS readings timestamped between 06:00:00 and 08:00:00 CET on 8 January 2027 (for example, a median reading of 143.7 cm resolves as 143.7). If no reading exists in that window, the reading closest in time to 07:00 CET on 8 January 2027 is used. Data are taken as published by the service; later corrections are not applied.",
+  "fine_print": "If the time-series service is unavailable or station 50360SF has stopped reporting, the same station's snow-depth values for the 06:00–08:00 CET window on 8 January 2027 as shown on the province's own weather pages (weather.province.bz.it or the Meteo Browser at meteobrowser.eurac.edu) are used to compute the same median. If no value for this station and window can be established from any source, the question is annulled.",
+  "close_time": "2026-12-29T13:42:03+00:00",
+  "scheduled_resolution_time": "2027-01-08T12:00:00+00:00",
+  "tournaments": [
+    "minibench"
+  ],
+  "run_started_utc": "2026-12-29T12:01:29.316160+00:00",
+  "bounds": {
+    "lower": "80.0",
+    "upper": "250.0",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "cm"
+  },
+  "previous_failures": 3,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 480.7
+}
