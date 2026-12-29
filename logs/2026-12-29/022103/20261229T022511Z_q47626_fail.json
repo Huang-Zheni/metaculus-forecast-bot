@@ -1,0 +1,33 @@
+{
+  "question_id": 47626,
+  "post_id": 47381,
+  "url": "https://www.metaculus.com/questions/47381",
+  "type": "DiscreteQuestion",
+  "title": "What will the U.S. oil-directed rig count be in the Baker Hughes weekly rig count release on Friday, January 8, 2027?",
+  "background": "Baker Hughes has published a weekly U.S. rotary rig count since 1944 (and a Canadian count alongside it); the U.S. total is broken down into oil-directed, gas-directed and miscellaneous rigs. Releases normally appear on Fridays at about 1:00 p.m. ET, with data reflecting that week's count. Holiday scheduling has shifted recent releases: the Christmas-week count was published Wednesday, December 23, 2026, and the New Year-week count is scheduled for Wednesday, December 30, 2026 (in place of Friday, January 1, 2027); the following weekly release is scheduled for Friday, January 8, 2027.\n\nStatus as of the December 23, 2026 release: U.S. total 614 rigs (+2 week over week, +69 year over year), of which oil-directed 477 (+1), gas-directed 127 (+1) and miscellaneous 9-10. Recent oil-directed prints: 470 (week of Nov 25), 470 (Dec 4), 472 (Dec 11), 476 (Dec 18), 477 (Dec 23) — a gradual uptrend, with the oil count roughly 71 rigs above its level a year earlier (~406 in December 2025). The total U.S. count is at its highest level since April 2024, with the Permian (280 rigs) leading. The 2026 year-to-date average for the total U.S. count is about 573 versus 562 in 2025. Typical week-to-week moves in the oil-directed count are in the low single digits, though moves of 10+ rigs have occurred.\n\nContext for the near-term path: crude prices are high by recent standards — Brent around $90/bbl and WTI around $80/bbl in late December 2026, with 2026 set to be an up year of at least 40% — partly on Middle East/Iran risk. The EIA's December 2026 Short-Term Energy Outlook expects Brent to average about $96/bbl in 2026 but about $85/bbl in 2027, with WTI near $87 in 2026 and $79 in 2027, alongside a projected global inventory build and rising U.S. crude output (about 13.9 million b/d in 2026 to 14.3 million b/d in 2027). Rig counts respond to price and operator budgets with a lag of weeks to months, so near-term momentum, holiday/weather disruptions and Permian activity are the main week-to-week drivers. Notably, Primary Vision's frac spread count has fallen for four consecutive weeks (to 174 as of late December), a sign of softening completion activity even as rigs edge higher.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
+  "resolution_criteria": "This question resolves to the U.S. oil-directed rig count — the \"Oil\" figure in Baker Hughes' U.S. weekly rotary rig count — reported in the first Baker Hughes weekly rig count release published after December 30, 2026, which is scheduled for Friday, January 8, 2027. The primary source is the current North America Rig Count report linked from https://bakerhughesrigcount.gcs-web.com/na-rig-count; if that report is unavailable, the same figure as reported by [credible sources](https://www.metaculus.com/faq/#definitions) will be used. The answer is the integer rig count as first published in that release; for example, a reported oil-directed count of 481 resolves as 481.",
+  "fine_print": "The question concerns only the oil-directed U.S. count (\"Oil\"), not the total U.S. count, the gas-directed or miscellaneous counts, or the Canadian and international figures. Any later revision by Baker Hughes to that week's figure does not change the resolution.",
+  "close_time": "2026-12-29T03:58:48+00:00",
+  "scheduled_resolution_time": "2027-01-09T00:00:00+00:00",
+  "tournaments": [
+    "minibench"
+  ],
+  "run_started_utc": "2026-12-29T02:21:28.747926+00:00",
+  "bounds": {
+    "lower": "454.5",
+    "upper": "500.5",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "rigs"
+  },
+  "previous_failures": 4,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 223.2
+}
