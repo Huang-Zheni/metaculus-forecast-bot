@@ -1,0 +1,33 @@
+{
+  "question_id": 47639,
+  "post_id": 47394,
+  "url": "https://www.metaculus.com/questions/47394",
+  "type": "DiscreteQuestion",
+  "title": "What will the preliminary January 2027 University of Michigan Index of Consumer Sentiment be?",
+  "background": "The University of Michigan's Surveys of Consumers publishes the Index of Consumer Sentiment twice a month: a preliminary reading mid-month and a final reading near month end, both at 10:00 a.m. ET. The index is based on telephone and web interviews with US households and is scaled so that 1966 = 100; it is a survey-based measure of real-world attitudes, not a projection of any other variable.\n\nThe most recent data, released December 18, 2026, were the final December 2026 results: Index of Consumer Sentiment 56.4 (up from 51.5 in November and 52.9 in December 2025), Current Economic Conditions 52.9 (from 49.4), and Index of Consumer Expectations 58.7 (from 52.9). The preliminary December reading had been 55.7, so the final figure was revised up by 0.7 points. Year-ahead inflation expectations eased to 3.5% from 3.7%, and 5-to-10-year expectations eased to 3.2% from 3.3%.\n\nThe 2026 monthly path of the headline index has been unusually volatile: Jan 56.4, Feb 56.6, Mar 53.3, Apr 49.8, May 44.8 (the year's low), Jun 49.5, Jul 55.2, Aug 51.7, Sep 48.1, Oct 48.0, Nov 51.5, Dec 56.4. Month-to-month moves in 2026 ranged from roughly -5.0 (Apr to May) to +5.7 (Jun to Jul), so a January 2027 preliminary reading anywhere from the high 40s to the low 60s is well within recent behavior.\n\nSentiment in late 2026 is being pulled in competing directions. On the supportive side: gasoline prices fell sharply (the CPI gasoline index dropped 8.6% in November 2026), holiday pricing improved buying conditions for durables, and expected business conditions improved, with consumers citing expected policy changes following the November 2026 midterm elections. On the negative side: inflation remains elevated (headline CPI 3.7% and core PCE 3.4% on 12-month measures in November 2026), the Fed has signaled higher rates, and for nine consecutive months at least half of respondents spontaneously cited high prices eroding their living standards. Notably, the Conference Board's Consumer Confidence Index moved in the opposite direction in December 2026, falling 10.2 points to 92.2, so the two headline confidence gauges disagree about the direction of late-2026 sentiment.\n\nThe next release is the preliminary January 2027 reading on Friday, January 8, 2027 at 10:00 a.m. ET; the final January 2027 reading is scheduled for January 22, 2027. Forecasters must judge whether December's roughly 5-point rebound continues, reverses, or stalls over the January survey window, which runs from mid-December through early January.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "resolution_criteria": "This question resolves to the value of the Index of Consumer Sentiment published by the University of Michigan's Surveys of Consumers in its preliminary January 2027 release, scheduled for Friday, January 8, 2027 at 10:00 a.m. ET. The resolution source is https://www.sca.isr.umich.edu/, where the release appears as a \"Preliminary Results for January 2027\" table; the question resolves to the figure in the \"Index of Consumer Sentiment\" row for January 2027 (this series is reported to one decimal place, e.g. the final December 2026 reading was 56.4, and a reading of 57.3 would resolve as 57.3). The preliminary figure governs even if it is later revised in the final January 2027 release. If the preliminary January 2027 reading is not published on January 8, 2027, resolution waits until it is published; if no preliminary January 2027 reading is ever published, the question is annulled.",
+  "fine_print": "The Index of Consumer Sentiment is the headline series; the Current Conditions and Expectations sub-indices and the inflation-expectations series do not resolve this question. If https://www.sca.isr.umich.edu/ cannot be accessed, the preliminary January 2027 figure as reported by [credible sources](https://www.metaculus.com/faq/#definitions) will be used.",
+  "close_time": "2026-12-29T13:22:58+00:00",
+  "scheduled_resolution_time": "2027-01-08T15:00:00+00:00",
+  "tournaments": [
+    "minibench"
+  ],
+  "run_started_utc": "2026-12-29T11:41:53.595549+00:00",
+  "bounds": {
+    "lower": "45.95",
+    "upper": "66.05",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": ""
+  },
+  "previous_failures": 3,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 247.1
+}
