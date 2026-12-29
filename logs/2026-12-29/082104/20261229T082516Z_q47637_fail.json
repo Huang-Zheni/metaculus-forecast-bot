@@ -1,0 +1,33 @@
+{
+  "question_id": 47637,
+  "post_id": 47392,
+  "url": "https://www.metaculus.com/questions/47392",
+  "type": "NumericQuestion",
+  "title": "What will the front-month WTI crude oil futures settlement price be on January 8, 2027?",
+  "background": "WTI (West Texas Intermediate) light sweet crude is the main US crude benchmark, and NYMEX's \"CL\" futures contract is the most heavily traded oil future in the world. This question asks for the official settlement price of the front-month contract on Friday, 8 January 2027, the last full trading week before that contract's 20 January 2027 expiry.\n\nStatus quo (as of 26 December 2026): the front month is the February 2027 contract (CLG27), which settled at $80.93/bbl on Thursday 24 December 2026 — the last settlement before the Christmas holiday (NYMEX was closed on 25 December). Brent settled at $90.80, a Brent–WTI spread of $9.87 versus a five-year average near $4.60. The recent path was $84.34 (22 Dec) → $81.29 (23 Dec) → $80.93 (24 Dec): prices fell more than 3% on 23 December after President Trump said the US had no \"immediate plan\" for new military action against Iran following talks with Israeli PM Gadi Eisenkot. Crude is up roughly 40% over 2026 — WTI's front-month low close was $55.99 (7 Jan 2026) and its high close $112.95 (7 Apr 2026).\n\nUpside driver — Iran / Strait of Hormuz: the US has maintained a naval blockade of Iranian ports since July 2026, and the IRGC has attacked tankers with projectiles and mines at a record pace (UKMTO logged 93 attacks in three months and 33 in the past month, roughly two confirmed attacks per day in late December). Gulf export shortfalls are the main reason the Brent–WTI spread is so wide. Analysts treat renewed escalation — a Hormuz closure or strikes on Iranian energy infrastructure — as the principal upside risk in this window.\n\nDownside driver — surplus: the EIA's December 2026 STEO projects a 2027 supply surplus of 3.81 mb/d (down from 4.05 mb/d in November) and sees WTI averaging $87 in 2026 and $79 in 2027; the IEA projects about 2.5 mb/d, Rystad up to 5 mb/d, and Energy Intelligence 2.8 mb/d. OPEC+ has left its Q1 2027 targets unchanged (delegates, 29 November 2026) and has no ministerial meeting scheduled before 6 June 2027, so no OPEC+ decision falls inside the window.\n\nScheduled catalysts inside the window are limited: EIA weekly petroleum status reports (Wednesdays) and US December payrolls on 8 January. The IEA and OPEC monthly reports land in mid-January, after resolution. The contract has been highly volatile — roughly $56–$113 across the continuous front month over the past year — and two-week moves of about 10% have been common, so settlements anywhere from the low $70s to the low $90s are well within normal ranges.\n\nNYMEX energy futures settle at 14:30 US Eastern (19:30 UTC); CME Group publishes the official settlement same day, and it is mirrored by data vendors such as Barchart.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "resolution_criteria": "This question resolves to the NYMEX settlement price, in US dollars per barrel, of the front-month WTI Light Sweet Crude Oil futures contract on 8 January 2027. The front-month contract on that date is the February 2027 contract (ticker CLG27). The resolving value is the official settlement price as reported for CLG27 on Barchart (https://www.barchart.com/futures/quotes/CLG27, settlement figure suffixed \"s\"; historical daily values at https://www.barchart.com/futures/quotes/CLG27/price-history/historical); a settlement of $84.15 per barrel resolves as 84.15. If those pages are unavailable or do not report a settlement for 8 January 2027, CME Group's official daily settlement for CLG27 or [credible sources](https://www.metaculus.com/faq/#definitions) reporting it will be used.",
+  "fine_print": "8 January 2027 is a scheduled NYMEX trading day, and the WTI settlement is struck at 14:30 US Eastern (19:30 UTC). If no settlement price for CLG27 is published for 8 January 2027 (for example because NYMEX does not open that day), the question is annulled.",
+  "close_time": "2026-12-29T10:29:00+00:00",
+  "scheduled_resolution_time": "2027-01-08T22:00:00+00:00",
+  "tournaments": [
+    "minibench"
+  ],
+  "run_started_utc": "2026-12-29T08:21:29.920812+00:00",
+  "bounds": {
+    "lower": "50.0",
+    "upper": "120.0",
+    "open_lower": true,
+    "open_upper": true,
+    "unit": "$/bbl"
+  },
+  "previous_failures": 2,
+  "mode": "simple",
+  "research_errors": [
+    "LLM search: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}"
+  ],
+  "research_sources": {},
+  "error": "ExceptionGroup: 1 sub-exceptions -> All 1 research reports/predictions failed: Errors: ['ExceptionGroup: 3 sub-exceptions -> Error while running research and predictions: Errors: [\\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\', \\'APIError: litellm.APIError: APIError: OpenrouterException - {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\"}}}\\'] (3 sub-exceptions)'] (1 sub-exception)",
+  "submitted": false,
+  "cost_usd": 0.0,
+  "seconds": 226.2
+}
